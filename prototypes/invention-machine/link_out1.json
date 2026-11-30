@@ -127,12 +127,6 @@
     "op": "fillGap",
     "replaces": "Sedimentation",
     "why": "The gap \"spinning pulls heavier particles outward\" is exactly this card's effect."
-   },
-   {
-    "card": "improved-steam-engine",
-    "effect": "spinning flings heavier things outward",
-    "op": "add",
-    "why": "Watt's centrifugal governor (a part with no card) regulates speed by spinning balls swinging outward; the card has no worksBy and no carded part carries it."
    }
   ],
   "year": 1659,

@@ -311,14 +311,7 @@
  },
  {
   "id": "radioluminescence",
-  "links": [
-   {
-    "card": "oscilloscope",
-    "effect": "a screen glows where the beam strikes it",
-    "op": "add",
-    "why": "Its own key effect (the Phosphor screen has no card) and no link yet; a close stand-in, since an electron beam's glow is strictly cathodoluminescence."
-   }
-  ],
+  "links": [],
   "year": 1903,
   "inventor": "William Crookes",
   "location": "England"

@@ -1,0 +1,1596 @@
+{
+ "rules": {
+  "component": {
+   "text": "List a component when it performs an identifiable operation inside the invention. Hosting, optional transport, or a plausible storage choice alone is insufficient.",
+   "examples": [
+    "spreadsheet",
+    "computer-aided-design",
+    "social-media"
+   ]
+  },
+  "role": {
+   "text": "Name the operation each layer contributes. Sharing a broad job such as “communicates” can hide the distinction between carrying data, linking documents and encoding media.",
+   "examples": [
+    "world-wide-web"
+   ]
+  },
+  "maths": {
+   "text": "Link mathematics when the card itself performs the calculation. Put training calculations on the training method and omit calculations already supplied through a part.",
+   "examples": [
+    "search-engine",
+    "computer-aided-design",
+    "deep-learning"
+   ]
+  },
+  "milestone": {
+   "text": "Credit the implementation described by the date. Distinguish a service launch or a later architecture from the origin of the entire field. For automation, name the task that previously needed a person and identify the mechanism already in use.",
+   "examples": [
+    "large-language-models",
+    "machine-translation",
+    "automatic-milking"
+   ]
+  },
+  "field-use": {
+   "text": "A technique can earn a card when it changes standard practice across its field. Give a concrete use or outcome so the significance can be checked.",
+   "examples": [
+    "electronic-stability-control",
+    "rotavirus-vaccine",
+    "monoclonal-antibodies"
+   ]
+  },
+  "refinement": {
+   "text": "For a variant, identify the change in mechanism and what it let people do. A new generation, distribution channel or standard alone is weak grounds for another card.",
+   "examples": [
+    "active-matrix-lcd",
+    "cmos-camera-chip",
+    "distributed-version-control"
+   ]
+  },
+  "impact-evidence": {
+   "text": "Give a measured use or outcome, with its population, geography or field and date where available. Separate disease prevalence from treatment uptake and a supplier’s sales from market share. Flag specialist uses when their reach is still unclear.",
+   "examples": [
+    "sleep-apnoea-mask",
+    "automatic-milking",
+    "aircraft-position-broadcast",
+    "dual-clutch-transmission"
+   ]
+  }
+ },
+ "cards": {
+  "inventions/online-banking": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Looking up account records does not establish that the records must be held in relational tables. Removed the database part."
+    }
+   ]
+  },
+  "inventions/online-encyclopedia-wiki": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Keeping page revisions does not establish that the records must be held in relational tables. Removed the database part."
+    },
+    {
+     "rule": "role",
+     "note": "Cross-references lead readers from one article to another. Labelled that job “links documents”."
+    },
+    {
+     "rule": "refinement",
+     "note": "Dropped the standalone card as requested. An editable website by itself did not clear your selection bar."
+    }
+   ]
+  },
+  "inventions/biometric-digital-id": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Looking up enrolment records does not establish that the records must be held in relational tables. Removed the database part."
+    }
+   ]
+  },
+  "inventions/social-media": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Boris approved removing the relational-database link. Social media stores profiles and posts, but the choice of storage can vary."
+    },
+    {
+     "rule": "role",
+     "note": "Email delivers messages to addresses. This card describes the lasting links between profiles that people can explore and that later services use to distribute posts."
+    }
+   ],
+   "question": {
+    "id": "social-storage",
+    "text": "Which treatment should social media use for its storage?",
+    "options": [
+     "Omit the database link",
+     "Keep the relational-database link"
+    ]
+   }
+  },
+  "inventions/distributed-version-control": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Removed the internet. Local copies can exchange history on disk. The content hash still identifies revisions."
+    },
+    {
+     "rule": "milestone",
+     "note": "Qualified the credit to identify the specific milestone: Linus Torvalds (2005 Git implementation)."
+    },
+    {
+     "rule": "refinement",
+     "note": "Recommend dropping as a standalone card at this level. One meaningful distinction is that every developer can keep the full history and work offline. That would belong on a broader Version control card if one is selected."
+    }
+   ]
+  },
+  "inventions/software-containers": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Replaced the specific open-source OS with the shared operating-system kernel. It performs the isolation described on the card."
+    },
+    {
+     "rule": "milestone",
+     "note": "Qualified the credit to identify the specific milestone: Solomon Hykes and dotCloud (2013 container packaging system)."
+    }
+   ]
+  },
+  "inventions/spreadsheet": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    },
+    {
+     "rule": "component",
+     "note": "Cell references and formula recalculation are the mechanism. The current deck has no corresponding software part; the operating system is already excluded."
+    }
+   ]
+  },
+  "inventions/computer-aided-design": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    },
+    {
+     "rule": "milestone",
+     "note": "Qualified the credit to identify the specific milestone: Autodesk (1982 desktop drafting program)."
+    }
+   ]
+  },
+  "inventions/relational-database": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    },
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Hash table.",
+     "source": "https://www.postgresql.org/docs/current/hash-index.html"
+    }
+   ]
+  },
+  "inventions/geographic-information-system": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    },
+    {
+     "rule": "maths",
+     "note": "Kept Cartesian geometry. Shared coordinates align roads, rivers and other map layers."
+    },
+    {
+     "rule": "field-use",
+     "note": "Retain. A GIS compares layers of information to answer geographic questions, such as which houses lie within a floodplain. Canada’s Land Inventory was an early use.",
+     "source": "https://www.esri.com/en-us/what-is-gis/history-of-gis"
+    }
+   ]
+  },
+  "inventions/computer-generated-imagery": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    },
+    {
+     "rule": "milestone",
+     "note": "The 1982 milestone is Lucasfilm’s computer-generated Genesis sequence in Star Trek II. Earlier films had used digital imagery. The card now names the example on its face.",
+     "source": "https://www.pixar.com/our-story"
+    }
+   ]
+  },
+  "inventions/word-processor-software": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    },
+    {
+     "rule": "refinement",
+     "note": "Dropped as requested. Desktop publishing survives for its page-layout job. Word processing chiefly concerns composing and editing text."
+    }
+   ]
+  },
+  "inventions/graphical-user-interface": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The earlier pass removed the operating system used to host this application."
+    }
+   ]
+  },
+  "inventions/smartphone": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Retained the operating system. It controls the device."
+    },
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Digital camera, Microphone, Loudspeaker."
+    },
+    {
+     "rule": "component",
+     "note": "Added Flash memory for persistent files and Memory chip (DRAM) for running programs. The first iPhone contains both kinds of memory.",
+     "source": "https://www.ifixit.com/Teardown/iPhone+1st+Generation+Teardown/599"
+    }
+   ]
+  },
+  "inventions/world-wide-web": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Readers follow a reference from a passage to another document. Labelled that job “links documents”."
+    }
+   ]
+  },
+  "inventions/search-engine": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "The crawler follows links between pages when building its index. Labelled that job “links documents”."
+    },
+    {
+     "rule": "maths",
+     "note": "The previous pass linked the random-surfer calculation to Probability."
+    },
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Hash table.",
+     "source": "https://infolab.stanford.edu/~backrub/google.html"
+    }
+   ]
+  },
+  "inventions/video-calling": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Compressed media reduces the bits needed to carry sound or pictures. Changed its job from “records media” to “compresses data”."
+    },
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Microphone, Loudspeaker."
+    }
+   ]
+  },
+  "inventions/streaming-video": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Compressed media reduces the bits needed to carry sound or pictures. Changed its job from “records media” to “compresses data”."
+    }
+   ]
+  },
+  "inventions/podcasting": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Compressed media reduces the bits needed to carry sound or pictures. Changed its job from “records media” to “compresses data”."
+    },
+    {
+     "rule": "field-use",
+     "note": "A podcast feed automatically delivers new episodes to subscribers. The decision is whether subscriptions warrant a separate card alongside streaming and compressed media."
+    }
+   ]
+  },
+  "inventions/digital-cellular-network-2g": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Compressed media reduces the bits needed to carry sound or pictures. Changed its job from “records media” to “compresses data”."
+    },
+    {
+     "rule": "component",
+     "note": "Removed the time-slot part. Taking turns on a radio channel is how the 1991 network operates and is explained in the text."
+    },
+    {
+     "rule": "milestone",
+     "note": "Kept one Digital cellular network card for GSM calls and texts through mobile internet and 3G.",
+     "source": "https://www.docomo.ne.jp/english/corporate/ir/binary/pdf/library/annual/fy2011/docomo_ar2012_e.pdf"
+    },
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Radio antennas."
+    }
+   ]
+  },
+  "inventions/compressed-media": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Applied the same compression job to the card and to its underlying coding method."
+    }
+   ]
+  },
+  "support/hypertext": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "The foundation’s own job is “links documents”."
+    }
+   ]
+  },
+  "support/data-compression": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "The foundation’s own job is “compresses data”."
+    }
+   ]
+  },
+  "inventions/short-video-feed-apps": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Scores candidate clips using a viewer’s previous watches and skips."
+    },
+    {
+     "rule": "role",
+     "note": "Delivers the chosen clip while it is being watched."
+    },
+    {
+     "rule": "component",
+     "note": "Renamed Personalised short-video feed. The card explains how pauses, swipes and replays influence which video gets the viewer’s attention next."
+    }
+   ]
+  },
+  "inventions/ai-image-generation": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Estimates the noise to remove at each step using the text prompt."
+    },
+    {
+     "rule": "maths",
+     "note": "Added Probability for sampling the starting noise. The denoiser supplies the learned prediction."
+    }
+   ],
+   "question": {
+    "id": "image-generation-card",
+    "text": "Keep AI image generation as its own card? A person can describe a picture in words, and a trained model forms the image. The computer-generated imagery card covers rendering a scene built from shapes, lights and a camera.",
+    "options": [
+     "Keep AI image generation",
+     "Drop the separate AI image generation card"
+    ]
+   }
+  },
+  "inventions/facial-recognition": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Converts the face image into a list of numbers for comparison."
+    },
+    {
+     "rule": "maths",
+     "note": "Kept Geometry for the comparison of distances between face representations."
+    }
+   ]
+  },
+  "inventions/deep-learning": {
+   "decisions": [
+    {
+     "rule": "maths",
+     "note": "Boris chose to explain backpropagation inside Deep learning. The card now links directly to Calculus for the chain rule used during training."
+    }
+   ],
+   "question": {
+    "id": "training-method",
+    "text": "What should we do with backpropagation on this board?",
+    "options": [
+     "Keep it as a standalone training method",
+     "Explain it on Deep learning and remove its standalone card"
+    ]
+   }
+  },
+  "inventions/machine-translation": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "The 2006 service used phrase statistics. The later neural link names the LSTM implementation introduced in 2016."
+    },
+    {
+     "rule": "milestone",
+     "note": "Qualified the credit to identify the specific milestone: Franz Och and the Google team (2006 statistical translation service)."
+    }
+   ],
+   "question": {
+    "id": "translation-card",
+    "text": "Keep Machine translation as its own card? It translates between languages. The 2006 service learned from bilingual texts, with neural networks and Transformers added later.",
+    "options": [
+     "Keep Machine translation",
+     "Fold the example into Transformer and drop this card"
+    ]
+   }
+  },
+  "inventions/large-language-models": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "The 2022 date records a public chat launch. The byline now states what OpenAI did."
+    },
+    {
+     "rule": "milestone",
+     "note": "Boris chose the 2017 architecture. The 2022 public chat launch is retired as a separate card."
+    }
+   ],
+   "question": {
+    "id": "architecture",
+    "text": "Should Transformer (2017) replace Large language models (2022)? Beyond language models, later versions of two kept cards use it: Search engine to interpret queries and Voice assistant to interpret spoken commands. Two candidates still in review also use it: Machine translation to translate sentences and AI image generation to denoise images.",
+    "options": [
+     "Add Transformer beneath language models and later translation",
+     "Replace the language-model card with Transformer",
+     "Keep the application cards and explain the architecture in their text"
+    ]
+   }
+  },
+  "inventions/graphics-processor-gpu": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Qualified the credit to identify the specific milestone: Nvidia (1999 graphics chip with on-chip geometry processing)."
+    }
+   ]
+  },
+  "inventions/transformer-neural-network": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "The 2017 team introduced the architecture for translation. Large language models are an example on this card. Later versions of Search engine and Voice assistant use it directly."
+    }
+   ]
+  },
+  "inventions/ace-inhibitors": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. WHO lists ACE inhibitors among the first-line options for high blood pressure. This changed routine treatment for a common condition.",
+     "source": "https://iris.who.int/bitstream/handle/10665/344385/9789240034006-eng.pdf"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ],
+   "question": {
+    "id": "treatment-group",
+    "text": "Keep these eight proposed cards under the standard-practice rule? ACE inhibitors, cancer checkpoint inhibitors, conjugate vaccines, direct oral anticoagulants, kinase inhibitors, monoclonal antibodies, recombinant protein drugs and stroke clot retrieval each have an evidence note.",
+    "options": [
+     "Keep all eight",
+     "Review the eight individually"
+    ]
+   }
+  },
+  "inventions/anti-rejection-drugs": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Retain Cyclosporine. It improved the prospects of heart, liver and kidney transplantation, a change to the field beyond any single operation.",
+     "source": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050573s048lbl.pdf"
+    }
+   ]
+  },
+  "inventions/cancer-immunotherapy": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping under the narrower title Cancer checkpoint inhibitors. The 2011 milestone concerns one new treatment approach now used in several cancers, including melanoma, lung and kidney cancer.",
+     "source": "https://www.cancer.gov/about-cancer/treatment/types/immunotherapy/checkpoint-inhibitors"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/conjugate-vaccines": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. Conjugate vaccines made protection against Hib practical in infancy. Invasive Hib disease in US children under five fell by 99% after vaccine introduction.",
+     "source": "https://cdc.gov/surv-manual/php/table-of-contents/chapter-2-haemophilus-influenzae.html"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/direct-oral-anticoagulants": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. These are clot-prevention pills. Cardiology guidelines prefer them to warfarin for most eligible people with atrial fibrillation, a common cause of stroke.",
+     "source": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2023/11/27/19/46/2023-acc-guideline-for-af-gl-af"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/kinase-inhibitor-cancer-drugs": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. Imatinib made it possible for many people with chronic myeloid leukaemia to control the disease for years with tablets. It became a first-line treatment.",
+     "source": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/monoclonal-antibodies": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. The ability to make a supply of identical antibodies underlies diagnostic tests and several different families of treatments. The 1975 card represents that shared method.",
+     "source": "https://www.nobelprize.org/uploads/2018/06/kohler-lecture.pdf"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/recombinant-protein-drugs": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. Human insulin in 1982 was the first approved drug made with recombinant DNA. Manufacturing medicines this way became a platform for a whole class of treatments.",
+     "source": "https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/rotavirus-vaccine": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Retain. WHO recommends it in every national immunisation programme. Countries that introduced it saw fewer children hospitalised for severe diarrhoea.",
+     "source": "https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/rotavirus"
+    }
+   ]
+  },
+  "inventions/sglt2-inhibitors": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Retain. A class that began with diabetes treatment also became a guideline-recommended treatment for large groups of people with chronic kidney disease.",
+     "source": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf"
+    }
+   ]
+  },
+  "inventions/stroke-clot-retrieval": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. Retrieving a clot became standard care for eligible patients with a major brain artery blockage after several trials in 2015.",
+     "source": "https://www.stroke.org/-/media/Stroke-Files/Ischemic-Stroke-Professional-Materials/AIS-Toolkit/AIS-Professional-Education-Presentation-ucm_485538"
+    },
+    {
+     "rule": "field-use",
+     "note": "Boris kept all eight clinical advances under the standard-practice rule."
+    }
+   ]
+  },
+  "inventions/viral-vector-vaccines": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Retain. One Oxford–AstraZeneca vaccine alone reached two billion doses supplied in 2021. That establishes the scale of use.",
+     "source": "https://www.ox.ac.uk/news/2021-11-16-oxford-astrazeneca-vaccine-reaches-two-billion-dose-milestone"
+    }
+   ]
+  },
+  "inventions/electronic-stability-control": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Recommend keeping. It brakes individual wheels when a car starts to skid. Its safety impact led to a US requirement for new light vehicles.",
+     "source": "https://www.nhtsa.gov/sites/nhtsa.gov/files/fmvss/ESC_FR_03_2007_0.pdf"
+    }
+   ]
+  },
+  "inventions/polar-fleece": {
+   "decisions": [
+    {
+     "rule": "field-use",
+     "note": "Kept as you voted. Its case is everyday use in clothing and blankets. Your reservation about its significance is recorded."
+    }
+   ]
+  },
+  "inventions/active-matrix-lcd": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "Recommend folding into LCD. A transistor controls each pixel, a substantial display improvement, but the liquid crystal still does the same optical job. This follows your display-variant feedback.",
+     "source": "https://ethw.org/w/images/archive/6/67/20130920143727%2120130218_IEEE_GHN_milestone_Sharp_14in._TFT-LCD_1988_General_Description-10.pdf"
+    },
+    {
+     "rule": "refinement",
+     "note": "Boris chose to cover active-matrix addressing on Liquid crystal display."
+    }
+   ],
+   "question": {
+    "id": "imaging-variants",
+    "text": "Fold active-matrix LCD into the LCD story and keep the CMOS camera chip? The display still uses liquid crystals, while the camera chip changed how pixels are read and helped make phone cameras practical.",
+    "options": [
+     "Fold active-matrix LCD and keep the CMOS camera chip",
+     "Review the two separately"
+    ]
+   }
+  },
+  "inventions/cmos-camera-chip": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "Recommend keeping. CCDs shift charge across the sensor to be read. An active-pixel CMOS sensor reads pixels electronically and uses much less power, which helped put cameras in phones.",
+     "source": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html"
+    },
+    {
+     "rule": "refinement",
+     "note": "Boris kept CMOS camera chip as a distinct invention."
+    },
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Silicon."
+    }
+   ]
+  },
+  "inventions/secure-web-connection-ssl-tls": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "Dropped as requested. The protocol adds authentication and key agreement to encrypted communication. Public-key encryption stays available as the underlying card."
+    }
+   ]
+  },
+  "inventions/open-source-operating-system": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "Dropped as requested. The general Operating system card already covers the computing layer."
+    }
+   ]
+  },
+  "inventions/text-messaging-sms": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "The 1993 card describes phone-to-phone SMS. Internet messaging also belongs to the broader story of sending a short message to a person, but has different origins and transport."
+    },
+    {
+     "rule": "milestone",
+     "note": "Kept Personal text messaging. The 1993 date marks phone-to-phone SMS, and the card also covers internet chat and phone apps."
+    }
+   ],
+   "question": {
+    "id": "message-scope",
+    "text": "Should the card tell the broader story of messaging across phones and the internet, or stay with the 1993 phone-to-phone milestone?",
+    "options": [
+     "Broaden to personal text messaging",
+     "Keep the narrower SMS card",
+     "Drop the standalone card"
+    ]
+   }
+  },
+  "inventions/end-to-end-encrypted-messaging": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Encrypted chat existed well before 2016. This date marks the default rollout to WhatsApp users. The title and credit now identify that milestone.",
+     "source": "https://signal.org/blog/whatsapp-complete/"
+    }
+   ]
+  },
+  "inventions/medical-abortion-pill": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Yes, 1988. France authorised mifepristone that year. The French Senate recorded the decision and the initial hospital-use restrictions.",
+     "source": "https://www.senat.fr/questions/base/1988/qSEQ881001998.html"
+    }
+   ]
+  },
+  "inventions/prenatal-dna-blood-test": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "2011 marks commercial screening. Dennis Lo and colleagues found fetal DNA in maternal blood in 1997. Teams in Hong Kong and at Stanford independently demonstrated sequencing-based screening in 2008. The byline and wording now distinguish the research from the launch.",
+     "source": "https://laskerfoundation.org/winners/noninvasive-prenatal-testing-using-fetal-dna/"
+    }
+   ]
+  },
+  "inventions/rocket-interceptor-system": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Yes, this card describes Iron Dome’s first operational interception in 2011. Other missile defences predate it. The title now specifies short-range rockets.",
+     "source": "https://mod.gov.il/departments/directorate-of-defense-research-development-ddrd"
+    }
+   ]
+  },
+  "inventions/unicode-text-encoding": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "ASCII already encoded a limited set of characters. This proposed card covers the later step of assigning characters across many writing systems a shared set of numbers. Its text now mentions ASCII.",
+     "source": "https://www.unicode.org/versions/Unicode16.0.0/UnicodeStandard-16.0.pdf"
+    }
+   ]
+  },
+  "inventions/mobile-broadband-3g-data": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Applied the same rule to 3G. Code division is explained in the text. Digital voice and practical mobile internet are different milestones that could share one card."
+    },
+    {
+     "rule": "milestone",
+     "note": "Folded the 2001 Japanese 3G milestone into Digital cellular network."
+    }
+   ],
+   "question": {
+    "id": "mobile-scope",
+    "text": "How should the board cover digital cellular networks? The 1991 network made digital calls and carried texts. Later networks made mobile internet practical.",
+    "options": [
+     "Combine the two proposals into one card covering digital calls and mobile internet",
+     "Keep separate digital cellular network and mobile internet cards",
+     "Keep only mobile internet"
+    ]
+   }
+  },
+  "inventions/local-area-network-ethernet": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Removed the Packet switching parts row. The 1973 Ethernet shared a cable and had no central switch. Later Ethernet networks use a physical switch, already mentioned in the text.",
+     "source": "https://archive.decromancer.ca/bitsavers.org/pdf/xerox/parc/techReports/CSL-80-2_The_Ethernet_Local_Network_-_Three_Reports_198002.pdf"
+    }
+   ]
+  },
+  "inventions/ride-hailing-apps": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Removed First automobile from the app’s parts. The driver supplies the car. The app uses a live map to arrange the ride. Asimov’s title is preserved."
+    }
+   ]
+  },
+  "inventions/digital-synthesizer-and-midi": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Replaced the illustration with the keyboard and MIDI cable on an empty desk. The earlier versions are retained in the art picker."
+    }
+   ]
+  },
+  "inventions/smartwatch-and-fitness-tracker": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Removed the OLED screen link after the standalone OLED card was dropped. Watches use several kinds of display."
+    },
+    {
+     "rule": "component",
+     "note": "Added the rechargeable lithium-ion cell documented in the 2015 watch.",
+     "source": "https://www.ifixit.com/Teardown/Apple+Watch+Teardown/40655"
+    }
+   ]
+  },
+  "inventions/fpv-attack-drone": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Restored Quadcopter drone as the aircraft on the card. Rule 7 counts a complete earlier machine when it is part of the later invention."
+    },
+    {
+     "rule": "role",
+     "note": "Explained the first-person viewpoint on both faces. In the civilian sport, goggles display live video of the physical surroundings. A virtual-reality simulation serves a different purpose.",
+     "source": "https://www.fai.org/sites/default/files/document/file/SC4_volume_CIAM_F9_Drone_sports_2026.pdf"
+    }
+   ]
+  },
+  "inventions/air-conditioning": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Heat exchanger."
+    }
+   ]
+  },
+  "inventions/heat-pump": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Heat exchanger.",
+     "source": "https://bsesc.energy.gov/sites/default/files/2023-09/Renewable%20Energy%20Systems%20-%20Chapter%2011.pdf"
+    },
+    {
+     "rule": "role",
+     "note": "The Freon refrigerant card already links to Latent heat. Removed that repeated direct effect under rule 23. Compression heating still appears on the heat pump."
+    }
+   ]
+  },
+  "inventions/geothermal-power": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Heat exchanger.",
+     "source": "https://www.energy.gov/hgeo/geothermal/geothermal-electricity-generation"
+    }
+   ]
+  },
+  "inventions/gas-turbine-power-station": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Boiler."
+    }
+   ]
+  },
+  "inventions/sewage-treatment": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Oxygen."
+    }
+   ]
+  },
+  "inventions/satellite-internet-constellations": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Radio antennas."
+    }
+   ]
+  },
+  "inventions/self-driving-cars": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Digital camera."
+    }
+   ]
+  },
+  "inventions/mars-rovers": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Electric motors.",
+     "source": "https://www-robotics.jpl.nasa.gov/what-we-do/flight-projects/pathfinder/"
+    },
+    {
+     "rule": "component",
+     "note": "Added Sojourner’s backup lithium cells on the rover itself. Its motors draw on the rover’s power supply.",
+     "source": "https://solarsystem.nasa.gov/system/downloadable_items/159_Technology_Reports_-EE-Report_FINAL_20072.pdf"
+    }
+   ]
+  },
+  "inventions/fax-machine": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Paper."
+    }
+   ]
+  },
+  "inventions/cloud-data-centres": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Memory chip (DRAM)."
+    }
+   ]
+  },
+  "inventions/personal-computer": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Operating system."
+    },
+    {
+     "rule": "component",
+     "note": "Replaced Oscilloscope with a television as a documented early display. The original Apple II brochure also specifies cassette storage.",
+     "source": "https://archive.computerhistory.org/resources/text/Apple/Apple.II.1977.102637933.pdf"
+    },
+    {
+     "rule": "milestone",
+     "note": "File storage now lists hard disks and flash as later choices. Apple offered both drive types in its 2008 notebook.",
+     "source": "https://www.apple.com/newsroom/2008/01/15Apple-Introduces-MacBook-Air-The-Worlds-Thinnest-Notebook/"
+    }
+   ]
+  },
+  "inventions/portable-music-player": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Compressed media."
+    },
+    {
+     "rule": "role",
+     "note": "Moved flash memory onto the same music-storage row as cassette tape. The existing card text describes these as successive versions."
+    }
+   ]
+  },
+  "inventions/electric-car": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Power inverter."
+    },
+    {
+     "rule": "role",
+     "note": "Qualified the inverter link to the AC motor version of the drivetrain.",
+     "source": "https://www1.eere.energy.gov/vehiclesandfuels/pdfs/success/ac_powertrain_5_01.pdf"
+    }
+   ]
+  },
+  "inventions/hybrid-car": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Power inverter."
+    }
+   ]
+  },
+  "inventions/dishwasher": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Valve."
+    }
+   ]
+  },
+  "inventions/washing-machine": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Valve."
+    }
+   ]
+  },
+  "inventions/digital-camera": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed CMOS camera chip, Magnetic tape.",
+     "source": "https://spinoff.nasa.gov/Spinoff2017/cg_1.html"
+    }
+   ]
+  },
+  "inventions/electric-bicycle-2000s": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Lithium-ion battery."
+    }
+   ]
+  },
+  "inventions/blood-bank": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Blood types."
+    }
+   ]
+  },
+  "support/accelerometer": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Added the suspension spring. Its own card explains Hooke’s law."
+    }
+   ]
+  },
+  "support/jet-engine": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Fuel injector, Kerosene, Conservation of momentum."
+    }
+   ]
+  },
+  "support/centrifugal-pump": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Centrifugal force."
+    }
+   ]
+  },
+  "support/centrifugal-governor": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Centrifugal force."
+    }
+   ]
+  },
+  "support/tuning-fork": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Steel."
+    }
+   ]
+  },
+  "support/power-inverter": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Transistor."
+    }
+   ]
+  },
+  "support/network-router": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Packet switching."
+    }
+   ]
+  },
+  "support/operating-system": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Hash table.",
+     "source": "https://www.kernel.org/doc/html/v6.3/filesystems/path-lookup.html"
+    }
+   ]
+  },
+  "early/dram": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Leyden jar.",
+     "source": "https://www.ibm.com/history/dram"
+    }
+   ]
+  },
+  "early/lcd": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Transistor."
+    }
+   ]
+  },
+  "early/ccd": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Silicon."
+    }
+   ]
+  },
+  "early/induction-cooktop": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The wire work coil induces currents in the pan. Removed the transformer previously listed for this job."
+    }
+   ]
+  },
+  "early/inkjet-printer": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Assembly pass reviewed Paper."
+    }
+   ]
+  },
+  "support/heat-exchanger": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "The 1771 milestone is Weigel’s water-jacketed condenser. The same heat-transfer principle is used in air conditioning, heat pumps and binary geothermal plants.",
+     "source": "https://americanhistory.si.edu/collections/object/nmah_729033"
+    }
+   ]
+  },
+  "support/hash-table": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Dumey published a lookup method in 1956. Documented uses include the search lexicon, a relational hash index and an operating system’s directory cache.",
+     "source": "https://bitsavers.computerhistory.org/magazines/Computers_And_Automation/195612.pdf"
+    }
+   ]
+  },
+  "canon/contact-lenses": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Fick’s early contact lens was made of glass. The card already explains refraction."
+    },
+    {
+     "rule": "component",
+     "note": "Boris approved the link. Added Glass to the assembly."
+    }
+   ],
+   "question": {
+    "id": "add-part",
+    "text": "Add Glass to Asimov’s Contact lenses parts list?",
+    "options": [
+     "Add Glass",
+     "Leave the current list"
+    ]
+   }
+  },
+  "canon/xerography": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The copier deposits the image on a sheet. The current parts list covers the coated plate."
+    },
+    {
+     "rule": "component",
+     "note": "Boris approved the link. Added Paper to the assembly."
+    }
+   ],
+   "question": {
+    "id": "add-part",
+    "text": "Add Paper to Asimov’s Xerography parts list?",
+    "options": [
+     "Add Paper",
+     "Leave the current list"
+    ]
+   }
+  },
+  "inventions/zipper": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The slider and interlocking teeth are described on the front. Neither has a reusable part card in this deck."
+    }
+   ]
+  },
+  "inventions/drywall": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Paper is linked. The gypsum core remains in the description because the board has no gypsum card."
+    }
+   ]
+  },
+  "inventions/container-shipping": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The ship and handling crane have cards. The shipping container itself is described on the front and has no separate card."
+    }
+   ]
+  },
+  "inventions/quadcopter-drone": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Dated the uncrewed card to Keyence’s July 1989 Gyrosaucer release in Japan. This dates a commercial model, and leaves absolute priority open.",
+     "source": "https://webdesk.jsa.or.jp/pdf/dev/md_5551.pdf"
+    },
+    {
+     "rule": "milestone",
+     "note": "Parrot’s own timeline identifies 2010 as the launch of its phone-controlled AR.Drone.",
+     "source": "https://www.parrot.com/assets/s3fs-public/2019-01/2016referencedocument.pdf"
+    }
+   ]
+  },
+  "inventions/sleep-apnoea-mask": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "A 2019 study estimated that 936 million adults aged 30–69 worldwide had obstructive sleep apnoea, including 425 million with moderate or severe disease. These figures measure disease prevalence. CPAP use is a separate measure.",
+     "source": "https://pubmed.ncbi.nlm.nih.gov/31300334/"
+    }
+   ]
+  },
+  "inventions/satellite-distress-location": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Cospas-Sarsat is the international rescue system. A boat owner can activate a distress beacon called an EPIRB, or a hiker can carry a personal locator beacon. Satellites relay the alert to rescue services. NOAA credits the system with helping rescue over 63,000 people worldwide since 1982.",
+     "source": "https://www.sarsat.noaa.gov/sarsat-us-rescues/"
+    }
+   ]
+  },
+  "inventions/aortic-stent-graft": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "A coronary stent props a narrowed artery open. An aortic stent graft has a fabric lining that carries blood past a bulge and takes pressure off the weakened wall. The lining gives the device a second job and supports a separate card.",
+     "source": "https://my.clevelandclinic.org/health/articles/22486-stent"
+    }
+   ]
+  },
+  "inventions/high-pressure-food-preservation": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Equipment maker Hiperbaric estimated nearly 600 industrial units installed worldwide by the end of 2023. That establishes commercial use in foods such as packaged juice and guacamole. Its share of food preservation overall is unclear. I would put it below routine, field-wide practices.",
+     "source": "https://www.hiperbaric.com/wp-content/uploads/2024/04/HP_Sustainability-Report_2023_ENG.pdf"
+    }
+   ]
+  },
+  "inventions/speech-to-text-dictation": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "The 1990 card dates general-purpose dictation with pauses between words. Later systems recognised continuous speech. By 2012 Google had put deep neural networks into phone speech recognition. Added this later change to the front and to the assembly.",
+     "source": "https://research.google/blog/speech-recognition-and-deep-learning/?m=1"
+    }
+   ]
+  },
+  "inventions/automatic-milking": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Most US milk still came from farms using other systems in the latest USDA comparison. In 2021, farms using robotic milking accounted for 6% of US milk production. Ordinary milking machines were widespread long before robots could attach the cups themselves.",
+     "source": "https://ers.usda.gov/media/20832/err-356.pdf?v=23756"
+    },
+    {
+     "rule": "milestone",
+     "note": "The new step in 1992 was attaching the cups automatically. Sensors guide a robot arm to each teat. Conventional machines already used a vacuum pump to draw the milk.",
+     "source": "https://communications.lely.com/media/filer_public/72/d4/72d4ae24-7f7b-440c-84af-01d2d7a80715/fms_melkwinning_brochure_en.pdf"
+    }
+   ]
+  },
+  "inventions/friction-stir-welding": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "TWI documents production use for aluminium ship panels and railway car bodies. Its advantage is making long seams without melting the plates. I found evidence for those applications but no basis for calling it the usual way to weld.",
+     "source": "https://www.twi-global.com/what-we-do/research-and-technology/technologies/welding-joining-and-cutting/friction-welding/friction-stir-welding/industrial-applications"
+    }
+   ]
+  },
+  "inventions/suction-wound-dressing": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Solventum reports that its vacuum dressing system has been used to treat over 10 million wounds since 1995. This is a count of wounds treated by one product family. It establishes substantial clinical use.",
+     "source": "https://www.solventum.com/content/dam/public/language-masters/en/msb/document/2025/solventum-30-year-innovation-graphic-ms-npwt-en.pdf"
+    }
+   ]
+  },
+  "inventions/micromirror-projector": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Texas Instruments reported in 2016 that nearly 90% of the world’s digital cinema screens used its micromirror technology. That gives this mechanism a field-wide use in cinemas alone.",
+     "source": "https://www.ti.com/lit/ml/dlpb010e/dlpb010e.pdf"
+    },
+    {
+     "rule": "component",
+     "note": "Added the chip that addresses the mirrors and the electrostatic attraction that tilts them. These perform different jobs from reflecting light.",
+     "source": "https://www.ti.com/pdfs/dlpdmd/133_ieeeir.pdf"
+    }
+   ]
+  },
+  "inventions/retinal-optical-tomography": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "MIT describes optical coherence tomography as standard care in ophthalmology, with tens of millions of procedures each year. It lets eye clinicians follow changes in individual retinal layers across visits.",
+     "source": "https://www.eecs.mit.edu/james-fujimoto-named-2022-recipient-of-the-ieee-medal-for-innovations-in-healthcare-technology/"
+    }
+   ]
+  },
+  "inventions/optical-recycling-sorter": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Added Conveyor belt. It carries packages under this sorter’s sensor, carries excavated rock out of a tunnel boring machine, and moves food packs through Birdseye’s double-belt freezer. Those are three distinct users of the belt.",
+     "source": "https://ageconsearch.umn.edu/record/358654/files/ICEP-Monograph35-FoodIndustries.pdf"
+    }
+   ]
+  },
+  "inventions/clear-aligner-treatment": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Yes. Invisalign is the brand behind the 1999 milestone. Align reported about 22.1 million Invisalign patients treated through 2025. The generic title also covers competing clear aligner systems.",
+     "source": "https://investor.aligntech.com/static-files/a9ccfc89-882d-4565-b679-8421d5464c9b"
+    }
+   ]
+  },
+  "inventions/content-delivery-network": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Netflix reported in 2016 that its own content delivery network carried all of its video traffic, then over 125 million viewing hours per day. This is an example of what the network delivers, independent of the Akamai launch on the card.",
+     "source": "https://about.netflix.com/en/news/how-netflix-works-with-isps-around-the-globe-to-deliver-a-great-viewing-experience?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text"
+    }
+   ]
+  },
+  "inventions/regenerating-diesel-filter": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "PSA alone had put its regenerating particulate filter in three million diesel vehicles by 2009. A catalytic converter treats exhaust gases. This filter physically traps soot and periodically burns off the deposit.",
+     "source": "https://www.media.stellantis.com/em-en/psa-archive/press/psa-peugeot-citroen-has-sold-more-than-3-million-hdi-diesel-engines-fitted"
+    }
+   ]
+  },
+  "inventions/aircraft-position-broadcast": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Yes in US controlled airspace. The FAA calls ADS-B its preferred surveillance method nationwide. Aircraft broadcast their own position, which also gives controllers coverage in places where ground radar was impractical.",
+     "source": "https://www.faa.gov/air_traffic/technology/adsb/atc"
+    }
+   ]
+  },
+  "inventions/dual-clutch-transmission": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "BorgWarner’s Chinese joint venture delivered its three-millionth dual-clutch module in 2019. The two clutches let a car prepare its next gear while the current gear is still driving the wheels. There is a sizeable production base for this mechanism.",
+     "source": "https://www.borgwarner.com/newsroom/press-releases/2019/10/09/borgwarner-united-transmission-systems-celebrates-10-year-anniversary-significant-production-milestone"
+    },
+    {
+     "rule": "field-use",
+     "note": "Most battery-electric cars drive the wheels through one fixed gear ratio. They have no need to preselect a second gear or hand power between clutches. See the US EPA Automotive Trends Report, section 4.",
+     "source": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P101HVIJ.TXT"
+    },
+    {
+     "rule": "impact-evidence",
+     "note": "Volkswagen reported that more than 40% of new Golfs in Germany had a dual-clutch gearbox in 2018. Across all its brands, over 26 million customers had bought one by then. That establishes widespread use in combustion cars such as the Golf. A separate card turns on whether preselecting the next gear earns its own place beside the automatic transmission.",
+     "source": "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2018-12-05-15-jahre-volkswagen-doppelkupplungsgetriebe-dsg-leitete-in-europa-den-siegeszug-der-automatik-ein"
+    }
+   ]
+  },
+  "inventions/electronic-tax-invoice": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "Chile’s tax authority reports that all invoices issued in the country are electronic and over 1.76 million taxpayers are registered issuers. Signed, numbered records let it prefill VAT returns. The editorial choice is whether that change in tax administration merits a card.",
+     "source": "https://www.sii.cl/noticias/2026/121126noti02aav.htm"
+    }
+   ]
+  },
+  "inventions/wide-area-satellite-navigation-correction": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "It is an augmentation of GPS. The additional job is checking whether the guidance is trustworthy enough to land. The FAA reports more than 4,000 runway ends accessible in poor weather using WAAS vertical guidance. I would keep the separate card for that aviation capability.",
+     "source": "https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/waas/benefits"
+    }
+   ]
+  },
+  "inventions/household-water-purification-packet": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "P&G reports that its humanitarian programme has provided 25 billion litres of clean water. The packet handles muddy water by clumping suspended dirt as well as disinfecting it. Litres delivered are the measure here.",
+     "source": "https://us.pg.com/blogs/global-citizen-festival/"
+    }
+   ]
+  },
+  "inventions/agrivoltaics": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "Dropped after review. Sharing a field with crops did not justify another solar card here."
+    }
+   ]
+  },
+  "inventions/platform-clinical-trial": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "Dropped after review. Shared controls and changing treatment arms can be explained as a design within a randomised controlled trial."
+    }
+   ]
+  },
+  "inventions/photon-counting-ct": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "As with the stent graft, the case for a separate card rests on what the changed part lets the clinician do. Here the detector reports photon energy, allowing materials in a slice to be distinguished.",
+     "source": "https://www.siemens-healthineers.com/press/releases/naeotomalpha"
+    }
+   ]
+  },
+  "inventions/remote-control-tower": {
+   "decisions": [
+    {
+     "rule": "refinement",
+     "note": "The same capability test applies here. One centre can control an airfield more than 150 km away. Moving the cameras matters if shared staffing changes which airfields can have control service.",
+     "source": "https://lfv.se/en/services/airport-services/remote-tower-services"
+    }
+   ]
+  },
+  "inventions/laser-weeding": {
+   "decisions": [
+    {
+     "rule": "impact-evidence",
+     "note": "The manufacturer reports over 100 growers operating the implement. That establishes use on working farms while leaving open whether the change from a blade to light deserves another card.",
+     "source": "https://carbonrobotics.com/laserweeder"
+    }
+   ]
+  },
+  "inventions/mobile-phone": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "Moved lithium-ion to the later battery position and linked the original rechargeable pack to Storage battery.",
+     "source": "https://blog.sciencemuseum.org.uk/batteries-not-included/"
+    }
+   ]
+  },
+  "inventions/video-game-console": {
+   "decisions": [
+    {
+     "rule": "milestone",
+     "note": "The original Odyssey used discrete transistors. Integrated circuits now appear as a later implementation of the game logic.",
+     "source": "https://www.digitpress.com/library/magazines/video_games/video_games_feb83.pdf"
+    }
+   ]
+  },
+  "inventions/solar-farm": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Qualified the tracker motor. The assembly includes it only at sites with moving mounts.",
+     "source": "https://www.energy.gov/cmei/systems/solar-photovoltaic-system-design-basics"
+    }
+   ]
+  },
+  "early/computer-mouse": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Removed the host computer and the ball-bearing proxy. Engelbart and English’s 1964 mouse tracked motion with two wheels and had a selection button. Surface grip turns the wheels, so the effect is Friction.",
+     "source": "https://www.sri.com/75-years-of-innovation/75-years-of-innovation-the-computer-mouse/"
+    }
+   ]
+  },
+  "canon/alternating-currents": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Kept the AC power system as an assembly. Electric generators and Transformer both work by Electromagnetic induction. Electric motors links to Electrical motion, the force on a current in a magnetic field. These effects are visible one layer down."
+    }
+   ],
+   "question": {
+    "id": "ac-system-or-effect",
+    "text": "The card describes alternating current and an induction motor. Its list describes a power system containing a generator, transformer and motor. Which meaning should the board use?",
+    "options": [
+     "Keep the AC power system as an assembly",
+     "Use the current as a phenomenon and retire the system-level parts"
+    ]
+   }
+  },
+  "canon/improved-steam-engine": {
+   "decisions": [
+    {
+     "rule": "role",
+     "note": "Kept the speed-control part. Its Centrifugal governor card explains Centrifugal force, so the engine now inherits that effect through the governor."
+    }
+   ],
+   "question": {
+    "id": "governor-inherited-effect",
+    "text": "The engine uses a centrifugal governor. The governor already explains why its weights swing outward as it spins. Remove the duplicate centrifugal-force link from the engine?",
+    "options": [
+     "Keep the effect on the governor only",
+     "Keep both effect links"
+    ]
+   }
+  },
+  "canon/refrigerators": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Kept the refrigerator list as you voted. Heat exchanger already exists (1771). Air conditioning, Heat pump and Geothermal power use it. You can change this ruling here if you want the coils on Refrigerators too."
+    }
+   ],
+   "question": {
+    "id": "fridge-coils",
+    "text": "The board already lists the compressor, refrigerant and expansion valve. Add Heat exchanger for the evaporator and condenser coils that move heat between the food compartment and the room?",
+    "options": [
+     "Add Heat exchanger",
+     "Leave the parts list as it is"
+    ]
+   }
+  },
+  "canon/electric-motors": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Removed Electric battery from the motor. Power belongs on the device that carries the battery. Electric bicycle and Electric car already list their own packs."
+    }
+   ],
+   "question": {
+    "id": "motor-external-supply",
+    "text": "The electric motor lists Electric battery as an internal part, so a motor installed in any appliance inherits a battery. Should the battery be listed on battery-powered devices instead?",
+    "options": [
+     "Remove the battery from the motor",
+     "Keep it on the motor"
+    ]
+   }
+  },
+  "canon/television-in-the-home": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The display now links to Cathode-ray display tube. The oscilloscope is another instrument that uses that tube.",
+     "source": "https://collection.sciencemuseumgroup.org.uk/objects/co31178/karl-ferdinand-brauns-braun-tube-1897"
+    }
+   ],
+   "question": {
+    "id": "display-tube-proxy",
+    "text": "Television in the home and Color television both list an Oscilloscope as their display. They use a cathode-ray display tube. Should a shared tube card replace these two links and also serve as a part of the oscilloscope?",
+    "options": [
+     "Use the tube on both TVs and the oscilloscope",
+     "Keep the existing display links"
+    ]
+   }
+  },
+  "canon/color-television": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The display now links to Cathode-ray display tube. The oscilloscope is another instrument that uses that tube.",
+     "source": "https://collection.sciencemuseumgroup.org.uk/objects/co31178/karl-ferdinand-brauns-braun-tube-1897"
+    }
+   ]
+  },
+  "canon/oscilloscope": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "The glass envelope, beam source and phosphor screen are now listed on Cathode-ray display tube. The historical instrument retains its external deflection coils. The glow is described on the phosphor screen.",
+     "source": "https://www.nobelprize.org/uploads/2018/06/braun-lecture.pdf"
+    }
+   ]
+  },
+  "canon/electromagnets": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Applied the Electric motors ruling to the coil. The battery supplies current from outside the electromagnet. Removing it here also keeps motors from inheriting a battery through their field coils."
+    }
+   ]
+  },
+  "canon/simple-electromagnet": {
+   "decisions": [
+    {
+     "rule": "component",
+     "note": "Applied the Electric motors ruling to the coil. The battery supplies current from outside the electromagnet. Removing it here also keeps motors from inheriting a battery through their field coils."
+    }
+   ]
+  }
+ }
+}

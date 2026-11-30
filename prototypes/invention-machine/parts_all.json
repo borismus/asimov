@@ -8,13 +8,6 @@
     "fill": "valve",
     "gap": null,
     "note": null
-   },
-   {
-    "part": null,
-    "job": "controls flow",
-    "fill": null,
-    "gap": "S-bend trap",
-    "note": "Key part (Cumming's 1775 patent): water left standing in the bend seals out sewer gas."
    }
   ],
   "phen": [
@@ -23,7 +16,7 @@
     "card": "hydrostatics"
    }
   ],
-  "flag": "New job 'cleans' (also dishwasher, vacuum cleaner, sewage treatment, and washing machine in another batch). Bowl and cistern left off: no card fits (porcelain bowls came a century later)."
+  "flag": ""
  },
  "dishwasher": {
   "job": "cleans",
@@ -31,9 +24,9 @@
    {
     "part": null,
     "job": "pumps water",
-    "fill": null,
-    "gap": "Centrifugal pump",
-    "note": "Shared gap: the pump that drives the spray; no pump card for water besides Savery's steam pump."
+    "fill": "centrifugal-pump",
+    "gap": null,
+    "note": null
    },
    {
     "part": null,
@@ -41,15 +34,17 @@
     "fill": "electric-motors",
     "gap": null,
     "note": "Electric home machines from the 1920s; Cochrane's were hand-cranked or steam-driven at first."
-   }
-  ],
-  "phen": [
+   },
    {
-    "effect": "reaction thrust",
-    "card": "conservation-momentum"
+    "part": "inlet valve",
+    "job": "controls flow",
+    "fill": "valve",
+    "gap": null,
+    "note": "In plumbed machines, the inlet valve admits the wash water."
    }
   ],
-  "flag": "New job 'cleans'. 'Centrifugal pump' gap I think 3+ new cards share (dishwasher, centre-pivot irrigation, washing machine, and likely others). Reaction thrust is what spins the spray arms."
+  "phen": [],
+  "flag": ""
  },
  "vacuum-cleaner": {
   "job": "cleans",
@@ -91,35 +86,30 @@
   "phen": [
    {
     "effect": "a chemical kills germs on contact",
-    "gap": "Antisepsis"
+    "card": "antisepsis"
    }
   ],
-  "flag": "Antisepsis is an existing gap (antiseptic surgery); kept here as the key effect. Chlorine gets no effect of its own (rule 24: it also bleaches, goes into PVC, etc.)."
+  "flag": ""
  },
  "zipper": {
   "job": "fastens",
-  "slots": [
-   {
-    "part": null,
-    "job": "fastens",
-    "fill": null,
-    "gap": "Slider",
-    "note": "Key part: the Y-shaped slider bends the two rows apart and wedges them together."
-   }
-  ],
+  "slots": [],
   "phen": [],
-  "flag": "Teeth material left off (brass, aluminium or nylon, varies). No nameable effect beyond the wedge; none."
+  "flag": ""
  },
  "sewage-treatment": {
   "job": "cleans",
-  "slots": [],
-  "phen": [
+  "slots": [
    {
-    "effect": "bacteria feed on dissolved filth and clump into sludge",
-    "gap": "Bacterial decomposition"
+    "part": "oxygen from the air",
+    "job": "supplies oxygen",
+    "fill": "oxygen",
+    "gap": null,
+    "note": "In activated sludge, aeration supplies oxygen to the microbes treating the water."
    }
   ],
-  "flag": "New job 'cleans'. No slots: the aeration tanks, blowers and settling tanks have no cards, and none is shared enough to earn one; the bacteria aren't a card either. Key effect left as a gap. Settling (an old 'Sedimentation' gap) left off."
+  "phen": [],
+  "flag": ""
  },
  "frozen-food": {
   "job": "preserves food",
@@ -130,6 +120,13 @@
     "fill": "refrigerators",
     "gap": null,
     "note": "Refrigerated plates or belts chill the packs."
+   },
+   {
+    "part": "double-belt freezer",
+    "job": "transports",
+    "fill": "conveyor-belt",
+    "gap": null,
+    "note": "The belts carry food packs through Birdseye’s belt version."
    }
   ],
   "phen": [
@@ -142,17 +139,9 @@
  },
  "plastics-polyethylene": {
   "job": "forms the body",
-  "slots": [
-   {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Ethylene",
-    "note": "Key ingredient: chains of ethylene molecules."
-   }
-  ],
+  "slots": [],
   "phen": [],
-  "flag": "Isotactic polymers (1953) is the later Ziegler polyethylene, not an ingredient (rule 6), and polymerization is how it's made (rule 4). Being mouldable when warm is a material property (rule 28): none."
+  "flag": ""
  },
  "gas-turbine-power-station": {
   "job": "makes electricity",
@@ -165,11 +154,11 @@
     "note": null
    },
    {
-    "part": "natural gas",
+    "part": null,
     "job": "stores chemical energy",
-    "fill": "oil-wells",
+    "fill": "natural-gas",
     "gap": null,
-    "note": "Oil wells stand in: natural gas has no card."
+    "note": null
    },
    {
     "part": "combined cycle",
@@ -181,48 +170,48 @@
    {
     "part": null,
     "job": "provides power",
-    "fill": null,
-    "gap": "Jet engine",
+    "fill": "jet-engine",
+    "gap": null,
     "note": null
-   }
-  ],
-  "phen": [
+   },
    {
-    "effect": "burns with oxygen from the air",
-    "card": "combustion-and-phlogiston-theory-refinement"
+    "part": "heat-recovery boiler",
+    "job": "makes steam",
+    "fill": "boiler",
+    "gap": null,
+    "note": "In later combined-cycle plants, exhaust from the gas turbine heats water for the steam turbine."
    }
   ],
-  "flag": "Natural gas has no card; oil-wells stands in (the gas comes up the same wells). A 'Natural gas' supporting card may be shared by 3+ new cards (this, LNG tanker, fracking, offshore oil platform). The existing 'Jet engine' gap (key part of jet planes) is what the gas turbine really is; turbines fills the rotating part."
+  "phen": [],
+  "flag": ""
  },
  "randomized-controlled-trial": {
   "job": "measures",
   "slots": [],
   "phen": [
    {
-    "effect": "chance spreads hidden differences evenly between groups",
-    "gap": "Probability"
+    "effect": "random allocation balances hidden differences on average",
+    "card": "probability"
    }
   ],
-  "flag": "Job: 'measures' is the nearest broad job (it measures whether a treatment works). No devices or techniques with cards. Probability is maths the practice carries out (rule 22), no card on the board."
+  "flag": ""
  },
  "credit-card": {
   "job": "makes payments",
   "slots": [
    {
-    "part": "chip",
+    "part": "magnetic stripe",
     "job": "stores data",
-    "fill": "microchips",
+    "fill": "magnetic-tape",
     "gap": null,
-    "note": "Added later (chip cards from the 1990s). The magnetic stripe (1960s) came first and has no card; Diners Club's 1950 card was printed cardboard."
+    "note": "Magnetic stripes were introduced after the first printed cards.",
+    "later": [
+     "microchips"
+    ]
    }
   ],
-  "phen": [
-   {
-    "effect": "a magnetized spot stays magnetized",
-    "card": "magnetic-hysteresis"
-   }
-  ],
-  "flag": "New job 'makes payments' (credit card, online shopping, and ATM and mobile payments in other batches). The phenomenon is for the magnetic stripe, which has no card so the effect sits on the card itself; drop it if Boris sees the stripe as too late a detail for a 1950 card."
+  "phen": [],
+  "flag": ""
  },
  "centre-pivot-irrigation": {
   "job": "supplies water",
@@ -251,18 +240,18 @@
    {
     "part": null,
     "job": "pumps water",
-    "fill": null,
-    "gap": "Centrifugal pump",
-    "note": "Shared gap: the well pump."
+    "fill": "centrifugal-pump",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [
    {
     "effect": "plants need water",
-    "gap": "Plants need water"
+    "card": "plants-need-water"
    }
   ],
-  "flag": "Irrigation isn't a slot (rule 6: same thing, mechanised). 'Plants need water' is the existing gap irrigation uses. Centrifugal pump: shared gap (see dishwasher)."
+  "flag": ""
  },
  "nuclear-submarine": {
   "job": "transports",
@@ -435,13 +424,6 @@
   "job": "forms the body",
   "slots": [
    {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Carbon fibre",
-    "note": "Key ingredient."
-   },
-   {
     "part": "resin",
     "job": "is an ingredient",
     "fill": "bakelite",
@@ -450,7 +432,7 @@
    }
   ],
   "phen": [],
-  "flag": "Bakelite as a stand-in for the resin is uncertain; the alternative is a 'Synthetic resin' gap, which fibreglass boats and wind-turbine blades may share. Fibres carrying load in a resin is a material property: no effect."
+  "flag": ""
  },
  "drip-irrigation": {
   "job": "supplies water",
@@ -461,26 +443,15 @@
     "fill": "plastics-polyethylene",
     "gap": null,
     "note": null
-   },
-   {
-    "part": null,
-    "job": "controls flow",
-    "fill": null,
-    "gap": "Dripper",
-    "note": "Key part: the zigzag emitter set into the tube."
    }
   ],
   "phen": [
    {
-    "effect": "water squeezed through a long narrow channel loses its pressure to friction",
-    "gap": "Fluid friction"
-   },
-   {
     "effect": "plants need water",
-    "gap": "Plants need water"
+    "card": "plants-need-water"
    }
   ],
-  "flag": "Fluid friction is kept as the dripper's key effect (the Friction card is dry sliding friction, not flow in a pipe). Uncertain whether Boris wants it."
+  "flag": ""
  },
  "fax-machine": {
   "job": "communicates",
@@ -498,6 +469,13 @@
     "fill": "telephone",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "receiving paper",
+    "job": "takes the print",
+    "fill": "paper",
+    "gap": null,
+    "note": "The receiving machine reproduces the page on a fresh sheet."
    }
   ],
   "phen": [],
@@ -512,37 +490,23 @@
     "fill": "sodium-and-potassium",
     "gap": null,
     "note": "The WHO drink has sodium and potassium salts."
-   },
-   {
-    "part": null,
-    "job": "supplies a nutrient",
-    "fill": null,
-    "gap": "Glucose",
-    "note": "Key ingredient: sugar carries the salt in with it."
    }
   ],
   "phen": [
    {
     "effect": "the gut pulls salt and sugar in together",
-    "gap": "Sodium-glucose co-transport"
+    "card": "sodium-glucose-cotransport"
    },
    {
     "effect": "small molecules seep through a membrane",
     "card": "osmosis"
    }
   ],
-  "flag": "Sodium-and-potassium is an element card standing for their salts. Co-transport is the key effect, no card."
+  "flag": ""
  },
  "email": {
   "job": "communicates",
   "slots": [
-   {
-    "part": null,
-    "job": "computes",
-    "fill": "computer",
-    "gap": null,
-    "note": "Stand-in for the time-shared computers that held the mailboxes."
-   },
    {
     "part": "network",
     "job": "communicates",
@@ -552,7 +516,7 @@
    }
   ],
   "phen": [],
-  "flag": "The Computer card (1930) is Bush's analogue machine, so it's a loose stand-in; the barcode scanner uses it the same way. No nameable effect."
+  "flag": ""
  },
  "graphical-user-interface": {
   "job": "takes input",
@@ -563,24 +527,10 @@
     "fill": "computer-mouse",
     "gap": null,
     "note": null
-   },
-   {
-    "part": "bitmap",
-    "job": "stores data",
-    "fill": "dram",
-    "gap": null,
-    "note": "Every dot on the screen is a bit in memory."
-   },
-   {
-    "part": "screen",
-    "job": "shows the image",
-    "fill": "oscilloscope",
-    "gap": null,
-    "note": "The cathode-ray tube card."
    }
   ],
   "phen": [],
-  "flag": "Own job uncertain: 'takes input' (what else could fill it: a command line); 'shows the image' would also fit. No nameable effect."
+  "flag": ""
  },
  "pulse-oximeter": {
   "job": "monitors health continuously",
@@ -610,14 +560,14 @@
   "phen": [
    {
     "effect": "oxygen-rich blood lets more red light through than oxygen-poor blood",
-    "gap": "Haemoglobin colour"
+    "card": "haemoglobin-absorption"
    },
    {
     "effect": "each heartbeat swells the arteries",
     "card": "blood-circulation"
    }
   ],
-  "flag": "Haemoglobin colour is the key effect with no card. The pulse is a body process the device works with (rule 25)."
+  "flag": ""
  },
  "waterproof-breathable-fabric": {
   "job": "protects",
@@ -645,13 +595,6 @@
   "slots": [
    {
     "part": null,
-    "job": "measures",
-    "fill": null,
-    "gap": "Wheel-speed sensor",
-    "note": "Key part: a toothed ring passing a magnetic pickup."
-   },
-   {
-    "part": null,
     "job": "computes",
     "fill": "microchips",
     "gap": null,
@@ -675,7 +618,7 @@
     "card": "electromagnetic-induction"
    }
   ],
-  "flag": "Induction is the wheel-speed sensor's effect, on the invention because the sensor has no card. The brakes themselves (hydraulic) have no card."
+  "flag": ""
  },
  "hepatitis-b-vaccine": {
   "job": "prevents disease",
@@ -706,11 +649,14 @@
     "note": null
    },
    {
-    "part": null,
+    "part": "rechargeable pack",
     "job": "stores electricity",
-    "fill": "lithium-ion-battery",
+    "fill": "storage-battery",
     "gap": null,
-    "note": "Added later: the DynaTAC ran on nickel-cadmium, which has no card."
+    "note": "Early handsets used rechargeable nickel-cadmium packs. Later handsets use lithium-ion cells.",
+    "later": [
+     "lithium-ion-battery"
+    ]
    },
    {
     "part": null,
@@ -727,24 +673,12 @@
     "note": null
    }
   ],
-  "phen": [
-   {
-    "effect": "a radio signal fades with distance, so far-apart cells can reuse a frequency",
-    "gap": "Inverse-square law"
-   }
-  ],
-  "flag": "Uncertain: the cell idea is a technique, but it works by signals fading with distance; kept as the key effect with no card. Masts are the network, not the phone. Telephone not used as a slot (rule 6); its microphone and receiver are."
+  "phen": [],
+  "flag": ""
  },
  "internet": {
   "job": "communicates",
   "slots": [
-   {
-    "part": "routers",
-    "job": "computes",
-    "fill": "microchips",
-    "gap": null,
-    "note": null
-   },
    {
     "part": "lines",
     "job": "communicates",
@@ -758,13 +692,20 @@
    {
     "part": null,
     "job": "communicates",
-    "fill": null,
-    "gap": "Packet switching",
-    "note": "Key technique: messages chopped into labelled packets."
+    "fill": "packet-switching",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "gateways between networks",
+    "job": "communicates",
+    "fill": "network-router",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [],
-  "flag": "Packet switching is the key technique with no card (rule 3: a practice's parts are its techniques)."
+  "flag": ""
  },
  "flash-memory": {
   "job": "stores data",
@@ -782,13 +723,6 @@
     "fill": "transistor",
     "gap": null,
     "note": null
-   },
-   {
-    "part": null,
-    "job": "stores electricity",
-    "fill": null,
-    "gap": "Floating gate",
-    "note": "Key part: the sealed island that traps the charge."
    }
   ],
   "phen": [
@@ -797,7 +731,7 @@
     "card": "particles-as-waves"
    }
   ],
-  "flag": "Integrated circuits' slot job 'computes' follows the DRAM entry."
+  "flag": ""
  },
  "rapid-test-strip": {
   "job": "diagnoses",
@@ -817,10 +751,10 @@
    },
    {
     "effect": "an antibody binds only its own target",
-    "gap": "Antibody specificity"
+    "card": "antibody-specificity"
    }
   ],
-  "flag": "Antibody specificity is an existing gap (radioimmune assay); this makes 2 uses, and it's the key effect here. Antibodies and the coloured gold particles have no cards."
+  "flag": ""
  },
  "world-wide-web": {
   "job": "communicates",
@@ -830,18 +764,18 @@
     "job": "communicates",
     "fill": "internet",
     "gap": null,
-    "note": null
+    "note": "Carries requests to the server and pages back to the browser."
    },
    {
-    "part": "servers and browsers",
-    "job": "computes",
-    "fill": "personal-computer",
+    "part": null,
+    "job": "links documents",
+    "fill": "hypertext",
     "gap": null,
-    "note": null
+    "note": "Readers follow a reference from a passage to another document."
    }
   ],
   "phen": [],
-  "flag": "Hypertext (pages with links) is the web's key technique; left off because no shared job fits it ('stores data' is the nearest). Could be a key-part gap."
+  "flag": ""
  },
  "online-shopping": {
   "job": "makes payments",
@@ -884,22 +818,18 @@
    {
     "part": null,
     "job": "makes light",
-    "fill": null,
-    "gap": "Phosphor",
+    "fill": "phosphor",
+    "gap": null,
     "note": "Yellow coating over the chip."
    }
   ],
   "phen": [
    {
-    "effect": "a coating soaks up blue light and glows yellow",
-    "gap": "Fluorescence"
-   },
-   {
     "effect": "blue and yellow light together look white",
     "card": "color-vision"
    }
   ],
-  "flag": "Phosphor gap should merge with the existing 'Phosphor screen' gap (oscilloscope key part); with night vision too that's 3+ uses. Fluorescence has no card; key effect."
+  "flag": ""
  },
  "wi-fi": {
   "job": "communicates",
@@ -938,13 +868,6 @@
     "note": null
    },
    {
-    "part": null,
-    "job": "accelerates particles",
-    "fill": null,
-    "gap": "Accelerating grids",
-    "note": "Key part: charged grids that fling the ions out."
-   },
-   {
     "part": "solar panels",
     "job": "makes electricity",
     "fill": "photovoltaic-cells",
@@ -962,7 +885,7 @@
     "card": "positive-negative-charge"
    }
   ],
-  "flag": "Uncertain: slot job for the xenon (it's reaction mass, not fuel; 'provides thrust' is the nearest). Solar panels are the spacecraft's, arguably not the thruster's part. Stripping electrons off xenon (electron-impact ionization) left off: no card states it directly."
+  "flag": ""
  },
  "continuous-glucose-monitor-insulin-pump": {
   "job": "monitors health continuously",
@@ -1013,7 +936,7 @@
    },
    {
     "part": null,
-    "job": "records media",
+    "job": "compresses data",
     "fill": "compressed-media",
     "gap": null,
     "note": null
@@ -1026,15 +949,22 @@
     "note": null
    },
    {
-    "part": null,
-    "job": "computes",
-    "fill": "personal-computer",
+    "part": "voice input",
+    "job": "turns sound into current",
+    "fill": "microphone",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "voice output",
+    "job": "turns current into sound",
+    "fill": "loudspeaker",
     "gap": null,
     "note": null
    }
   ],
   "phen": [],
-  "flag": "New job 'compresses data' (compressed media in video calling, streaming video, portable music player, digital camera); otherwise 'stores data' is nearest. Persistence of vision follows motion pictures' link (now on the stroboscopic-effect card)."
+  "flag": ""
  },
  "smartphone": {
   "job": "communicates",
@@ -1068,11 +998,11 @@
     "note": null
    },
    {
-    "part": "camera chip",
+    "part": "camera module",
     "job": "records media",
-    "fill": "ccd",
+    "fill": "digital-camera",
     "gap": null,
-    "note": "Phones use CMOS sensors; CCD is the image-sensor card."
+    "note": "The module contains the lens and image sensor. Sensor types are listed on Digital camera."
    },
    {
     "part": null,
@@ -1084,13 +1014,48 @@
    {
     "part": null,
     "job": "measures",
-    "fill": null,
-    "gap": "Accelerometer",
-    "note": "Shared gap: a microscopic weight on springs in a chip."
+    "fill": "accelerometer",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "controls",
+    "fill": "operating-system",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "voice input",
+    "job": "turns sound into current",
+    "fill": "microphone",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "earpiece and speaker",
+    "job": "turns current into sound",
+    "fill": "loudspeaker",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "built-in storage",
+    "job": "stores data",
+    "fill": "flash-memory",
+    "gap": null,
+    "note": "Flash keeps apps, photographs and other files when the phone is off."
+   },
+   {
+    "part": "working memory",
+    "job": "stores data",
+    "fill": "dram",
+    "gap": null,
+    "note": "Running programs use working memory while the phone is on."
    }
   ],
   "phen": [],
-  "flag": "Accelerometer gap I think 3+ new cards share (smartphone, airbag crash sensor, quadcopter, ICBM and self-driving car guidance). Its effect (weight on springs, Hooke's law) sits on the phone while the accelerometer has no card; move it there if one is made. The touchscreen's charge effect stays on the touchscreen."
+  "flag": ""
  },
  "quadcopter-drone": {
   "job": "flies",
@@ -1114,35 +1079,42 @@
     "job": "stores electricity",
     "fill": "lithium-ion-battery",
     "gap": null,
-    "note": null
+    "note": "Rechargeable lithium packs belong to later models."
    },
    {
     "part": null,
     "job": "holds direction",
     "fill": "gyroscope",
     "gap": null,
-    "note": "Tiny vibrating chip gyroscopes; the Gyroscope card is the only one of its kind."
+    "note": "The 1989 Gyrosaucer used a mechanical gyroscope. Later models used chip sensors."
    },
    {
     "part": null,
     "job": "computes",
     "fill": "microchips",
     "gap": null,
-    "note": null
+    "note": "Shown for later camera quadcopters."
    },
    {
     "part": null,
     "job": "records media",
     "fill": "digital-camera",
     "gap": null,
-    "note": null
+    "note": "Shown for later camera quadcopters."
    },
    {
     "part": null,
     "job": "measures",
-    "fill": null,
-    "gap": "Accelerometer",
-    "note": null
+    "fill": "accelerometer",
+    "gap": null,
+    "note": "Shown for later camera quadcopters."
+   },
+   {
+    "part": "flight stabilisation",
+    "job": "controls",
+    "fill": "flight-control-software",
+    "gap": null,
+    "note": "Shown for later camera quadcopters."
    }
   ],
   "phen": [
@@ -1151,45 +1123,34 @@
     "card": "conservation-momentum"
    }
   ],
-  "flag": "Uncertain: the counter-rotation effect is angular momentum; Conservation of momentum is the nearest card. Lift stays on the wing."
+  "flag": ""
  },
  "deep-learning": {
   "job": "computes",
   "slots": [
    {
-    "part": "graphics chips",
+    "part": "feedforward units",
     "job": "computes",
-    "fill": "microchips",
+    "fill": "perceptron",
     "gap": null,
-    "note": null
+    "note": "Layered networks use a generalisation of the perceptron, with an activation that permits gradient training."
    }
   ],
   "phen": [
    {
-    "effect": "the slope of the error shows which way to nudge each setting",
+    "effect": "feedback from the output error guides the next training adjustment",
+    "card": "cybernetics"
+   },
+   {
+    "effect": "the chain rule traces how each weight affects the training error",
     "card": "calculus"
    }
   ],
-  "flag": "Calculus (gradients) is maths the practice carries out (rule 22). Neural networks are the card itself (rule 6), not a slot."
+  "flag": ""
  },
  "mrna-vaccines": {
   "job": "prevents disease",
-  "slots": [
-   {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Messenger RNA",
-    "note": "Key ingredient: the instructions for one virus protein."
-   },
-   {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Lipid nanoparticles",
-    "note": "The fat bubbles that carry the RNA into cells."
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "a cell follows genes put into it",
@@ -1200,7 +1161,7 @@
     "card": "vaccination"
    }
   ],
-  "flag": "Two key ingredients with no cards; keep only messenger RNA if one key part is the limit. How the RNA is made (rule 4) is left off."
+  "flag": ""
  },
  "refrigerated-transport": {
   "job": "preserves food",
@@ -1306,6 +1267,13 @@
     "fill": "electric-motors",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "cooling and condensing coils",
+    "job": "carries heat",
+    "fill": "heat-exchanger",
+    "gap": null,
+    "note": "One coil absorbs heat from indoor air. The other releases it outside."
    }
   ],
   "phen": [
@@ -1333,9 +1301,16 @@
    {
     "part": null,
     "job": "pumps water",
-    "fill": null,
-    "gap": "Centrifugal pump",
+    "fill": "centrifugal-pump",
+    "gap": null,
     "note": null
+   },
+   {
+    "part": "water inlet",
+    "job": "controls flow",
+    "fill": "valve",
+    "gap": null,
+    "note": "Automatic washers open the inlet valves to fill the tub."
    }
   ],
   "phen": [
@@ -1344,7 +1319,7 @@
     "card": "centrifugal-force"
    }
   ],
-  "flag": "NEW JOB 'cleans': washing machine, dishwasher, vacuum cleaner (and arguably sewage treatment, water chlorination) would use it; 'cleans exhaust' is too narrow. Drum and detergent have no card; detergent is shared only with the dishwasher, so left off."
+  "flag": ""
  },
  "tower-crane": {
   "job": "transports",
@@ -1376,13 +1351,6 @@
   "job": "forms the body",
   "slots": [
    {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Gypsum plaster",
-    "note": "key part, no card"
-   },
-   {
     "part": "facing sheets",
     "job": "is an ingredient",
     "fill": "paper",
@@ -1393,14 +1361,14 @@
   "phen": [
    {
     "effect": "plaster sets hard as its crystals regrow with water",
-    "gap": "Hydration"
+    "card": "hydration"
    },
    {
     "effect": "water locked in the crystals boils off and soaks up the fire's heat",
     "card": "latent-heat"
    }
   ],
-  "flag": "Hydration gap is the same one Portland cement already names. Latent heat is a stand-in for the fire-resistance effect (it is really dehydration of the crystals then boiling); drop if too loose."
+  "flag": ""
  },
  "prestressed-concrete": {
   "job": "bears the load",
@@ -1432,13 +1400,6 @@
   "job": "treats illness",
   "slots": [
    {
-    "part": "anticoagulant",
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Sodium citrate",
-    "note": "key part, no card: stops clotting by taking up calcium"
-   },
-   {
     "part": "cold store",
     "job": "preserves food",
     "fill": "refrigerators",
@@ -1448,11 +1409,11 @@
   ],
   "phen": [
    {
-    "effect": "the body attacks blood of the wrong type",
-    "card": "tissue-transplantation"
+    "card": "blood-types",
+    "effect": "incompatible blood groups can cause red cells to clump"
    }
   ],
-  "flag": "'preserves food' is the nearest job for keeping blood cold; suggest broadening it to 'preserves' (blood bank, frozen food). Tissue transplantation is a stand-in for blood groups (rule 9, the only card for rejection); a 'Blood groups' card would be better. Clotting needing calcium is folded into the citrate gap."
+  "flag": ""
  },
  "cruise-missile": {
   "job": "explodes",
@@ -1462,7 +1423,7 @@
     "job": "provides thrust",
     "fill": "turbofan-jet-engine",
     "gap": null,
-    "note": "added later: the first (V-1) used a pulsejet; the Jet engine key-part gap on Jet planes is the same part"
+    "note": "Turbofan engines were adopted later."
    },
    {
     "part": null,
@@ -1642,27 +1603,19 @@
    {
     "part": null,
     "job": "measures",
-    "fill": null,
-    "gap": "Accelerometer",
+    "fill": "accelerometer",
+    "gap": null,
     "note": "inertial guidance"
    }
   ],
   "phen": [],
-  "flag": "Ballistic coast linked to Universal gravitation as 'orbit' is for satellites; drop if it reads as a general law (rule 28). Guidance computer not in the text, left off."
+  "flag": ""
  },
  "spandex": {
   "job": "forms the body",
-  "slots": [
-   {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Polyurethane",
-    "note": "key part, no card"
-   }
-  ],
+  "slots": [],
   "phen": [],
-  "flag": "Hooke's law (elasticity) is a stand-in for rubber-like elasticity of coiled chains; it is the board's elasticity card."
+  "flag": ""
  },
  "aluminium-drink-can": {
   "job": "holds the contents",
@@ -1685,33 +1638,25 @@
  },
  "high-yield-dwarf-wheat-and-rice": {
   "job": "grows food",
-  "slots": [
-   {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Dwarfing genes",
-    "note": "key part, no card: bred in from Japanese wheat and Taiwanese rice"
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "the plant ignores part of a growth hormone's signal, so stalks stay short",
     "card": "gibberellins"
    }
   ],
-  "flag": "Fertilizer is what it's grown with (rule 4), not a part. Wheat/rice themselves have no card."
+  "flag": ""
  },
  "beta-blockers": {
   "job": "treats illness",
   "slots": [],
   "phen": [
    {
-    "effect": "adrenaline speeds the heart by fitting receptors that a drug can block",
-    "card": "hormones"
+    "effect": "a drug occupies a receptor and blocks the usual signal",
+    "card": "drug-receptors"
    }
   ],
-  "flag": "No ingredient has a card. Possible shared effect gap 'Drug receptors' (a drug fits a cell's receptor, switching it on or blocking it): Beta blockers, GLP-1 drugs, SSRIs, and on the board Morphine (currently Endorphins). Used Hormones as the stand-in here."
+  "flag": ""
  },
  "night-vision-goggles": {
   "job": "detects objects",
@@ -1732,21 +1677,14 @@
    },
    {
     "part": null,
-    "job": "amplifies a signal",
-    "fill": null,
-    "gap": "Electron multiplier",
-    "note": "key part, no card (microchannel plate); photomultiplier tubes share it"
-   },
-   {
-    "part": null,
     "job": "makes light",
-    "fill": null,
-    "gap": "Phosphor screen",
-    "note": "same gap as Oscilloscope's key part"
+    "fill": "phosphor",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [],
-  "flag": "Own job follows Thermal camera. Photoelectric effect sits with Photocell (rule 23); electron multiplication and phosphor glow belong to the two gap parts' future cards. 'Phosphor screen' is already a key-part gap on Oscilloscope; 'Electron multiplier' would also serve photomultipliers and PET scanner detectors."
+  "flag": ""
  },
  "mammography": {
   "job": "diagnoses",
@@ -1808,9 +1746,12 @@
    {
     "part": "game circuits",
     "job": "computes",
-    "fill": "integrated-circuits",
+    "fill": "transistor",
     "gap": null,
-    "note": null
+    "note": "The first home console used discrete transistors to generate the moving spots. Later consoles put game logic on chips.",
+    "later": [
+     "integrated-circuits"
+    ]
    },
    {
     "part": "family TV",
@@ -1829,16 +1770,9 @@
    {
     "part": "crash sensor",
     "job": "measures",
-    "fill": null,
-    "gap": "Accelerometer",
-    "note": "shared: Airbag, Smartphone (tilt sensor), Quadcopter drone, Intercontinental ballistic missile guidance"
-   },
-   {
-    "part": "gas generator",
-    "job": "explodes",
-    "fill": null,
-    "gap": "Sodium azide",
-    "note": "key part, no card"
+    "fill": "accelerometer",
+    "gap": null,
+    "note": null
    },
    {
     "part": "bag",
@@ -1856,7 +1790,7 @@
    }
   ],
   "phen": [],
-  "flag": "NEW GAP 'Accelerometer' (a mass on a spring or in a chip that senses sudden speed changes): 3+ new cards share it. Its effect (a mass keeps moving when the car stops: Laws of motion) belongs on that card, so none on the airbag itself."
+  "flag": ""
  },
  "digital-camera": {
   "job": "records media",
@@ -1873,7 +1807,10 @@
     "job": "turns light into current",
     "fill": "ccd",
     "gap": null,
-    "note": null
+    "note": "The 1975 prototype used a CCD. Later cameras also used active-pixel CMOS sensors.",
+    "later": [
+     "cmos-camera-chip"
+    ]
    },
    {
     "part": null,
@@ -1883,11 +1820,14 @@
     "note": null
    },
    {
-    "part": "memory card",
+    "part": "image storage",
     "job": "stores data",
-    "fill": "flash-memory",
+    "fill": "magnetic-tape",
     "gap": null,
-    "note": "added later: the 1975 prototype recorded to cassette tape"
+    "note": "The 1975 prototype recorded each picture on a cassette. Later cameras stored pictures on flash cards.",
+    "later": [
+     "flash-memory"
+    ]
    }
   ],
   "phen": [],
@@ -1925,21 +1865,32 @@
     "note": "later models"
    },
    {
-    "part": "screen",
+    "part": "display",
     "job": "shows the image",
-    "fill": "oscilloscope",
+    "fill": "television-in-the-home",
     "gap": null,
-    "note": "the board's cathode-ray display card",
+    "note": "The 1977 Apple II could use a home television with an RF adapter. Later personal computers also used flat-panel monitors.",
     "later": [
      "lcd"
     ]
    },
    {
-    "part": "disk",
+    "part": "file storage",
     "job": "stores data",
-    "fill": "hard-disk-drive",
+    "fill": "magnetic-tape",
     "gap": null,
-    "note": null
+    "note": "A 1977 Apple II could save programs on cassette. Later PCs offered hard disks and solid-state drives.",
+    "later": [
+     "hard-disk-drive",
+     "flash-memory"
+    ]
+   },
+   {
+    "part": "system software",
+    "job": "controls",
+    "fill": "operating-system",
+    "gap": null,
+    "note": "On disk-equipped personal computers, the operating system manages files and loads programs."
    }
   ],
   "phen": [],
@@ -1949,11 +1900,14 @@
   "job": "records media",
   "slots": [
    {
-    "part": "cassette",
-    "job": "records media",
-    "fill": null,
-    "gap": "Magnetic tape",
-    "note": "shared: Portable music player, Video tape recorder, and magnetic stripes on Credit card and ATM cards"
+    "part": "music storage",
+    "job": "stores data",
+    "fill": "magnetic-tape",
+    "gap": null,
+    "note": "Cassette players read music from tape. Later digital players read files from flash memory.",
+    "later": [
+     "flash-memory"
+    ]
    },
    {
     "part": null,
@@ -1984,11 +1938,11 @@
     "note": null
    },
    {
-    "part": null,
-    "job": "stores data",
-    "fill": "flash-memory",
+    "part": "audio decoder",
+    "job": "computes",
+    "fill": "compressed-media",
     "gap": null,
-    "note": "later players"
+    "note": "Added in later digital players. The decoder reconstructs audio from the compressed file."
    }
   ],
   "phen": [
@@ -1997,7 +1951,7 @@
     "card": "electromagnetic-induction"
    }
   ],
-  "flag": "Possible shared gap 'Magnetic tape' (or a broader 'Magnetic recording' medium card); tape keeping its magnetism (Magnetic hysteresis) would go on that card."
+  "flag": ""
  },
  "compact-disc": {
   "job": "records media",
@@ -2029,6 +1983,13 @@
     "fill": "microchips",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "recorded data",
+    "job": "protects",
+    "fill": "error-correcting-codes",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [
@@ -2037,7 +1998,7 @@
     "card": "binary-system"
    }
   ],
-  "flag": "Laser disks isn't a slot (rule 6, same technique). Error-correcting check numbers are maths the job carries out (rule 22) but have no card and aren't shared by 3, left off."
+  "flag": ""
  },
  "stealth-aircraft": {
   "job": "flies",
@@ -2055,13 +2016,6 @@
     "fill": "turbofan-jet-engine",
     "gap": null,
     "note": null
-   },
-   {
-    "part": null,
-    "job": "protects",
-    "fill": null,
-    "gap": "Radar-absorbent coating",
-    "note": "key part, no card"
    }
   ],
   "phen": [
@@ -2070,7 +2024,7 @@
     "card": "radio-waves"
    }
   ],
-  "flag": "Radio waves card used because it shows radio waves reflect like light; Optics only states curved mirrors focusing."
+  "flag": ""
  },
  "3d-printing": {
   "job": "manufactures",
@@ -2088,17 +2042,10 @@
     "fill": "computer",
     "gap": null,
     "note": null
-   },
-   {
-    "part": null,
-    "job": "forms the body",
-    "fill": null,
-    "gap": "Photopolymer resin",
-    "note": "key part, no card"
    }
   ],
   "phen": [],
-  "flag": "Liquid hardening under ultraviolet light (photopolymerization) belongs on the resin gap's future card, so no effect at this level. Platform lift motor not named in text."
+  "flag": ""
  },
  "keyhole-surgery": {
   "job": "treats illness",
@@ -2166,12 +2113,12 @@
   "flag": "Refraction is the eye's own focusing that the practice works with (rule 25)."
  },
  "compressed-media": {
-  "job": "records media",
+  "job": "compresses data",
   "slots": [
    {
     "part": null,
-    "job": "computes",
-    "fill": "microchips",
+    "job": "compresses data",
+    "fill": "data-compression",
     "gap": null,
     "note": null
    }
@@ -2180,13 +2127,9 @@
    {
     "effect": "sound is split into narrow bands of pitch",
     "card": "fourier-analysis"
-   },
-   {
-    "effect": "a quiet sound next to a louder one can't be heard",
-    "gap": "Auditory masking"
    }
   ],
-  "flag": "Auditory masking is the key effect with no card (rule 16 exception); the matching visual effect (the eye won't miss fine detail) is folded into it. Own job uncertain: 'records media' is nearest, though it also serves 'communicates'."
+  "flag": ""
  },
  "military-drones": {
   "job": "flies",
@@ -2253,6 +2196,20 @@
     "fill": "microchips",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "wheel motors",
+    "job": "provides power",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": "Sojourner had a drive motor for each of its six wheels."
+   },
+   {
+    "part": "backup cells",
+    "job": "stores electricity",
+    "fill": "lithium-battery",
+    "gap": null,
+    "note": "Sojourner carried nonrechargeable lithium cells for use when its solar panels supplied too little power."
    }
   ],
   "phen": [],
@@ -2288,6 +2245,13 @@
     "fill": "gasoline",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "traction inverter",
+    "job": "controls the current",
+    "fill": "power-inverter",
+    "gap": null,
+    "note": "The inverter supplies AC to the traction motor from the battery."
    }
   ],
   "phen": [
@@ -2302,29 +2266,34 @@
   "job": "communicates",
   "slots": [
    {
-    "part": "crawlers",
-    "job": "communicates",
-    "fill": "internet",
+    "part": "linked pages",
+    "job": "links documents",
+    "fill": "world-wide-web",
     "gap": null,
-    "note": null
+    "note": "The crawler follows links between pages when building its index."
    },
    {
-    "part": "servers",
+    "part": "query interpretation",
     "job": "computes",
-    "fill": "microchips",
+    "fill": "transformer-neural-network",
     "gap": null,
-    "note": null
+    "note": "Added in 2019. A search engine can use surrounding words to interpret a query before ranking pages."
    },
    {
-    "part": "index",
+    "part": "index vocabulary",
     "job": "stores data",
-    "fill": "hard-disk-drive",
+    "fill": "hash-table",
     "gap": null,
-    "note": null
+    "note": "The 1998 search engine used an in-memory hash table to look up words in its lexicon."
    }
   ],
-  "phen": [],
-  "flag": "NEW JOB 'finds information': Search engine, Voice assistant, Large language models (and arguably World Wide Web). World Wide Web isn't a slot: it's what the technique is used on (rule 8). Link-based ranking is an algorithm with no card; left off (technique, rule 21)."
+  "phen": [
+   {
+    "effect": "link ranking estimates how often a random surfer would visit each page",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
  },
  "short-range-wireless-link": {
   "job": "communicates",
@@ -2352,17 +2321,17 @@
   "slots": [],
   "phen": [
    {
-    "effect": "a gut hormone tells the pancreas to release insulin and the brain that you are full",
-    "card": "hormones"
+    "effect": "a drug activates the receptor for a natural signal",
+    "card": "drug-receptors"
    }
   ],
-  "flag": "Own job follows Oral contraceptives and Oxytocin synthesis. No ingredient has a card. See Beta blockers flag on a possible 'Drug receptors' card."
+  "flag": ""
  },
  "mobile-money": {
   "job": "makes payments",
   "slots": [
    {
-    "part": "basic phone",
+    "part": "payment instructions",
     "job": "communicates",
     "fill": "mobile-phone",
     "gap": null,
@@ -2370,7 +2339,7 @@
    }
   ],
   "phen": [],
-  "flag": "NEW JOB 'pays': Mobile payments, Credit card, ATM cash machine, Online shopping (Coin currently 'measures'). Text messaging and shop agents have no card."
+  "flag": ""
  },
  "voice-assistants": {
   "job": "communicates",
@@ -2395,10 +2364,17 @@
     "fill": "loudspeaker",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "command interpretation",
+    "job": "computes",
+    "fill": "transformer-neural-network",
+    "gap": null,
+    "note": "Added in 2021 for alarms and timers. After speech recognition, the model works out which timer the speaker means."
    }
   ],
   "phen": [],
-  "flag": "New job 'finds information' (see Search engine). Speech synthesiser has no card. Could instead take Smartphone as its device, but its microphone and speaker are listed directly."
+  "flag": ""
  },
  "reusable-rocket-booster": {
   "job": "provides thrust",
@@ -2409,17 +2385,10 @@
     "fill": "liquid-fuel-rockets",
     "gap": null,
     "note": null
-   },
-   {
-    "part": null,
-    "job": "steers",
-    "fill": null,
-    "gap": "Grid fins",
-    "note": "key part, no card"
    }
   ],
   "phen": [],
-  "flag": "Landing legs also lack a card; kept only one key part. Reaction thrust sits with Liquid-fuel rockets."
+  "flag": ""
  },
  "satellite-internet-constellations": {
   "job": "communicates",
@@ -2432,33 +2401,26 @@
     "note": null
    },
    {
-    "part": "flat dish",
-    "job": "radiates waves",
-    "fill": null,
-    "gap": "Phased-array antenna",
-    "note": "key part, no card: steers its beam electronically"
-   },
-   {
     "part": "ground stations",
     "job": "communicates",
     "fill": "internet",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "user-terminal antenna",
+    "job": "radiates waves",
+    "fill": "radio-antennas",
+    "gap": null,
+    "note": "The antenna on the ground tracks satellites as they pass overhead."
    }
   ],
   "phen": [],
-  "flag": "Beam steering by adding waves from many small antennas (Light waves, interference) would go on the phased-array card. Orbit sits with Communications satellites."
+  "flag": ""
  },
  "hydroelectric-power-station": {
   "job": "makes electricity",
   "slots": [
-   {
-    "part": "dam and reservoir",
-    "job": "holds the contents",
-    "fill": null,
-    "gap": "Dam",
-    "note": "Key part with no card (rule 16 exception)."
-   },
    {
     "part": "water turbine",
     "job": "turns flow into rotation",
@@ -2480,7 +2442,7 @@
     "card": "hydrostatics"
    }
   ],
-  "flag": "Dam listed as a key-part gap; the 1882 Vulcan Street plant had only a low dam and a water wheel, so drop it if the card means the generic station only loosely. Induction sits with Electric generators (rule 23)."
+  "flag": ""
  },
  "escalator": {
   "job": "transports",
@@ -2533,19 +2495,26 @@
     "fill": "electric-generators",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "binary-cycle exchanger",
+    "job": "carries heat",
+    "fill": "heat-exchanger",
+    "gap": null,
+    "note": "Added later in binary plants. Hot geothermal water heats a separate working fluid across a wall."
    }
   ],
   "phen": [
    {
-    "effect": "the Earth's interior is hot",
-    "gap": "Earth's internal heat"
+    "effect": "radioactive decay supplies part of the heat underground",
+    "card": "radioactivity-and-earth"
    },
    {
     "effect": "hot water flashes into steam when its pressure drops",
-    "gap": "Boiling points"
+    "card": "boiling-points"
    }
   ],
-  "flag": "Turbines rather than Steam turbine: that card includes a boiler, which a geothermal plant doesn't have. Earth's internal heat is the card's key effect, no card. Boiling points is the existing gap (Distillation, Pressure cooker), now a third use."
+  "flag": ""
  },
  "stainless-steel": {
   "job": "forms the body",
@@ -2565,13 +2534,8 @@
     "note": null
    }
   ],
-  "phen": [
-   {
-    "effect": "chromium forms a thin oxide film that seals the metal and re-forms when scratched",
-    "gap": "Passivation"
-   }
-  ],
-  "flag": "Passivation is the key effect, no card; kept on the alloy since Chromium is one ingredient (rule 24). Nickel (in most stainless) has no card."
+  "phen": [],
+  "flag": ""
  },
  "traffic-light": {
   "job": "communicates",
@@ -2599,22 +2563,9 @@
  },
  "hybrid-corn": {
   "job": "grows food",
-  "slots": [
-   {
-    "part": "parent lines",
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Inbred lines",
-    "note": "Key part with no card."
-   }
-  ],
-  "phen": [
-   {
-    "effect": "a cross between two inbred lines grows unusually vigorous",
-    "gap": "Hybrid vigour"
-   }
-  ],
-  "flag": "Both are key and unshared (rule 16 exception). Maize itself has no card; Agriculture isn't a stand-in for a crop."
+  "slots": [],
+  "phen": [],
+  "flag": ""
  },
  "fibreglass": {
   "job": "insulates",
@@ -2660,13 +2611,16 @@
     "fill": "electric-motors",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "indoor and outdoor coils",
+    "job": "carries heat",
+    "fill": "heat-exchanger",
+    "gap": null,
+    "note": "The refrigerant takes in heat at one coil and gives it up at the other."
    }
   ],
   "phen": [
-   {
-    "effect": "a liquid soaks up heat as it evaporates and gives it up as it condenses",
-    "card": "latent-heat"
-   },
    {
     "effect": "squeezing the vapour heats it",
     "card": "adiabatic-heating-and-cooling"
@@ -2697,22 +2651,14 @@
  },
  "cataract-lens-implant": {
   "job": "bends light",
-  "slots": [
-   {
-    "part": null,
-    "job": "bends light",
-    "fill": null,
-    "gap": "Acrylic plastic",
-    "note": "Key part with no card: Ridley's canopy plastic (PMMA)."
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "refraction",
     "card": "refraction"
    }
   ],
-  "flag": "Acrylic plastic (PMMA) would also be the Hip replacement's bone cement; two uses here, so not yet 3."
+  "flag": ""
  },
  "tunnel-boring-machine": {
   "job": "cuts",
@@ -2737,20 +2683,27 @@
     "fill": "electric-motors",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "spoil belt",
+    "job": "transports",
+    "fill": "conveyor-belt",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [],
-  "flag": "Conveyor left off (no card, not shared). Rolling disc cutters came in 1956, four years after the card; hard steel cutters were there from 1952."
+  "flag": "Rolling disc cutters came in 1956, four years after the card; hard steel cutters were there from 1952."
  },
  "hvdc-power-lines": {
   "job": "carries current",
   "slots": [
    {
-    "part": "converter valves",
+    "part": "sending station",
     "job": "controls the current",
     "fill": "electronic-rectifier",
     "gap": null,
-    "note": "Stand-in: the 1954 link used mercury-arc valves, the only rectifier card is the vacuum diode."
+    "note": "Converts alternating current to direct current for transmission."
    },
    {
     "part": null,
@@ -2765,21 +2718,21 @@
     "fill": "insulated-wire",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "receiving station",
+    "job": "controls the current",
+    "fill": "power-inverter",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [],
-  "flag": "No own-level effect: avoiding cable-charging losses is an absence, not an effect it works by. Thyristor valves (c. 1970) have no card."
+  "flag": ""
  },
  "container-shipping": {
   "job": "transports",
   "slots": [
-   {
-    "part": "standard steel boxes",
-    "job": "holds the contents",
-    "fill": null,
-    "gap": "Shipping container",
-    "note": "Key part with no card."
-   },
    {
     "part": "dockside cranes",
     "job": "transports",
@@ -2796,7 +2749,7 @@
    }
   ],
   "phen": [],
-  "flag": "Crane job 'transports' follows the Tower crane's own job (no 'lifts' job). Trucks and trains left off to keep it tight; twist-lock fittings have no card."
+  "flag": ""
  },
  "wind-turbine": {
   "job": "makes electricity",
@@ -2830,13 +2783,6 @@
   "job": "transports",
   "slots": [
    {
-    "part": "cargo and boil-off fuel",
-    "job": "stores chemical energy",
-    "fill": null,
-    "gap": "Natural gas",
-    "note": "Key part with no card."
-   },
-   {
     "part": "insulated tanks",
     "job": "insulates",
     "fill": "dewar-flask",
@@ -2849,6 +2795,13 @@
     "fill": "screw-propeller",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "engine fuel",
+    "job": "stores chemical energy",
+    "fill": "natural-gas",
+    "gap": null,
+    "note": "Boil-off gas from the cargo can fuel the ship."
    }
   ],
   "phen": [
@@ -2857,7 +2810,7 @@
     "card": "latent-heat"
    }
   ],
-  "flag": "Natural gas: possible shared gap with Gas-turbine power station (fuel); Fracking and Offshore oil platform produce it but don't contain it. Dewar flask stand-in is a judgment call."
+  "flag": ""
  },
  "turbofan-jet-engine": {
   "job": "provides thrust",
@@ -2865,9 +2818,9 @@
    {
     "part": "core",
     "job": "provides power",
-    "fill": null,
-    "gap": "Jet engine",
-    "note": "Existing key-part gap from Jet planes."
+    "fill": "jet-engine",
+    "gap": null,
+    "note": null
    },
    {
     "part": "fan",
@@ -2890,7 +2843,7 @@
     "card": "conservation-momentum"
    }
   ],
-  "flag": "Jet engine gap is already on the board (Jet planes' key part); Gas-turbine power station ('essentially a jet engine') may share it. Screw propeller as the fan is a stand-in; drop if too loose."
+  "flag": ""
  },
  "artificial-hip-joint-replacement": {
   "job": "treats illness",
@@ -2947,9 +2900,9 @@
    {
     "part": "screw",
     "job": "forms the body",
-    "fill": null,
-    "gap": "Titanium",
-    "note": "Key part with no card."
+    "fill": "titanium",
+    "gap": null,
+    "note": null
    },
    {
     "part": "false tooth",
@@ -2959,13 +2912,8 @@
     "note": null
    }
   ],
-  "phen": [
-   {
-    "effect": "bone grows right up against titanium and locks onto it",
-    "gap": "Osseointegration"
-   }
-  ],
-  "flag": "Osseointegration is the key effect (rule 25: a body process it works with), no card; kept on the implant since Titanium has no card either. Porcelain for the crown is typical, not stated in the text; drop if too loose."
+  "phen": [],
+  "flag": ""
  },
  "atm-cash-machine": {
   "job": "makes payments",
@@ -3032,22 +2980,14 @@
  },
  "artemisinin-malaria-drug": {
   "job": "treats illness",
-  "slots": [
-   {
-    "part": null,
-    "job": "is an ingredient",
-    "fill": null,
-    "gap": "Sweet wormwood",
-    "note": "Key part with no card: the herb it is extracted from."
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "a chemical kills the germ but not the patient",
     "card": "chemotherapy"
    }
   ],
-  "flag": "Wording matches Quinine synthesis and Quinacrine. The iron-triggered peroxide bridge is the specific mechanism; no card states it."
+  "flag": ""
  },
  "plastic-bottle": {
   "job": "holds the contents",
@@ -3055,13 +2995,13 @@
    {
     "part": null,
     "job": "forms the body",
-    "fill": null,
-    "gap": "PET plastic",
-    "note": "Key part with no card (a polyester, not Polyethylene)."
+    "fill": "polyester-pet",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [],
-  "flag": "Stretch blow-moulding is how it's made (rule 4); aligned molecules are a material property (rule 28)."
+  "flag": ""
  },
  "pet-scanner": {
   "job": "diagnoses",
@@ -3090,67 +3030,39 @@
   ],
   "phen": [
    {
-    "effect": "a positron meets an electron and both vanish into two gamma rays flying apart",
-    "gap": "Positron annihilation"
-   },
-   {
     "effect": "reconstruction from projections",
     "card": "fourier-analysis"
    }
   ],
-  "flag": "Coincidence counter fits literally: PET counts the paired gamma rays arriving together. Radioactive decay sits with Radioactive tracers (rule 23). Positron annihilation is the key effect, no card. Computing slot and reconstruction follow CAT scan."
+  "flag": ""
  },
  "public-key-encryption": {
   "job": "protects",
-  "slots": [
-   {
-    "part": null,
-    "job": "computes",
-    "fill": "computer",
-    "gap": null,
-    "note": null
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "multiplying two primes is easy, but finding them from the product is not",
-    "gap": "Prime factorization"
+    "card": "prime-numbers"
    }
   ],
-  "flag": "Maths the job carries out (rule 22); no number-theory card, so a key-effect gap. Own job 'protects' as for Cylinder locks."
+  "flag": ""
  },
  "spreadsheet": {
   "job": "computes",
-  "slots": [
-   {
-    "part": null,
-    "job": "computes",
-    "fill": "personal-computer",
-    "gap": null,
-    "note": null
-   }
-  ],
+  "slots": [],
   "phen": [],
-  "flag": "VisiCalc ran on the Apple II, so Personal computer is the device it's carried out with (rule 3). No nameable effect."
+  "flag": ""
  },
  "pcr-dna-copying": {
   "job": "builds molecules",
-  "slots": [
-   {
-    "part": "heat-proof enzyme",
-    "job": "builds molecules",
-    "fill": null,
-    "gap": "DNA polymerase",
-    "note": "Key part with no card; Taq polymerase came in 1988."
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "heat parts DNA's two strands, and matching strands pair up again as it cools",
-    "gap": "DNA base pairing"
+    "card": "nucleic-acid-base-balance"
    }
   ],
-  "flag": "Base pairing is shared with CRISPR (guide RNA pairs with DNA) and would suit DNA sequencing; 2 new cards here. Primers are made by Gene synthesis, which is production (rule 4)."
+  "flag": ""
  },
  "insecticide-treated-bed-nets": {
   "job": "protects",
@@ -3161,17 +3073,10 @@
     "fill": "nylon",
     "gap": null,
     "note": null
-   },
-   {
-    "part": "permethrin coating",
-    "job": "protects",
-    "fill": null,
-    "gap": "Insecticide",
-    "note": "Key part with no card."
    }
   ],
   "phen": [],
-  "flag": "Mesh may be polyester rather than nylon; Nylon is the only synthetic-fibre card. The village-wide drop in malaria is about the disease and its spread, not an effect the net works by (rule 25)."
+  "flag": ""
  },
  "statins": {
   "job": "treats illness",
@@ -3179,10 +3084,10 @@
   "phen": [
    {
     "effect": "a drug jams an enzyme so a body process slows",
-    "gap": "Enzyme inhibition"
+    "card": "enzyme-inhibition"
    }
   ],
-  "flag": "Shared gap with Antiretroviral HIV therapy (2 new cards). Own job could be 'prevents disease' (it cuts the risk of heart attacks); followed Beta blockers. The mould it came from is how it was found/made, not an ingredient worth a gap."
+  "flag": ""
  },
  "antidepressants-ssris": {
   "job": "treats illness",
@@ -3210,13 +3115,9 @@
    {
     "effect": "a reaction drives a current",
     "card": "laws-of-electrolysis"
-   },
-   {
-    "effect": "lithium ions slip in between the layers of a crystal and out again",
-    "gap": "Intercalation"
    }
   ],
-  "flag": "Follows Lithium battery's lithium slot and effect. Intercalation is the key effect, no card. Cobalt-oxide cathode and graphite anode left off (Cobalt would be a weak 'is an ingredient' in an object; graphite has no card). Lithium battery not a slot (rule 6)."
+  "flag": ""
  },
  "genetically-modified-crops": {
   "job": "grows food",
@@ -3235,21 +3136,21 @@
   "phen": [
    {
     "effect": "a drug jams an enzyme so a body process slows",
-    "gap": "Enzyme inhibition"
+    "card": "enzyme-inhibition"
    },
    {
     "effect": "a chemical kills the germ but not the patient",
     "card": "chemotherapy"
    }
   ],
-  "flag": "Enzyme inhibition shared with Statins (2 new cards; both key). The individual drugs (AZT, protease inhibitors) have no cards. Chemotherapy may be redundant with enzyme inhibition; drop one if so."
+  "flag": ""
  },
  "streaming-video": {
   "job": "shows the image",
   "slots": [
    {
     "part": null,
-    "job": "records media",
+    "job": "compresses data",
     "fill": "compressed-media",
     "gap": null,
     "note": null
@@ -3274,17 +3175,10 @@
     "fill": "world-wide-web",
     "gap": null,
     "note": null
-   },
-   {
-    "part": "servers",
-    "job": "stores data",
-    "fill": "hard-disk-drive",
-    "gap": null,
-    "note": null
    }
   ],
   "phen": [],
-  "flag": "Feed-ranking program has no card."
+  "flag": ""
  },
  "fracking": {
   "job": "stores chemical energy",
@@ -3365,6 +3259,20 @@
     "fill": "air-conditioning",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "internal network",
+    "job": "communicates",
+    "fill": "network-router",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "server working memory",
+    "job": "stores data",
+    "fill": "dram",
+    "gap": null,
+    "note": "The processors keep running programs and their active data in RAM."
    }
   ],
   "phen": [],
@@ -3389,6 +3297,13 @@
     "fill": "electric-motors",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "traction inverter",
+    "job": "controls the current",
+    "fill": "power-inverter",
+    "gap": null,
+    "note": "In cars with AC traction motors, the inverter converts the battery’s direct current to alternating current."
    }
   ],
   "phen": [
@@ -3401,26 +3316,14 @@
  },
  "crispr-gene-editing": {
   "job": "modifies organisms",
-  "slots": [
-   {
-    "part": "guide-carrying enzyme",
-    "job": "cuts",
-    "fill": null,
-    "gap": "Cas9",
-    "note": "Key part with no card."
-   }
-  ],
+  "slots": [],
   "phen": [
    {
     "effect": "the guide RNA pairs with the matching letters of DNA",
-    "gap": "DNA base pairing"
-   },
-   {
-    "effect": "the cell repairs a cut in its DNA, disabling or rewriting the gene",
-    "gap": "DNA repair"
+    "card": "nucleic-acid-base-balance"
    }
   ],
-  "flag": "Base pairing shared with PCR. Restriction enzymes (existing gap on Recombinant DNA) is close to Cas9 but cuts only at fixed sites; kept separate."
+  "flag": ""
  },
  "self-driving-cars": {
   "job": "transports",
@@ -3452,6 +3355,13 @@
     "fill": "deep-learning",
     "gap": null,
     "note": null
+   },
+   {
+    "part": "road cameras",
+    "job": "records media",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": "Cameras capture road markings, traffic lights and other road users."
    }
   ],
   "phen": [],
@@ -3466,16 +3376,3075 @@
     "fill": "deep-learning",
     "gap": null,
     "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "the model assigns probabilities to possible next tokens",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
+ },
+ "monoclonal-antibodies": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "an antibody binds only its own target",
+    "card": "antibody-specificity"
+   }
+  ],
+  "flag": ""
+ },
+ "ivermectin": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a chemical kills the germ but not the patient",
+    "card": "chemotherapy"
+   }
+  ],
+  "flag": "Wording follows Artemisinin (rule 12), though here the 'germ' is a worm or mite. The soil bacterium's substance is how it's made (rule 4). The specific mechanism (it jams open a chloride gate in worm nerves) would be an 'Ion channels' effect card; not shared by 3, left off."
+ },
+ "computer-aided-design": {
+  "job": "draws pictures",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "each line and curve is stored as coordinates and equations",
+    "card": "analytic-geometry"
+   }
+  ],
+  "flag": ""
+ },
+ "relational-database": {
+  "job": "stores data",
+  "slots": [
+   {
+    "part": "hash index",
+    "job": "stores data",
+    "fill": "hash-table",
+    "gap": null,
+    "note": "Some database engines use hash indexes to find rows matching an exact key. Other indexes use trees."
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a query states in logic which rows are wanted",
+    "card": "symbolic-logic"
+   }
+  ],
+  "flag": ""
+ },
+ "neodymium-magnet": {
+  "job": "makes a magnetic field",
+  "slots": [
+   {
+    "part": "neodymium",
+    "job": "is an ingredient",
+    "fill": "praseodymium-and-neodymium",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "atoms are tiny magnets",
+    "card": "magnetic-moments"
    },
    {
-    "part": "servers",
+    "effect": "it stays magnetized after the field is gone",
+    "card": "magnetic-hysteresis"
+   }
+  ],
+  "flag": "Iron and boron have no cards (Coke and iron is a smelting card, not a stand-in for the element); left off. Grinding, aligning, pressing and baking are production (rule 4). Magnetic moments matches the Rare-earth magnet card; hysteresis is what makes it permanent, so it's the material's effect in use (rule 24). Hysteresis wording could merge with Credit card's 'a magnetized spot stays magnetized' (rule 12). Overlap with Rare-earth magnet, which already lists neodymium as a slot."
+ },
+ "dna-fingerprinting": {
+  "job": "identifies people",
+  "slots": [
+   {
+    "part": "gel",
+    "job": "separates mixtures",
+    "fill": "electrophoresis",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "an enzyme cuts DNA at set places",
+    "card": "restriction-enzymes"
+   }
+  ],
+  "flag": ""
+ },
+ "medical-abortion-pill": {
+  "job": "regulates the body",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "the womb lining needs progesterone to stay in place",
+    "card": "sex-hormones"
+   },
+   {
+    "effect": "a drug fits a cell's receptor without switching it on",
+    "card": "drug-receptors"
+   }
+  ],
+  "flag": ""
+ },
+ "digital-cellular-network-2g": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "phones",
+    "job": "communicates",
+    "fill": "mobile-phone",
+    "gap": null,
+    "note": null,
+    "later": [
+     "smartphone"
+    ]
+   },
+   {
+    "part": "speech coding",
+    "job": "compresses data",
+    "fill": "compressed-media",
+    "gap": null,
+    "note": "GSM compressed speech from launch. The linked card illustrates the shared technique."
+   },
+   {
+    "part": "SIM card",
+    "job": "stores data",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "internet gateway",
+    "job": "communicates",
+    "fill": "network-router",
+    "gap": null,
+    "note": "In later packet-data services, a gateway routes data between the mobile network and the internet."
+   },
+   {
+    "part": "base-station antennas",
+    "job": "radiates waves",
+    "fill": "radio-antennas",
+    "gap": null,
+    "note": "The antenna at the base station carries the radio link to phones in its cell."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "qr-code": {
+  "job": "stores data",
+  "slots": [
+   {
+    "part": "encoded data",
+    "job": "protects",
+    "fill": "error-correcting-codes",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "each black or white block stands for a binary digit",
+    "card": "binary-system"
+   }
+  ],
+  "flag": ""
+ },
+ "electronic-stability-control": {
+  "job": "holds direction",
+  "slots": [
+   {
+    "part": "brakes",
+    "job": "slows motion",
+    "fill": "anti-lock-brakes",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "yaw sensor",
+    "job": "measures",
+    "fill": "gyroscope",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "sideways sensor",
+    "job": "measures",
+    "fill": "accelerometer",
+    "gap": null,
+    "note": null,
+    "later": [
+     "mems-motion-sensors"
+    ]
+   },
+   {
+    "part": null,
     "job": "computes",
-    "fill": "cloud-data-centres",
+    "fill": "microchips",
     "gap": null,
     "note": null
    }
   ],
   "phen": [],
-  "flag": "Own job 'writes' (it answers, writes and translates); 'computes' or 'communicates' would also do. Training on text is how it's made (rule 4); data centres kept because it also runs on them."
+  "flag": "Own job 'holds direction' (keeps the car on the steered line); 'steers' would also do. Anti-lock brakes is a whole earlier machine inside (rule 7): ESC adds sensors and software to the ABS valves and wheel sensors. The yaw sensor is a vibrating gyroscope; Gyroscope's own job is 'holds direction', so 'measures' is the label here (rule 10). Steering-angle sensor has no card. No own-level effect: braking one wheel to turn the car is a general law (rule 28)."
+ },
+ "graphics-processor-gpu": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "arithmetic units",
+    "job": "computes",
+    "fill": "integrated-circuits",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "Own job 'computes' (what it does for AI, and what fills it in Deep learning); 'draws pictures', the new job, would suit its game use. Microchips isn't the filler: that card is the general-purpose processor, a different chip, not inside it. Graphics memory not in the text, left off. Projecting 3D shapes onto the screen is geometry the chip carries out (rule 22), but the text doesn't state it; left off."
+ },
+ "smart-electricity-meter": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "measuring chip",
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "modem",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": "Enel's meters sent data over the power wires; no card for power-line signalling"
+   }
+  ],
+  "phen": [],
+  "flag": "Power = voltage times current has no card that states it (Ohm's law is V = IR; Joule heating is about heat); a general law with nothing specific to say, left off (rule 28). The current sensor (shunt or coil) isn't in the text."
+ },
+ "electric-bicycle-2000s": {
+  "job": "transports",
+  "slots": [
+   {
+    "part": null,
+    "job": "transports",
+    "fill": "bicycle",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "provides power",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "stores electricity",
+    "fill": "storage-battery",
+    "gap": null,
+    "note": "Rechargeable packs supply the motor. Lithium-ion packs became widespread in later models.",
+    "later": [
+     "lithium-ion-battery"
+    ]
+   }
+  ],
+  "phen": [],
+  "flag": "Bicycle is a whole earlier machine inside (rule 7). The pedal-force sensor is the pedal-assist key part but has no card; a strain gauge would take the Piezoresistive effect, but it isn't shared by 3 and Yamaha's sensor type is uncertain, so left off. Battery choice is a judgement call: Lithium-ion battery (1991) is older than the card, so it could fill instead."
+ },
+ "machine-translation": {
+  "job": "writes",
+  "slots": [
+   {
+    "part": "neural network",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": "Added in the 2016 system. LSTM networks encoded the input sentence and generated the translation. By 2020, a Transformer encoder read the source sentence in a deployed translation service.",
+    "later": [
+     "transformer-neural-network"
+    ]
+   }
+  ],
+  "phen": [
+   {
+    "effect": "the most likely translation is picked from how often phrases matched before",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
+ },
+ "direct-oral-anticoagulants": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "flag": ""
+ },
+ "solar-farm": {
+  "job": "makes electricity",
+  "slots": [
+   {
+    "part": "panels",
+    "job": "makes electricity",
+    "fill": "photovoltaic-cells",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "sun-tracking mounts",
+    "job": "provides power",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": "Motorised trackers turn the panels at sites that follow the sun. Fixed-tilt sites have stationary mounts."
+   },
+   {
+    "part": null,
+    "job": "controls the current",
+    "fill": "power-inverter",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "cancer-immunotherapy": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "antibody",
+    "job": "is an ingredient",
+    "fill": "monoclonal-antibodies",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "hepatitis-c-cure": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "flag": ""
+ },
+ "short-video-feed-apps": {
+  "job": "shows the image",
+  "slots": [
+   {
+    "part": "video playback",
+    "job": "communicates",
+    "fill": "streaming-video",
+    "gap": null,
+    "note": "Delivers the chosen clip while it is being watched."
+   },
+   {
+    "part": "recommendations",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": "Scores candidate clips using a viewer’s previous watches and skips."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "ai-image-generation": {
+  "job": "draws pictures",
+  "slots": [
+   {
+    "part": "denoiser",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": "Estimates the noise to remove at each step using the text prompt. In 2024, a diffusion Transformer served as the denoiser in a later image generator.",
+    "later": [
+     "transformer-neural-network"
+    ]
+   }
+  ],
+  "phen": [
+   {
+    "card": "probability",
+    "effect": "generation starts with a random sample of noise"
+   }
+  ],
+  "flag": ""
+ },
+ "polar-fleece": {
+  "job": "insulates",
+  "slots": [
+   {
+    "part": "polyester",
+    "job": "is an ingredient",
+    "fill": "polyester-pet",
+    "gap": null,
+    "note": "Since 1993 often spun from recycled drinks bottles (plastic-bottle)"
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "semiconductor-laser": {
+  "job": "makes light",
+  "slots": [
+   {
+    "part": "crystal",
+    "job": "makes light",
+    "fill": "gallium",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "excited atoms copy the light passing through",
+    "card": "stimulated-emission"
+   }
+  ],
+  "flag": "Crystal filled by Gallium (gallium arsenide), as for Light-emitting diodes. Laser isn't a slot (rule 5: the ruby laser isn't inside). Electrons dropping into holes and giving off light (electroluminescence) has no card; it would be shared with LEDs and the parallel batch's OLED display, so possibly a 3+ gap. Polished end mirrors are faces of the crystal itself, not a Mirror part."
+ },
+ "anti-rejection-drugs": {
+  "job": "regulates the body",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "the body attacks tissue that isn't its own",
+    "card": "tissue-transplantation"
+   },
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "flag": ""
+ },
+ "digital-synthesizer-and-midi": {
+  "job": "records media",
+  "slots": [
+   {
+    "part": "keyboard",
+    "job": "takes input",
+    "fill": "keys",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "one wave wobbles the pitch of another, making rich tones",
+    "card": "frequency-modulation"
+   }
+  ],
+  "flag": "Own job uncertain: no music job on the list; 'records media' (it plays and records a band) is nearest, as for Compact disc and Portable music player. Frequency modulation is on the board as a radio technique, but its text describes the effect directly (rule 9); FM synthesis applies it to sound. The MIDI cable link is the card's own key part and has no card; it's what the card is, so not listed as a gap. Two inventions in one card (its own flag)."
+ },
+ "coronary-stent": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "mesh",
+    "job": "bears the load",
+    "fill": "stainless-steel",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "The balloon catheter that places it is production (rule 4, like the rocket that launches a satellite), so Balloon angioplasty isn't a slot. 'bears the load' (it props the artery open) is more specific than 'forms the body' (rule 1). Mesh metal: the first stents were self-expanding steel mesh; cobalt-chrome later has no card. No nameable effect; shape memory doesn't apply to these steel stents."
+ },
+ "proton-pump-inhibitors": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "flag": ""
+ },
+ "unicode-text-encoding": {
+  "job": "stores data",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "each character becomes a number stored in binary",
+    "card": "binary-system"
+   }
+  ],
+  "flag": "No slots: it's a standard any computer can carry out; no specific device. Binary system is maths the job carries out (rule 22), as for Compact disc. Own job 'stores data'; 'writes' would also do."
+ },
+ "text-messaging-sms": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "message delivery",
+    "job": "communicates",
+    "fill": "digital-cellular-network-2g",
+    "gap": null,
+    "note": "SMS travels through the carrier’s messaging service. Internet chat and later phone apps send messages through an internet connection.",
+    "later": [
+     "internet"
+    ]
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "online-banking": {
+  "job": "makes payments",
+  "slots": [
+   {
+    "part": "bank's website",
+    "job": "communicates",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "secure connection",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null,
+    "later": [
+     "secure-web-connection-ssl-tls"
+    ]
+   }
+  ],
+  "phen": [],
+  "flag": "Own job 'makes payments' (Credit card, Online shopping, ATM). Secure web connection (1995) is a year newer than the card, so Public-key encryption (as in Online shopping) fills it, with SSL/TLS as 'later' (rule 14). Relational database for the account records is a reasonable reading but not stated in the text; drop if too loose."
+ },
+ "cmos-camera-chip": {
+  "job": "records media",
+  "slots": [
+   {
+    "part": "amplifier in each pixel",
+    "job": "amplifies a signal",
+    "fill": "transistor",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "read-out circuits",
+    "job": "computes",
+    "fill": "integrated-circuits",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "photosensitive silicon",
+    "job": "forms the body",
+    "fill": "silicon",
+    "gap": null,
+    "note": "The pixel array and readout electronics share a silicon substrate."
+   }
+  ],
+  "phen": [
+   {
+    "effect": "photoelectric effect",
+    "card": "photoelectric-effect"
+   }
+  ],
+  "flag": "Own job and effect follow the CCD card. CCD isn't a slot (rule 5: the older chip isn't inside)."
+ },
+ "mobile-broadband-3g-data": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "phones",
+    "job": "communicates",
+    "fill": "mobile-phone",
+    "gap": null,
+    "note": null,
+    "later": [
+     "smartphone"
+    ]
+   },
+   {
+    "part": "data packets",
+    "job": "communicates",
+    "fill": "internet",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "podcasting": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "sound files",
+    "job": "compresses data",
+    "fill": "compressed-media",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "web feed",
+    "job": "communicates",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "hpv-vaccine": {
+  "job": "prevents disease",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "flag": "Follows Hepatitis B vaccine: the shell protein has no card, and yeast making it is production (rule 4). Shells assembling themselves is how the ingredient forms, not how the vaccine works. A 'Virus-like particles' ingredient gap would cover both (2 uses), not yet 3."
+ },
+ "ready-to-use-therapeutic-food": {
+  "job": "supplies a nutrient",
+  "slots": [
+   {
+    "part": "vitamins and minerals",
+    "job": "supplies a nutrient",
+    "fill": "vitamin-pills",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "cyberweapons": {
+  "job": "explodes",
+  "slots": [],
+  "phen": [],
+  "flag": "Own job uncertain: 'explodes' is the board's weapon job (V-2, missiles, bombs); a broader 'attacks' job could serve Cyberweapons, Cruise missile, ICBM, Precision-guided bombs and the parallel batch's FPV attack drone. No slots: memory sticks are how it's delivered (rule 4, like a launcher), the centrifuge controllers are what it's used on (rule 8), and the unknown software flaws have no card. No effect at its own level: the breaking spin is the centrifuge's physics (centrifugal force or resonance), not the worm's."
+ },
+ "prenatal-dna-blood-test": {
+  "job": "diagnoses",
+  "slots": [
+   {
+    "part": null,
+    "job": "reads DNA",
+    "fill": "dna-sequencing",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "sglt2-inhibitors": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "the kidneys pull sugar back into the blood through pumps in their tubes",
+    "card": "sodium-glucose-cotransport"
+   }
+  ],
+  "flag": ""
+ },
+ "end-to-end-encrypted-messaging": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": null,
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "communicates",
+    "fill": "internet",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "key derivation",
+    "job": "protects",
+    "fill": "cryptographic-hash",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "viral-vector-vaccines": {
+  "job": "prevents disease",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a cell follows genes put into it",
+    "card": "virus-transduction"
+   },
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "flag": "Effects match mRNA vaccines. Virus transduction fits literally here (a virus carries a gene into the cell). The carrier virus and the target gene have no cards; left off rather than naming unshared gaps."
+ },
+ "home-blood-glucose-meter": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": null,
+    "job": "makes light",
+    "fill": "light-emitting-diodes",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "light sensor",
+    "job": "turns light into current",
+    "fill": "photocell",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "an enzyme breaks down sugar outside a living cell",
+    "card": "ferments-and-enzymes"
+   }
+  ],
+  "flag": "Own job 'measures' as for Clinical thermometer (it reads a level; Rapid test strip, a yes/no test, is 'diagnoses'). The enzyme pad on the strip (glucose oxidase) has no card; its effect sits on the meter, worded as on the Continuous glucose monitor. A 'Glucose oxidase' part would have 2 uses (this, CGM), not 3. Rapid test strip isn't a slot: it's an antibody strip, not this enzyme strip. Battery not in its text, left off."
+ },
+ "geographic-information-system": {
+  "job": "computes",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "coordinates align features across map layers",
+    "card": "analytic-geometry"
+   }
+  ],
+  "flag": ""
+ },
+ "computer-generated-imagery": {
+  "job": "draws pictures",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "solid shapes built from flat triangles are projected onto a flat picture",
+    "card": "geometry"
+   }
+  ],
+  "flag": ""
+ },
+ "local-area-network-ethernet": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "shared cable",
+    "job": "carries current",
+    "fill": "insulated-wire",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "each machine waits a random instant, so a second clash is unlikely",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
+ },
+ "desktop-publishing": {
+  "job": "prints",
+  "slots": [
+   {
+    "part": "on-screen page",
+    "job": "takes input",
+    "fill": "graphical-user-interface",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "prints",
+    "fill": "laser-printers",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "rolling-suitcase": {
+  "job": "transports",
+  "slots": [
+   {
+    "part": "two corner wheels",
+    "job": "rolls",
+    "fill": "wheel-and-axle",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "Own job 'transports' as for Wheelbarrow. Telescoping handle and the case have no cards and aren't shared; left off. Tipping the weight over the axle is the wheelbarrow's balance, which has no effect on the board either (rule 28)."
+ },
+ "direct-to-home-satellite-tv": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "satellite over the equator",
+    "job": "communicates",
+    "fill": "commercial-communications-satellites",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "dish",
+    "job": "reflects light",
+    "fill": "mirror",
+    "gap": null,
+    "note": "A radio mirror, as in the Radio telescope."
+   },
+   {
+    "part": "receiver head",
+    "job": "amplifies a signal",
+    "fill": "superheterodyne-receiver",
+    "gap": null,
+    "note": "It amplifies the signal and lowers its frequency, the superheterodyne's trick."
+   },
+   {
+    "part": null,
+    "job": "shows the image",
+    "fill": "television-in-the-home",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a curved mirror focuses light",
+    "card": "optics"
+   }
+  ],
+  "flag": "Follows the Radio telescope's dish, receiver and effect. The satellite hanging over one spot is its orbit, which sits with Communications satellites (rule 23). Own job 'communicates' like Commercial comsats; 'shows the image' would also fit."
+ },
+ "mems-motion-sensors": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "weight and springs",
+    "job": "forms the body",
+    "fill": "silicon",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "comb fingers",
+    "job": "measures",
+    "fill": "leyden-jar",
+    "gap": null,
+    "note": "The comb fingers are a capacitor; Leyden jar is the board's capacitor card."
+   },
+   {
+    "part": "readout circuits",
+    "job": "computes",
+    "fill": "integrated-circuits",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a weight on springs lags behind when its case speeds up or tilts",
+    "card": "laws-motion"
+   }
+  ],
+  "flag": "Accelerometer isn't a slot (rule 6: the same thing made small, like Transistor radio and Radio), so its own effect, inertia, sits here; drop if Boris reads it as a general law (rule 28). The spring's elasticity is a material property (rule 28), left off. Stored charge sits with the Leyden jar (rule 23); the capacitor stand-in is uncertain (rule 9)."
+ },
+ "contactless-card": {
+  "job": "makes payments",
+  "slots": [
+   {
+    "part": "chip",
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "coil around the edge",
+    "job": "carries current",
+    "fill": "insulated-wire",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "the reader's changing magnetic field drives a current in the card's coil",
+    "card": "electromagnetic-induction"
+   }
+  ],
+  "flag": "Coil filled by Insulated wire (a wound copper coil); the slot job is weak, since the coil picks up power and signals; no 'coil' or 'antenna for near fields' card. Induction is the key effect, on the card because the coil's card states only conduction. Plastic body left off (no card)."
+ },
+ "home-broadband-dsl-and-cable-modem": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "phone line",
+    "job": "communicates",
+    "fill": "telephone",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "cable-TV line",
+    "job": "carries current",
+    "fill": "insulated-wire",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "modem",
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a signal splits into separate frequencies",
+    "card": "fourier-analysis"
+   }
+  ],
+  "flag": "Fourier analysis worded as Wi-Fi's: the modem chip splits the line into hundreds of bands (rule 22). 'As much data as its noise allows' is Shannon's channel limit; no card, not shared, left off. Internet isn't a slot: it's what the line connects to."
+ },
+ "kinase-inhibitor-cancer-drugs": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "flag": ""
+ },
+ "electronic-cigarette": {
+  "job": "sprays",
+  "slots": [
+   {
+    "part": null,
+    "job": "stores electricity",
+    "fill": "lithium-ion-battery",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "current heats a wire",
+    "card": "joule-heating"
+   },
+   {
+    "effect": "the wick draws the liquid up to the coil",
+    "card": "capillary-action"
+   }
+  ],
+  "flag": "Own job 'sprays' (it makes a mist, like Spray cans); uncertain, no 'delivers a drug' job. Heating coil, wick and the liquid's ingredients (propylene glycol, glycerine, nicotine) have no cards and aren't shared; so Joule heating and capillary action sit on the whole, as capillary action does on the Oil lamp. Flash-boiling and droplets forming as the vapour cools left off as general (rule 28)."
+ },
+ "online-maps-and-navigation": {
+  "job": "finds direction",
+  "slots": [
+   {
+    "part": "satellite positioning",
+    "job": "finds direction",
+    "fill": "gps",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "communicates",
+    "fill": "internet",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "map layers",
+    "job": "computes",
+    "fill": "geographic-information-system",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "oled-display-2000s": {
+  "job": "shows the image",
+  "slots": [
+   {
+    "part": "organic films in each pixel",
+    "job": "makes light",
+    "fill": "light-emitting-diodes",
+    "gap": null,
+    "note": "Organic LEDs; the board's LED card is the crystal kind, the only LED card."
+   },
+   {
+    "part": "transistor behind each pixel",
+    "job": "controls the current",
+    "fill": "transistor",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "forms the body",
+    "fill": "glass",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "three colours of light mix to make any colour",
+    "card": "color-vision"
+   }
+  ],
+  "flag": "LED as a stand-in for the organic film (rule 9); the alternative is a key-part gap 'Organic LED'. Glowing sits with the LED card (rule 23). Colour mixing worded as Color television. Glass vs bendable plastic varies by model; drop the glass slot if too minor."
+ },
+ "emoji": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "number codes",
+    "job": "stores data",
+    "fill": "unicode-text-encoding",
+    "gap": null,
+    "note": "Docomo's 1999 set used its own codes; Unicode took emoji in 2010."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "rocket-interceptor-system": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": "radar",
+    "fill": "radar",
+    "job": "measures",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "Historical overview of short-range rocket defence."
+ },
+ "software-containers": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "shared kernel",
+    "job": "controls",
+    "fill": "operating-system",
+    "gap": null,
+    "note": "The host kernel isolates processes and enforces resource limits. Containers share this kernel."
+   }
+  ],
+  "phen": [],
+  "flag": "A practice made of another practice (rule 3): Docker walls containers off with Linux's own features. Servers it runs on are what it's used on (rule 8), so Cloud data centres isn't a slot. No nameable effect."
+ },
+ "smartwatch-and-fitness-tracker": {
+  "job": "monitors health continuously",
+  "slots": [
+   {
+    "part": "accelerometer chip",
+    "job": "measures",
+    "fill": "mems-motion-sensors",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "green lights",
+    "job": "makes light",
+    "fill": "light-emitting-diodes",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "light sensor",
+    "job": "turns light into current",
+    "fill": "photocell",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "link to the phone",
+    "job": "communicates",
+    "fill": "short-range-wireless-link",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "rechargeable cell",
+    "job": "stores electricity",
+    "fill": "lithium-ion-battery",
+    "gap": null,
+    "note": "The cell powers the sensors, processor and radio between charges."
+   }
+  ],
+  "phen": [
+   {
+    "effect": "blood soaks up green light, so less comes back with each surge",
+    "card": "haemoglobin-absorption"
+   },
+   {
+    "effect": "each heartbeat swells the arteries",
+    "card": "blood-circulation"
+   }
+  ],
+  "flag": ""
+ },
+ "facial-recognition": {
+  "job": "identifies people",
+  "slots": [
+   {
+    "part": "face representation",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": "Converts the face image into a list of numbers for comparison."
+   },
+   {
+    "part": "camera",
+    "job": "records media",
+    "fill": "cmos-camera-chip",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "faces are compared by how close they lie as points in a space of numbers",
+    "card": "geometry"
+   }
+  ],
+  "flag": "NEW JOB 'identifies people': Facial recognition, Biometric digital ID, and DNA fingerprinting (parallel batch); otherwise 'detects objects' or 'protects' is nearest. Geometry (distance between points) is maths the job carries out (rule 22); uncertain, drop if loose. Learning from photos is how the network is made (rule 4). The 3D dot projector (iPhone X) is in the date note only."
+ },
+ "defibrillator": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "capacitor",
+    "job": "stores electricity",
+    "fill": "leyden-jar",
+    "gap": null,
+    "note": "Lown's 1962 capacitor design; Beck's 1947 machine shocked straight from the mains through a transformer."
+   }
+  ],
+  "phen": [
+   {
+    "effect": "muscles work by electrical impulses",
+    "card": "electrical-stimulation"
+   }
+  ],
+  "flag": "Effect worded as Pacemaker and Electrocardiogram (rule 12); the specific use is one shock making every fibre contract at once. The heart's own rhythm-setter (sinoatrial node) has no card; with Pacemaker it would be 2 uses. Capacitor is newer than the card's 1947 date; if that matters, replace with changes voltage: Transformer (Beck's set-up). Pads/paddles left off (no card)."
+ },
+ "ace-inhibitors": {
+  "job": "treats illness",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   },
+   {
+    "effect": "a hormone squeezes the blood vessels narrow",
+    "card": "hormones"
+   }
+  ],
+  "flag": ""
+ },
+ "recombinant-protein-drugs": {
+  "job": "regulates the body",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "hormones regulate the body",
+    "card": "hormones"
+   }
+  ],
+  "flag": "Own job follows Oxytocin synthesis and Steroid synthesis (insulin is a hormone); 'treats illness' would also do for the wider class. No slots: the human insulin has no card, and the bacteria, gene splicing (Recombinant DNA, Genetic engineering) and fermentation tanks are how it's made (rule 4), as are their effects. Effect worded as Oxytocin synthesis (rule 12)."
+ },
+ "word-processor-software": {
+  "job": "writes",
+  "slots": [
+   {
+    "part": null,
+    "job": "takes input",
+    "fill": "graphical-user-interface",
+    "gap": null,
+    "note": "Used in graphical word processors."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "active-matrix-lcd": {
+  "job": "shows the image",
+  "slots": [
+   {
+    "part": "liquid-crystal panel",
+    "job": "shows the image",
+    "fill": "lcd",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "transistor behind each dot",
+    "job": "controls the current",
+    "fill": "transistor",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "LCD is a slot by rule 7 (the whole earlier screen is inside, refined, like Microscope in Ultramicroscope); read it as rule 6 instead and the slots become Polaroid, Glass and Transistor with the liquid-crystal effect here. Liquid crystals and polarization sit with LCD and Polaroid (rule 23). Holding the voltage between refreshes is the transistor's switching, no separate effect."
+ },
+ "conjugate-vaccines": {
+  "job": "prevents disease",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "flag": ""
+ },
+ "fly-by-wire-airliner": {
+  "job": "flies",
+  "slots": [
+   {
+    "part": "flight computers",
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "signal wires",
+    "job": "carries current",
+    "fill": "insulated-wire",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "holds direction",
+    "fill": "gyroscope",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "measures",
+    "fill": "accelerometer",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "hydraulic rams",
+    "job": "pushes",
+    "fill": "piston-and-cylinder",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "wing and tail control surfaces",
+    "job": "steers",
+    "fill": "rudder",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "controls",
+    "fill": "flight-control-software",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "open-source-operating-system": {
+  "job": "computes",
+  "slots": [],
+  "phen": [],
+  "flag": ""
+ },
+ "secure-web-connection-ssl-tls": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": "key agreement",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "message integrity",
+    "job": "protects",
+    "fill": "cryptographic-hash",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "universal-serial-port-usb": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "two data and two power wires",
+    "job": "carries current",
+    "fill": "insulated-wire",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "controller chips",
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "Own job 'communicates' (a data link between devices); 'carries current' would fit the power half. Asking the device what it is (enumeration) is a technique with no card. Twisted pairs rejecting noise left off as general. No nameable effect."
+ },
+ "electronic-voting-machine": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "numbered keys",
+    "job": "takes input",
+    "fill": "keys",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "small screen",
+    "job": "shows the image",
+    "fill": "lcd",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "sealed memory",
+    "job": "stores data",
+    "fill": "flash-memory",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "computes",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "encrypted results",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "Own job 'computes' (it counts votes, like the Adding machine); 'measures' would also do. Tally printer left off (no card). Five slots; encryption could go if too minor."
+ },
+ "online-encyclopedia-wiki": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "website",
+    "job": "links documents",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": "Cross-references lead readers from one article to another."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "distributed-version-control": {
+  "job": "stores data",
+  "slots": [
+   {
+    "part": "content identifier",
+    "job": "computes",
+    "fill": "cryptographic-hash",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "rotavirus-vaccine": {
+  "job": "prevents disease",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "flag": "Follows the Sabin vaccine (also live, weakened and swallowed): no slots, one effect. Growing the virus until it is weak is how it's made (rule 4)."
+ },
+ "off-grid-solar-lighting": {
+  "job": "makes light",
+  "slots": [
+   {
+    "part": "solar panel",
+    "job": "makes electricity",
+    "fill": "photovoltaic-cells",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "stores electricity",
+    "fill": "lithium-ion-battery",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "makes light",
+    "fill": "white-led-lighting",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "No own-level effect: the photoelectric effect, the battery's reaction and the LED's glow all sit with their parts (rule 23)."
+ },
+ "biometric-digital-id": {
+  "job": "identifies people",
+  "slots": [
+   {
+    "part": "iris and face cameras",
+    "job": "records media",
+    "fill": "cmos-camera-chip",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "communicates",
+    "fill": "internet",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "fingerprint ridge patterns distinguish people",
+    "card": "fingerprints"
+   }
+  ],
+  "flag": ""
+ },
+ "ride-hailing-apps": {
+  "job": "transports",
+  "slots": [
+   {
+    "part": "live map",
+    "job": "finds direction",
+    "fill": "online-maps-and-navigation",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": null,
+    "job": "makes payments",
+    "fill": "credit-card",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "stroke-clot-retrieval": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "catheter",
+    "job": "treats illness",
+    "fill": "cardiac-catheter",
+    "gap": null,
+    "note": "Label follows Balloon angioplasty."
+   },
+   {
+    "part": "stent retriever",
+    "job": "holds the contents",
+    "fill": "coronary-stent",
+    "gap": null,
+    "note": "A stent on a wire, pulled back out instead of left in."
+   },
+   {
+    "part": "imaging",
+    "job": "makes x-rays",
+    "fill": "coolidge-tube",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": "Coronary stent is a close stand-in for the stent retriever (rule 9); 'holds the contents' is the nearest job for catching the clot. X-ray imaging follows Cardiac catheterization; X-rays passing through tissue unevenly sits with Cardiac catheter (rule 23). The mesh springing open is a material property (nitinol, rule 28)."
+ },
+ "grid-battery-storage": {
+  "job": "stores electricity",
+  "slots": [
+   {
+    "part": "cells",
+    "job": "stores electricity",
+    "fill": "lithium-ion-battery",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "inverters",
+    "job": "controls the current",
+    "fill": "power-inverter",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "fpv-attack-drone": {
+  "job": "explodes",
+  "slots": [
+   {
+    "part": "aircraft",
+    "job": "flies",
+    "fill": "quadcopter-drone",
+    "gap": null,
+    "note": "FPV names the view shown in video goggles: a live image of the actual surroundings."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "transformer-neural-network": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "layered neural network",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": "Each layer combines attention with a feedforward network."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "sleep-apnoea-mask": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "blower motor",
+    "job": "provides power",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "satellite-distress-location": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "distress beacon",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "orbiting relay",
+    "job": "communicates",
+    "fill": "communications-satellites",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "the received beacon frequency changes as the satellite passes",
+    "card": "doppler-effect"
+   }
+  ],
+  "flag": ""
+ },
+ "domain-name-system": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "name queries and replies",
+    "job": "communicates",
+    "fill": "internet",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "electronic-toll-collection": {
+  "job": "makes payments",
+  "slots": [
+   {
+    "part": "roadside tag reader",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "bone-density-scanner": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "X-ray source",
+    "job": "makes x-rays",
+    "fill": "coolidge-tube",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "bone and soft tissue absorb X-rays differently",
+    "card": "x-rays"
+   }
+  ],
+  "flag": ""
+ },
+ "newborn-hearing-screen": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "probe speaker",
+    "job": "turns current into sound",
+    "fill": "loudspeaker",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "probe microphone",
+    "job": "takes input",
+    "fill": "microphone",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "aortic-stent-graft": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "woven graft",
+    "job": "forms the body",
+    "fill": "polyester-pet",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "expanding support",
+    "job": "bears the load",
+    "fill": "stainless-steel",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "high-pressure-food-preservation": {
+  "job": "preserves food",
+  "slots": [
+   {
+    "part": "pressure intensifier",
+    "job": "pushes",
+    "fill": "piston-and-cylinder",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "automatic-milking": {
+  "job": "prepares food",
+  "slots": [
+   {
+    "part": "cup-positioning arm",
+    "job": "controls",
+    "fill": "robots",
+    "gap": null,
+    "note": "Sensors guide the arm as it fits a cup to each teat."
+   },
+   {
+    "part": "vacuum pump",
+    "job": "makes a vacuum",
+    "fill": "air-pump",
+    "gap": null,
+    "note": "Supplies the suction that draws milk through the cups, as in earlier milking machines."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "friction-stir-welding": {
+  "job": "fastens",
+  "slots": [
+   {
+    "part": "tool spindle",
+    "job": "transmits rotation",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "rubbing at the tool heats and softens the metal",
+    "card": "friction"
+   }
+  ],
+  "flag": ""
+ },
+ "suction-wound-dressing": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "suction pump",
+    "job": "controls flow",
+    "fill": "air-pump",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "retinal-optical-tomography": {
+  "job": "diagnoses",
+  "slots": [
+   {
+    "part": "optical path comparison",
+    "job": "measures",
+    "fill": "interferometer",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "scanning mirror",
+    "job": "reflects light",
+    "fill": "mirror",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "optical-recycling-sorter": {
+  "job": "separates mixtures",
+  "slots": [
+   {
+    "part": "compressed air supply",
+    "job": "provides power",
+    "fill": "air-pump",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "air jet valve",
+    "job": "controls flow",
+    "fill": "valve",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "sorting belt",
+    "job": "transports",
+    "fill": "conveyor-belt",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "the pattern of absorbed wavelengths distinguishes materials",
+    "card": "spectral-lines"
+   }
+  ],
+  "flag": ""
+ },
+ "micromirror-projector": {
+  "job": "shows the image",
+  "slots": [
+   {
+    "part": "hinged pixel mirrors",
+    "job": "reflects light",
+    "fill": "mirror",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "projection lamp",
+    "job": "makes light",
+    "fill": "electric-light",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "projection lens",
+    "job": "bends light",
+    "fill": "achromatic-lens",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "mirror control chip",
+    "job": "controls",
+    "fill": "integrated-circuits",
+    "gap": null,
+    "note": "Memory cells beneath the mirrors set which electrode attracts each mirror."
+   }
+  ],
+  "phen": [
+   {
+    "effect": "electrostatic attraction tips each pixel mirror towards a charged electrode",
+    "card": "positive-negative-charge"
+   }
+  ],
+  "flag": ""
+ },
+ "deep-ocean-tsunami-buoy": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "buoy transmitter",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a higher water column increases pressure on the seabed",
+    "card": "hydrostatics"
+   }
+  ],
+  "flag": ""
+ },
+ "content-delivery-network": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "request routing",
+    "job": "controls",
+    "fill": "domain-name-system",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "web requests and responses",
+    "job": "communicates",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "clear-aligner-treatment": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "planned tooth positions",
+    "job": "computes",
+    "fill": "computer-aided-design",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "successive dental models",
+    "job": "forms the body",
+    "fill": "3d-printing",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "aircraft-position-broadcast": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "onboard position receiver",
+    "job": "measures",
+    "fill": "gps",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "position transmitter",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "ship-identification-broadcast": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "position source",
+    "job": "measures",
+    "fill": "gps",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "marine transmitter and receiver",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "song-fingerprinting": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "fingerprint index",
+    "job": "stores data",
+    "fill": "hash-table",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a sound can be resolved into frequencies",
+    "card": "fourier-analysis"
+   }
+  ],
+  "flag": ""
+ },
+ "parcel-collection-locker": {
+  "job": "holds the contents",
+  "slots": [
+   {
+    "part": "electrically released latch",
+    "job": "controls",
+    "fill": "electromagnets",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "compartment selection",
+    "job": "controls",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "automatic-collision-braking": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": "forward range and closing speed",
+    "job": "measures",
+    "fill": "radar",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "brake controller",
+    "job": "controls",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "wide-area-satellite-navigation-correction": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "reference receivers",
+    "job": "measures",
+    "fill": "gps",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "correction broadcast",
+    "job": "communicates",
+    "fill": "communications-satellites",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "project-crowdfunding": {
+  "job": "makes payments",
+  "slots": [
+   {
+    "part": "project and pledge pages",
+    "job": "communicates",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "mobile-public-warning": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "broadcast cells",
+    "job": "communicates",
+    "fill": "digital-cellular-network-2g",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "warehouse-shelf-robots": {
+  "job": "transports",
+  "slots": [
+   {
+    "part": "mobile shelf carrier",
+    "job": "transports",
+    "fill": "robots",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "floor position marks",
+    "job": "takes input",
+    "fill": "barcode-scanner",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "camera-guided-weeding": {
+  "job": "grows food",
+  "slots": [
+   {
+    "part": "crop-row camera",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "implement carrier",
+    "job": "transports",
+    "fill": "tractor",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "coherent-optical-transmission": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "fibre link",
+    "job": "communicates",
+    "fill": "fiber-optic-communication",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "local reference",
+    "job": "makes light",
+    "fill": "semiconductor-laser",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "donor-lung-reconditioning": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "lung circulation",
+    "job": "controls flow",
+    "fill": "perfusion-pump",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "warming circuit",
+    "job": "carries heat",
+    "fill": "heat-exchanger",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "agrivoltaics": {
+  "job": "makes electricity",
+  "slots": [
+   {
+    "part": "raised panels",
+    "job": "makes electricity",
+    "fill": "photovoltaic-cells",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "crop cultivation",
+    "job": "prepares food",
+    "fill": "agriculture",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "automated-ballast-water-treatment": {
+  "job": "cleans",
+  "slots": [
+   {
+    "part": "ballast pump",
+    "job": "pumps water",
+    "fill": "centrifugal-pump",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "backflush valve",
+    "job": "controls flow",
+    "fill": "valve",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "natural-disaster-insurance-pool": {
+  "job": "makes payments",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "event probabilities estimate losses across the pool",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
+ },
+ "lane-keeping-assist": {
+  "job": "steers",
+  "slots": [
+   {
+    "part": "lane-marking camera",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "steering correction",
+    "job": "controls",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "collaborative-robot-arm": {
+  "job": "manufactures",
+  "slots": [
+   {
+    "part": "powered joints",
+    "job": "transmits rotation",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "motion and load controller",
+    "job": "controls",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "household-water-purification-packet": {
+  "job": "cleans",
+  "slots": [
+   {
+    "part": "disinfection after clumping",
+    "job": "cleans",
+    "fill": "water-chlorination",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "responsive-web-design": {
+  "job": "shows the image",
+  "slots": [
+   {
+    "part": "shared page structure",
+    "job": "communicates",
+    "fill": "hypertext",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "emergency-caller-location": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "handset position",
+    "job": "measures",
+    "fill": "gps",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "coordinate message",
+    "job": "communicates",
+    "fill": "text-messaging-sms",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "automatic-website-certificates": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": "certificate signature",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "domain-control check",
+    "job": "communicates",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "vehicle-to-grid-charging": {
+  "job": "provides power",
+  "slots": [
+   {
+    "part": "grid-connected inverter",
+    "job": "controls the current",
+    "fill": "power-inverter",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "traction battery",
+    "job": "stores chemical energy",
+    "fill": "lithium-ion-battery",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "federated-learning": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "local keyboard model",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "autonomous-eye-screening": {
+  "job": "diagnoses",
+  "slots": [
+   {
+    "part": "retinal camera",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "retinal image analysis",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "in-camera-virtual-sets": {
+  "job": "records media",
+  "slots": [
+   {
+    "part": "rendered background",
+    "job": "shows the image",
+    "fill": "computer-generated-imagery",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "stage wall",
+    "job": "makes light",
+    "fill": "light-emitting-diodes",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "production camera",
+    "job": "records media",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "open-banking-permissions": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "bank-side customer authorisation",
+    "job": "controls",
+    "fill": "online-banking",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "commercial-methane-plume-mapping": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "imaging spectrometer",
+    "job": "measures",
+    "fill": "interferometer",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "methane absorbs light at characteristic wavelengths",
+    "card": "spectral-lines"
+   }
+  ],
+  "flag": ""
+ },
+ "digital-health-certificate": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "machine-readable record",
+    "job": "stores data",
+    "fill": "qr-code",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "issuer signature",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "pulsed-field-ablation": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "placement of the electrode catheter",
+    "job": "controls",
+    "fill": "cardiac-catheterization-practice",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "semi-automated-offside": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "stadium tracking cameras",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "coordinates from several views locate points in space",
+    "card": "analytic-geometry"
+   }
+  ],
+  "flag": ""
+ },
+ "photon-counting-ct": {
+  "job": "diagnoses",
+  "slots": [
+   {
+    "part": "rotating X-ray source",
+    "job": "makes x-rays",
+    "fill": "coolidge-tube",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "tissues absorb different portions of the X-ray spectrum",
+    "card": "x-rays"
+   }
+  ],
+  "flag": ""
+ },
+ "low-rank-model-adaptation": {
+  "job": "computes",
+  "slots": [
+   {
+    "part": "training the additional weights",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "clinician-ambient-notes": {
+  "job": "writes",
+  "slots": [
+   {
+    "part": "encounter transcript",
+    "job": "writes",
+    "fill": "speech-to-text-dictation",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "signed-media-history": {
+  "job": "records media",
+  "slots": [
+   {
+    "part": "file fingerprint",
+    "job": "computes",
+    "fill": "cryptographic-hash",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "signed edit record",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "regenerating-diesel-filter": {
+  "job": "cleans exhaust",
+  "slots": [
+   {
+    "part": "porous silicon carbide filter",
+    "job": "forms the body",
+    "fill": "carborundum",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "burning the accumulated soot clears the filter",
+    "card": "combustion-and-phlogiston-theory-refinement"
+   }
+  ],
+  "flag": ""
+ },
+ "mobile-card-reader": {
+  "job": "takes input",
+  "slots": [
+   {
+    "part": "payment authorisation",
+    "job": "communicates",
+    "fill": "smartphone",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a moving magnetic stripe induces a signal in the read head",
+    "card": "electromagnetic-induction"
+   }
+  ],
+  "flag": ""
+ },
+ "learning-thermostat": {
+  "job": "controls",
+  "slots": [
+   {
+    "part": "room temperature",
+    "job": "measures",
+    "fill": "thermometer",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "learned schedule",
+    "job": "controls",
+    "fill": "microchips",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "molten-salt-solar-tower": {
+  "job": "makes electricity",
+  "slots": [
+   {
+    "part": "tracking mirror field",
+    "job": "reflects light",
+    "fill": "mirror",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "steam generator",
+    "job": "carries heat",
+    "fill": "heat-exchanger",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "turbine",
+    "job": "turns flow into rotation",
+    "fill": "steam-turbine",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "generator",
+    "job": "makes electricity",
+    "fill": "electric-generators",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "differentially-private-statistics": {
+  "job": "computes",
+  "slots": [],
+  "phen": [
+   {
+    "effect": "known randomisation probabilities recover population frequencies",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
+ },
+ "mr-guided-radiotherapy": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "motion monitoring",
+    "job": "shows the image",
+    "fill": "mri",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "treatment beam",
+    "job": "treats illness",
+    "fill": "radiotherapy",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "remote-visual-assistance": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "live view and conversation",
+    "job": "communicates",
+    "fill": "video-calling",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "floating-gas-liquefaction": {
+  "job": "manufactures",
+  "slots": [
+   {
+    "part": "liquefaction train",
+    "job": "carries heat",
+    "fill": "heat-exchanger",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "cooled natural gas condenses into a liquid",
+    "card": "boiling-points"
+   }
+  ],
+  "flag": ""
+ },
+ "limestone-calcined-clay-cement": {
+  "job": "bears the load",
+  "slots": [
+   {
+    "part": "Portland clinker in the blend",
+    "job": "is an ingredient",
+    "fill": "portland-cement",
+    "gap": null,
+    "note": "The Portland cement card stands for its clinker component. The limestone and calcined clay are separate ingredients described on the front."
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "laser-weeding": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": "crop and weed images",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "weed treatment head",
+    "job": "makes light",
+    "fill": "laser",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "electronic-tax-invoice": {
+  "job": "stores data",
+  "slots": [
+   {
+    "part": "seller signature",
+    "job": "protects",
+    "fill": "public-key-encryption",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "mass-open-online-course": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "participant sites",
+    "job": "communicates",
+    "fill": "world-wide-web",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "daily digest",
+    "job": "communicates",
+    "fill": "email",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "crowdsourced-crisis-map": {
+  "job": "communicates",
+  "slots": [
+   {
+    "part": "incoming reports",
+    "job": "communicates",
+    "fill": "text-messaging-sms",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "mapped reports",
+    "job": "shows the image",
+    "fill": "geographic-information-system",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "speech-to-text-dictation": {
+  "job": "writes",
+  "slots": [
+   {
+    "part": "speech input",
+    "job": "turns sound into current",
+    "fill": "microphone",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "later speech recogniser",
+    "job": "computes",
+    "fill": "deep-learning",
+    "gap": null,
+    "note": "Used in later speech recognition systems, including Android in 2012."
+   }
+  ],
+  "phen": [
+   {
+    "effect": "competing word sequences are scored by likelihood",
+    "card": "probability"
+   }
+  ],
+  "flag": ""
+ },
+ "naloxone-nasal-spray": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "metered plunger",
+    "job": "pushes",
+    "fill": "piston-and-cylinder",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "naloxone occupies receptors that opioids would otherwise activate",
+    "card": "drug-receptors"
+   }
+  ],
+  "flag": ""
+ },
+ "dual-clutch-transmission": {
+  "job": "transmits rotation",
+  "slots": [
+   {
+    "part": "odd and even gear sets",
+    "job": "transmits rotation",
+    "fill": "gear-train",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "platform-clinical-trial": {
+  "job": "measures",
+  "slots": [
+   {
+    "part": "comparison against a shared control",
+    "job": "measures",
+    "fill": "randomized-controlled-trial",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "kidney-donation-chain": {
+  "job": "treats illness",
+  "slots": [
+   {
+    "part": "linked transplant operations",
+    "job": "treats illness",
+    "fill": "kidney-transplant",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "a donor and recipient must have compatible blood groups in a conventional match",
+    "card": "blood-types"
+   }
+  ],
+  "flag": ""
+ },
+ "multi-grip-prosthetic-hand": {
+  "job": "pushes",
+  "slots": [
+   {
+    "part": "individual finger motors",
+    "job": "transmits rotation",
+    "fill": "electric-motors",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "finger drives",
+    "job": "transmits rotation",
+    "fill": "gear-train",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "prosthesis battery",
+    "job": "provides power",
+    "fill": "electric-battery",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "renewable-diesel": {
+  "job": "provides power",
+  "slots": [
+   {
+    "part": "hydrogen retained in the fuel",
+    "job": "is an ingredient",
+    "fill": "hydrogen",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "remote-control-tower": {
+  "job": "controls",
+  "slots": [
+   {
+    "part": "airfield panorama",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "pilot and ground communications",
+    "job": "communicates",
+    "fill": "radio",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
+ },
+ "depth-sensing-game-controller": {
+  "job": "takes input",
+  "slots": [
+   {
+    "part": "infrared pattern projector",
+    "job": "makes light",
+    "fill": "semiconductor-laser",
+    "gap": null,
+    "note": null
+   },
+   {
+    "part": "infrared pattern camera",
+    "job": "takes input",
+    "fill": "digital-camera",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [
+   {
+    "effect": "the shift of a projected pattern reveals distance by triangulation",
+    "card": "analytic-geometry"
+   }
+  ],
+  "flag": ""
+ },
+ "medicine-pack-verification": {
+  "job": "protects",
+  "slots": [
+   {
+    "part": "pack serial number",
+    "job": "takes input",
+    "fill": "barcode-scanner",
+    "gap": null,
+    "note": null
+   }
+  ],
+  "phen": [],
+  "flag": ""
  }
 }

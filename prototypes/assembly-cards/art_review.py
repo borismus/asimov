@@ -35,10 +35,11 @@ def versions():
     cards = {r['ID']: {'id': r['ID'], 'title': r['Title'], 'year': r['Year'], 'summary': r['Description']}
              for r in json.load(open(os.path.join(HERE, 'site', 'static', 'cards-phen.json')))}
     cards.update({c['id']: c for c in json.load(open(os.path.join(HERE, 'art_cards.json')))})
-    for name in ('cardtext_art.json', 'cardtext_art2.json', 'support_cards.json'):  # new cards not on the board yet
+    for name in ('cardtext_art.json', 'cardtext_art2.json', 'cardtext_all.json', 'support_cards.json'):  # new cards not on the board yet
         extra = os.path.join(REPO, 'prototypes', 'invention-machine', name)
         if os.path.exists(extra):
-            cards.update({c['id']: c for c in json.load(open(extra)) if c['id'] not in cards})
+            cards.update({c['id']: dict(c, summary=c.get('summary') or c.get('description', ''))
+                          for c in json.load(open(extra)) if c['id'] not in cards})
     files = sorted((f for f in os.listdir(DIR) if f.endswith('.jpg')), key=lambda f: f[:-4])  # card.jpg before card-2.jpg
     by_id = {}
     for f in files:

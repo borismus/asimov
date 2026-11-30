@@ -3106,6 +3106,12 @@
      "job": "computes",
      "t": "Integrated circuits",
      "year": 1960
+    },
+    {
+     "card": "silicon",
+     "job": "forms the body",
+     "t": "pixel array",
+     "note": "Light releases charge in the silicon array."
     }
    ],
    "path": "gap",
@@ -3171,12 +3177,12 @@
    "confirmedById": "u_oZ6GircIgGvf05OxGgyWjQ",
    "createdAt": 1794787200000,
    "decidedAt": 1794789167003,
-   "effect": "a rolling ball grips the surface instead of sliding",
-   "effectCard": "rolling-friction",
-   "effectCardTitle": "Rolling friction",
-   "effectStatus": "needs card",
-   "effectYear": 1781,
-   "how": "A pointer you move by hand. A rubber ball underneath grips the desk and rolls rather than slides, turning two small wheels at right angles, so the computer can count how far the hand moved left-right and up-down.",
+   "effect": "friction with the desk turns the tracking wheels as the mouse moves",
+   "effectCard": "friction",
+   "effectCardTitle": "Friction",
+   "effectStatus": "in graph",
+   "effectYear": 1699,
+   "how": "Moves a pointer as a person slides the mouse across a desk. In the 1964 prototype, two wheels at right angles tracked movement across and along the desk. A button sent the user’s selection to the computer. Later mechanical mice used a ball to turn two rollers.",
    "id": "computer-mouse",
    "inPart": [],
    "job": "takes input",
@@ -3186,16 +3192,16 @@
    "pairNew": true,
    "parts": [
     {
-     "card": "ball-bearing",
-     "job": "reduces friction",
-     "t": "ball-bearing",
+     "card": "wheel-and-axle",
+     "job": "measures",
+     "t": "tracking wheels",
      "year": null
     },
     {
-     "card": "computer",
-     "job": "computes",
-     "t": "Computers",
-     "year": 1930
+     "card": "keys",
+     "job": "takes input",
+     "t": "selection button",
+     "year": 1837
     }
    ],
    "path": "gap",
@@ -3204,7 +3210,7 @@
    "reachable1990": false,
    "revisedAt": 1794791000000,
    "revisedBy": "ai",
-   "revision": "Narrower effect (r11): the ball grips and rolls instead of sliding.",
+   "revision": "The 1964 prototype uses two perpendicular tracking wheels. The ball belongs to later mechanical mice.",
    "status": "kept",
    "tags": [],
    "year": 1964
@@ -3281,6 +3287,12 @@
      "job": "controls the current",
      "t": "Transistor",
      "year": 1948
+    },
+    {
+     "card": "leyden-jar",
+     "job": "stores electricity",
+     "t": "cell capacitor",
+     "note": "A microscopic capacitor holds the bit. The Leyden jar is the board’s early capacitor."
     }
    ],
    "path": "gap",
@@ -3409,10 +3421,10 @@
      "year": 1883
     },
     {
-     "card": "transformer",
-     "job": "changes voltage",
-     "t": "Transformer",
-     "year": 1885
+     "card": "insulated-wire",
+     "job": "carries current",
+     "t": "work coil",
+     "note": "Alternating current flows in the coil beneath the cooking surface."
     }
    ],
    "path": "gap",
@@ -3462,6 +3474,12 @@
      "job": "provides power",
      "t": "Electric motors",
      "year": 1831
+    },
+    {
+     "card": "paper",
+     "job": "takes the print",
+     "t": "print medium",
+     "note": null
     }
    ],
    "path": "gap",
@@ -3572,7 +3590,7 @@
    "effectCardTitle": "Liquid crystals",
    "effectStatus": "needs card",
    "effectYear": 1888,
-   "how": "The flat screen of watches, laptops and TVs. A film of liquid crystal sits between two crossed polarizing sheets; its molecules twist the light so it gets through, and a small voltage straightens them so that dot goes dark.",
+   "how": "The flat screen of watches, laptops and TVs. A film of liquid crystal sits between two crossed polarizing sheets; its molecules twist the light so it gets through, and a small voltage straightens them so that dot goes dark. Later active-matrix screens use a thin-film transistor at each subpixel to control its voltage between refreshes.",
    "id": "lcd",
    "inPart": [],
    "job": "shows the image",
@@ -3598,6 +3616,12 @@
      "job": "forms the body",
      "t": "Glass",
      "year": -2500
+    },
+    {
+     "card": "transistor",
+     "job": "controls the current",
+     "t": "pixel switch",
+     "note": "Added later in active-matrix displays. Each subpixel has a thin-film switching transistor."
     }
    ],
    "path": "gap",

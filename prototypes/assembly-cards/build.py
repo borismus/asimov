@@ -54,28 +54,37 @@ for f in os.listdir(f'{REPO}/static'):
 shutil.copytree(f'{REPO}/static/images/icons', f'{OUT}/static/images/icons')
 # The card's type replaces its genre: one icon per type, drawn here (24x24, shown at 10px).
 TYPE_ICONS = {
-    'object': '<path fill-rule="evenodd" d="M10.3 2h3.4l.5 2.7 1.9.8 2.3-1.6 2.4 2.4-1.6 2.3.8 1.9 2.7.5v3.4l-2.7.5-.8 1.9 1.6 2.3-2.4 2.4-2.3-1.6-1.9.8-.5 2.7h-3.4l-.5-2.7-1.9-.8-2.3 1.6-2.4-2.4 1.6-2.3-.8-1.9L2 13.7v-3.4l2.7-.5.8-1.9-1.6-2.3 2.4-2.4 2.3 1.6 1.9-.8zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>',
-    'material': '<path d="M7 4h10l2 6H5zM1.5 12h10l2 7h-14zM12.5 12h10l1.5 7h-13.5z"/>',
-    'practice': '<path d="M12 3a9 9 0 1 0 9 9" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round"/><path d="M15.5 1.5 23 6l-7.5 4.5z"/>',
+    'assembly': '<path fill-rule="evenodd" d="M10.3 2h3.4l.5 2.7 1.9.8 2.3-1.6 2.4 2.4-1.6 2.3.8 1.9 2.7.5v3.4l-2.7.5-.8 1.9 1.6 2.3-2.4 2.4-2.3-1.6-1.9.8-.5 2.7h-3.4l-.5-2.7-1.9-.8-2.3 1.6-2.4-2.4 1.6-2.3-.8-1.9L2 13.7v-3.4l2.7-.5.8-1.9-1.6-2.3 2.4-2.4 2.3 1.6 1.9-.8zM12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/>',
     'phenomenon': '<path d="M14 1 3.5 14H11l-2 9L20.5 9.5H13z"/>',
 }
 os.makedirs(f'{OUT}/static/images/fields')
 for t, body in TYPE_ICONS.items():
     open(f'{OUT}/static/images/fields/{t}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">{body}</svg>')
-open(f'{OUT}/static/stories.json', 'w').write('[]')
+with open(f'{REPO}/static/stories.json') as f:
+    steam_story = next(s for s in json.load(f) if s['slug'] == 'steam-diffusion')
+with open(f'{OUT}/static/stories.json', 'w') as f:
+    json.dump([steam_story], f, ensure_ascii=False)
+story_ids = {step['id'] for step in steam_story['steps']}
+# These two Asimov discoveries supply historical context on the board.
+story_types = {'gas': 'phenomenon', 'gas-volume-temperature': 'phenomenon'}
 
 # ---------- data ----------
 ALL_PHEN, all_ids = PHEN, set()
+effect_ids = {p['card'] for links in ALL_PHEN.values() for p in links if 'card' in p}
 for suffix, PHEN in (('', {}), ('-phen', ALL_PHEN)):  # noqa: F402 (each view sees its own PHEN)
-    ids = set(CARDS)
+    ids = set(CARDS) | story_ids
     for cid, (job, slots, ph) in CARDS.items():
         ids |= {s[2] for s in slots if s[2]}
         ids |= {l for s in slots for l in s[6]}
     phen_ids = {p['card'] for ph in PHEN.values() for p in ph if 'card' in p}
     ids |= phen_ids
     def card_type(i):
-        if i in TYPES: return TYPES[i]
-        if i in phen_ids: return 'phenomenon'
+        if i in TYPES:
+            if TYPES[i] not in TYPE_ICONS:
+                raise ValueError(f'{i}: unsupported board type {TYPES[i]}')
+            return TYPES[i]
+        if i in effect_ids: return 'phenomenon'
+        if i in story_types: return story_types[i]
         raise SystemExit(f'{i}: no type in assemblies.json "types"')
 
     def fmt_year(y):
@@ -173,10 +182,16 @@ S = f'{OUT}/static'
 patch(f'{S}/routing.js', [(
     'export function isLocalhost() {\n',
     'export function isLocalhost() {\n  return true; // prototype: keep nav in the hash (no per-card server paths)\n',
+), (
+    'const next = window.location.pathname + (hash ?',
+    'const next = window.location.pathname + window.location.search + (hash ?',
+), (
+    'if (window.location.pathname + window.location.hash === next)',
+    'if (window.location.pathname + window.location.search + window.location.hash === next)',
 )])
 
 patch(f'{S}/utils.js', [
-    ('const VALID_FIELDS = [', 'const VALID_FIELDS = ["object", "material", "practice", "phenomenon", // prototype: card types'),
+    ('const VALID_FIELDS = [', 'const VALID_FIELDS = ["assembly", "phenomenon", // prototype: card types'),
     ('  const rows = await d3.tsv(tsvUrl);', '  const rows = await (tsvUrl.endsWith(".json") ? d3.json(tsvUrl) : d3.tsv(tsvUrl));'),
     (
     '  console.log(`Found ${links.length} links.`);',
@@ -213,8 +228,8 @@ patch(f'{S}/world.js', [
   "math",
   "science",
   "space",
-]);''', 'const KNOWN_FIELDS = new Set(["object", "material", "practice", "phenomenon"]); // prototype: card types'),
-    ('n.fieldKey = KNOWN_FIELDS.has(key) ? key : "general";', 'n.fieldKey = KNOWN_FIELDS.has(key) ? key : "object";'),
+]);''', 'const KNOWN_FIELDS = new Set(["assembly", "phenomenon"]); // prototype: card types'),
+    ('n.fieldKey = KNOWN_FIELDS.has(key) ? key : "general";', 'n.fieldKey = KNOWN_FIELDS.has(key) ? key : "assembly";'),
     ('const NUM_COLS = 240;', 'let NUM_COLS = 240; // prototype: sized to the deck in layout()'),
     ('  const N = nodes.length;\n  state.maxYear', '  const N = nodes.length;\n  NUM_COLS = Math.max(8, Math.round(N / 5)); // keep ~5 cards per column, like the full deck\n  state.maxYear'),
     (
@@ -346,8 +361,11 @@ _cj = _cj.replace(_icon, 'fields/${formatField(d.field)}.svg').replace(')}.png" 
 _href = '.attr("href", (d) => `static/images/entries-v2/${d.id}.jpg`);'
 assert _cj.count(_href) == 2, _cj.count(_href)
 _live = '/' if ARGS.deploy else ''  # deployed: the live site's own copy of each image
-_cj = _cj.replace(_href, '.attr("href", (d) => NO_ART.has(d.id) ? "static/images/entries-v2/_art-to-come.jpg" : `' + _live + 'static/images/entries-v2/${d.id}.jpg`);')
-_cj = _cj.replace('let cardSerial = 0;', 'let cardSerial = 0;\nconst NO_ART = new Set(' + json.dumps(sorted(missing)) + ');', 1)
+_cj = _cj.replace(_href, '.attr("href", (d) => cardArtUrl(d.id));')
+_cj = _cj.replace('let cardSerial = 0;', 'let cardSerial = 0;\nconst NO_ART = new Set(' + json.dumps(sorted(missing)) + ');\n'
+                  'export function cardArtUrl(id) {\n'
+                  '  if (NO_ART.has(id)) return "static/images/entries-v2/_art-to-come.jpg";\n'
+                  '  return `' + _live + 'static/images/entries-v2/${encodeURIComponent(id)}.jpg`;\n}', 1)
 open(f'{S}/card.js', 'w').write(_cj)
 
 patch(f'{S}/search.js', [(
@@ -380,10 +398,14 @@ patch(f'{S}/search.js', [(
 )])
 
 patch(f'{S}/universe.js', [
+    ('const target = window.location.pathname + (hash ?', 'const target = window.location.pathname + window.location.search + (hash ?'),
+    ('if (r.kind === "story") {\n      if (state.pinnedId) unpin();',
+     'if (r.kind === "story") {\n      if (state.pinnedId) unpin({ keepUrl: true });'),
     ('loadGraph("static/asimov.tsv")', 'loadGraph(window.__PHEN_VIEW ? "static/cards-phen.json" : "static/cards.json")'),
     ('addArrow("pinned-arrow", "steelblue");', 'addArrow("pinned-arrow", "steelblue");\naddArrow("pinned-arrow-phen", "#b8741a"); // prototype: phenomenon links'),
-    ('} from "./stories.js";', """} from "./stories.js";
-import { addBackFace, flipCard } from "./card.js";
+    ('} from "./stories.js";', """  gotoCardInStory,
+} from "./stories.js";
+import { addBackFace, flipCard, cardArtUrl } from "./card.js";
 
 // ---- Prototype: tap pins a card, tap it again to flip it; no hover, no half cards ----
 const flippedIds = new Set();
@@ -408,6 +430,12 @@ function backLookup() {
     onLink: (id) => {
       const n = state.nodesById[id];
       if (!n) return;
+      if (gotoCardInStory(id)) return;
+      if (state.story) {
+        // Save the step even when the camera's debounced update is still pending.
+        history.replaceState(null, "", "#" + serializeViewHash());
+        exitStory({ keepUrl: true });
+      }
       flippedIds.add(id);
       pin(n);
       centerOnNode(n, { animate: true });
@@ -452,6 +480,7 @@ function keepPinnedCardInView(d) {
     .call(zoom.transform, d3.zoomIdentity.translate(t.x + nx - sx, t.y + ny - sy).scale(t.k));
 }
 function onCardTap(event, d) {
+  if (state.story) return onPinClick(event, d);
   event.preventDefault();
   event.stopPropagation();
   if (state.pinnedId === d.id) toggleFlip(d);
@@ -468,6 +497,7 @@ function onCardTap(event, d) {
 // overlays.js draws the pinned cards; these give them a back and the same tap.
 window.__assembly = {
   onCardTap,
+  decorateStoryCard(sel) { addBackFace(sel, backLookup()); },
   // Only the pinned card shows its back: moving or dropping the pin turns the rest face up.
   unflipExcept(keep) {
     for (const id of [...flippedIds]) {
@@ -515,6 +545,7 @@ function effectIndex() {
   return [...fx.entries()].sort((a, b) => b[1].users.size - a[1].users.size || a[0].localeCompare(b[0]));
 }
 function showQuery(q) {
+  if (state.story) exitStory();
   const input = document.getElementById("search-input");
   input.value = q;
   state.searchQuery = input.value;
@@ -617,8 +648,14 @@ document.addEventListener("click", (e) => {
     .on("mousemove", onHoverMove)
     .on("mouseleave", (event, d) => onHoverLeave(event, d));""",
      """    .attr("transform", (d) => `translate(${d.x}, ${d.y + 12})`)
-    .style("--label-css-width", (d) => `${d.titleWidthCss + 24}px`)
+    .style("--label-css-width", (d) => `${d.titleWidthCss + 44}px`)
     .on("click", (event, d) => onCardTap(event, d));"""),
+    ('  entered.append("text").attr("class", "dag-label-text")',
+     '''  entered.append("image")
+    .attr("class", "dag-label-art")
+    .attr("aria-hidden", "true")
+    .attr("href", (d) => cardArtUrl(d.id));
+  entered.append("text").attr("class", "dag-label-text")'''),
 ])
 
 patch(f'{S}/world.js', [(
@@ -630,10 +667,12 @@ patch(f'{S}/world.js', [(
 )])
 
 patch(f'{S}/overlays.js', [
+  ('  renderFullCard,', '  renderFullCard,\n  cardArtUrl,'),
   ("""export function pin(rootNode) {""", """export function pin(rootNode) {
   window.__assembly?.unflipExcept(rootNode.id);"""),
-  ("""export function unpin() {""", """export function unpin() {
+  ("""export function unpin() {""", """export function unpin({ keepUrl = false } = {}) {
   window.__assembly?.unflipExcept(null);"""),
+  ('  persistPin();\n  persistView();\n}\n\nfunction clearPinnedDom', '  if (!keepUrl) persistPin();\n  persistView();\n}\n\nfunction clearPinnedDom'),
   (
     """  renderFullCard(sel.enter())
     .on("mouseenter", (event, n) => onHoverEnter(event, n))
@@ -643,6 +682,33 @@ patch(f'{S}/overlays.js', [
     .on("click", (event, n) => window.__assembly.onCardTap(event, n));
   window.__assembly.decorate(enteredPinned);""",
 )])
+
+# The current story card flips in place. Tapping another step keeps the story's navigation.
+patch(f'{S}/stories.js', [
+    ('import { renderFullCard,', 'import { flipCard, renderFullCard,'),
+    ('  renderFullCard(sel.enter(), fold)\n    .on("click",',
+     '''  const entered = renderFullCard(sel.enter(), fold);
+  if (isCurrent) window.__assembly.decorateStoryCard(entered);
+  entered.on("click",'''),
+    ('      const idx = state.story.nodes.findIndex((sn) => sn.id === n.id);',
+     '''      if (isCurrent) {
+        const card = d3.select(event.currentTarget);
+        flipCard(card, !card.classed("flipped"));
+        return;
+      }
+      const idx = state.story.nodes.findIndex((sn) => sn.id === n.id);'''),
+    ('''    })
+    .on("mouseenter", (event, n) => onHoverEnterFn && onHoverEnterFn(event, n))
+    .on("mousemove", () => onHoverMoveFn && onHoverMoveFn())
+    .on("mouseleave", (event, n) => onHoverLeaveFn && onHoverLeaveFn(event, n));''', '    });'),
+])
+
+# Card-name chips also appear at the viewport edges and in search results.
+for module in ('overlays.js', 'universe.js'):
+    patch(f'{S}/{module}', [(
+        'chip.innerHTML = `<span class="label">${escapeHtml(node.title)}</span>`;',
+        'chip.innerHTML = `<img class="chip-art" src="${cardArtUrl(node.id)}" alt=""><span class="label">${escapeHtml(node.title)}</span>`;',
+    )])
 
 # Search results: list every match, not just the off-screen ones, so the list stays put
 # as you jump between results. The one you picked is marked; ones on screen are outlined.
@@ -671,6 +737,7 @@ patch(f'{S}/universe.js', [
     offscreen.push(n);
   }
 
+  offscreen.sort((a, b) => a.year - b.year || a.title.localeCompare(b.title));
   const shown = offscreen.slice(0, MAX_SEARCH_PILLS);
   const picked = offscreen.find((n) => n.id === activeSearchId);
   if (picked && !shown.includes(picked)) shown.push(picked);
@@ -679,6 +746,7 @@ patch(f'{S}/universe.js', [
     chip.className = "offscreen-indicator search"
       + (node.id === activeSearchId ? " active" : "")
       + (here.has(node.id) ? " here" : "");"""),
+    ('    chip.title = node.title;', '    chip.title = `${node.title} · ${formatYear(node.year)}`;'),
     ("""      if (state.story) exitStory({ keepUrl: true });
       pin(node);
       centerOnNode(node, { animate: true });
@@ -781,7 +849,7 @@ html = html.replace(search_btn, '<button id="action-jobs" class="site-action" ty
 html = html.replace('<h1 class="site-title">Invention Cards</h1>', '<h1 class="site-title">Assembly Cards</h1>')
 html = re.sub(r'<p class="site-subtitle">.*?</p>', '<p class="site-subtitle">Prototype. Tap a card to pin it and light up its links; tap it again to flip it. The back lists its parts and the effects it works by. Tap a bullet to jump to that card, or a job or an effect to see every card that shares it.</p>', html, count=1)
 html = html.replace('to see every card that shares it.</p>', 'to see every card that shares it.'
-                    + '<span class="type-key"><span class="object">object</span><span class="material">material</span><span class="practice">practice</span>'
+                    + '<span class="type-key"><span class="assembly">assembly</span>'
                     + '<span class="phenomenon">phenomenon</span>' + '</span></p>', 1)
 html = html.replace('</h1>', '</h1>\n        <p class="site-subtitle-short">Tap a card to pin it, tap again to flip it.</p>', 1)
 search_in = '<input id="search-input"'

@@ -1,20 +1,738 @@
 [
- {"id": "centrifugal-pump", "gap": "centrifugal pump", "title": "Centrifugal pump", "year": 1851, "inventor": "John Appold", "location": "England", "type": "object",
+ {
+  "id": "centrifugal-pump",
+  "gap": "centrifugal pump",
+  "title": "Centrifugal pump",
+  "year": 1851,
+  "inventor": "John Appold",
+  "location": "England",
+  "type": "assembly",
   "description": "Moves water by flinging it. A spinning wheel of curved vanes throws water outward into a snail-shaped casing, which slows it into pressure, while more water is drawn into the centre. Appold's pump at the 1851 Great Exhibition made it practical; it now drains, waters and circulates almost everything.",
-  "draw": "Cutaway of a pump: a snail-shell casing with a curved-vane wheel inside, water entering at the centre of the wheel and leaving from the rim along the widening spiral to an outlet pipe at the top."},
- {"id": "jet-engine", "gap": "jet engine", "title": "Jet engine", "year": 1937, "inventor": "Frank Whittle; Hans von Ohain", "location": "England and Germany", "type": "object",
+  "draw": "Cutaway of a pump: a snail-shell casing with a curved-vane wheel inside, water entering at the centre of the wheel and leaving from the rim along the widening spiral to an outlet pipe at the top.",
+  "assembly": {
+   "job": "pumps water",
+   "slots": [],
+   "phen": [
+    {
+     "card": "centrifugal-force",
+     "effect": "the rotating impeller drives liquid outwards"
+    }
+   ]
+  }
+ },
+ {
+  "id": "jet-engine",
+  "gap": "jet engine",
+  "title": "Jet engine",
+  "year": 1937,
+  "inventor": "Frank Whittle; Hans von Ohain",
+  "location": "England and Germany",
+  "type": "assembly",
   "description": "Pushes an aircraft by throwing hot gas backward. A compressor at the front squeezes air, fuel burns in it, and the hot gas spins a turbine that drives the compressor before rushing out of the nozzle. Whittle ran the first one on a test bench in 1937; von Ohain's flew first, in 1939.",
-  "draw": "Cutaway side view of a jet engine: intake on the left, a fan-like compressor, a combustion chamber with flame, a turbine wheel on the same shaft as the compressor, and hot exhaust leaving the nozzle on the right."},
- {"id": "phosphor", "gap": "phosphor", "title": "Phosphor", "year": 1866, "inventor": "Théodore Sidot", "location": "France", "type": "material",
+  "draw": "Cutaway side view of a jet engine: intake on the left, a fan-like compressor, a combustion chamber with flame, a turbine wheel on the same shaft as the compressor, and hot exhaust leaving the nozzle on the right.",
+  "assembly": {
+   "job": "provides thrust",
+   "slots": [
+    {
+     "part": "fuel injector",
+     "job": "sprays",
+     "fill": "fuel-injector",
+     "gap": null,
+     "note": "The injector distributes fuel into the combustor."
+    },
+    {
+     "part": "jet fuel",
+     "job": "stores chemical energy",
+     "fill": "kerosene",
+     "gap": null,
+     "note": "Kerosene-based fuels are used in commercial turbojets."
+    }
+   ],
+   "phen": [
+    {
+     "card": "conservation-momentum",
+     "effect": "accelerating exhaust backwards pushes the engine forwards"
+    }
+   ]
+  }
+ },
+ {
+  "id": "phosphor",
+  "gap": "phosphor",
+  "title": "Phosphor",
+  "year": 1866,
+  "inventor": "Théodore Sidot",
+  "location": "France",
+  "type": "assembly",
   "description": "A powder that glows when struck. Crystals such as zinc sulphide soak up electrons, ultraviolet or blue light and give the energy back as visible light of their own colour. Sidot made the first lasting one in 1866; phosphors lit every television tube and now turn blue LEDs white.",
-  "draw": "A glass dish of pale powder glowing green in a dark room where a beam of invisible light (shown only as a faint violet haze) falls on it."},
- {"id": "accelerometer", "gap": "accelerometer", "title": "Accelerometer", "year": 1923, "inventor": "Burton McCollum and Orville Peters", "location": "United States", "type": "object",
+  "draw": "A glass dish of pale powder glowing green in a dark room where a beam of invisible light (shown only as a faint violet haze) falls on it."
+ },
+ {
+  "id": "accelerometer",
+  "gap": "accelerometer",
+  "title": "Accelerometer",
+  "year": 1923,
+  "inventor": "Burton McCollum and Orville Peters",
+  "location": "United States",
+  "type": "assembly",
   "description": "Senses speeding up, slowing down and tilting. A small mass on a spring lags behind when its case moves, and the stretch of the spring, read electrically, measures the acceleration. Early ones guided missiles; shrunk onto chips in the 1990s, they fire airbags and turn phone screens.",
-  "draw": "Cutaway of a small box with a weight hanging between two springs inside it; the box is moving to the right and the weight lags to the left, stretching one spring and squeezing the other."},
- {"id": "boiling-points", "gap": "boiling point", "title": "Boiling points", "year": 1724, "inventor": "Daniel Gabriel Fahrenheit", "location": "Netherlands", "type": "phenomenon",
+  "draw": "Cutaway of a small box with a weight hanging between two springs inside it; the box is moving to the right and the weight lags to the left, stretching one spring and squeezing the other.",
+  "assembly": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "suspension spring",
+     "job": "stores energy",
+     "fill": "spring",
+     "gap": null,
+     "note": "The suspended mass deflects the spring when the case accelerates."
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "boiling-points",
+  "gap": "boiling point",
+  "title": "Boiling points",
+  "year": 1724,
+  "inventor": "Daniel Gabriel Fahrenheit",
+  "location": "Netherlands",
+  "type": "phenomenon",
   "description": "Every liquid boils at its own temperature, and that temperature rises when the pressure on it rises and falls when it drops. Fahrenheit found in 1724 that water's boiling point shifts with the weather's air pressure. It's why stills can separate liquids, pressure cookers cook faster and hot water underground flashes into steam.",
-  "draw": "Two flasks of water over identical flames: one open and boiling hard, the other sealed under a heavy weighted lid with a thermometer reading higher and the water still only simmering."},
- {"id": "plants-need-water", "gap": "plants need water", "title": "Plants need water", "year": 1727, "inventor": "Stephen Hales", "location": "England", "type": "phenomenon",
+  "draw": "Two flasks of water over identical flames: one open and boiling hard, the other sealed under a heavy weighted lid with a thermometer reading higher and the water still only simmering."
+ },
+ {
+  "id": "plants-need-water",
+  "gap": "plants need water",
+  "title": "Plants need water",
+  "year": 1727,
+  "inventor": "Stephen Hales",
+  "location": "England",
+  "type": "phenomenon",
   "description": "A growing plant draws a great deal of water up from its roots and breathes most of it out through its leaves; without a steady supply it wilts and stops growing. Hales weighed potted plants in 1727 and measured how much water they pass. Irrigation of every kind exists to meet that need.",
-  "draw": "Two potted sunflowers side by side: one upright and green in moist dark soil with droplets on its leaves, the other wilted and drooping in dry cracked soil."}
+  "draw": "Two potted sunflowers side by side: one upright and green in moist dark soil with droplets on its leaves, the other wilted and drooping in dry cracked soil."
+ },
+ {
+  "id": "soft-iron-core",
+  "gap": "soft iron core",
+  "title": "Soft iron core",
+  "year": 1825,
+  "inventor": "William Sturgeon",
+  "location": "England",
+  "type": "assembly",
+  "description": "An iron core concentrates the magnetic field inside a coil of wire. Soft iron picks up magnetism readily and loses most of it when the current stops. Sturgeon's horseshoe electromagnet used this to lift iron and release it again.",
+  "draw": "Show a cutaway of one coil wrapped around a solid iron bar. Expose the continuous iron core at both ends, with small iron filings clustering near the tips."
+ },
+ {
+  "id": "fuel-injector",
+  "gap": "fuel injector",
+  "title": "Fuel injector",
+  "year": 1897,
+  "inventor": "Rudolf Diesel and the Augsburg engine works",
+  "location": "Germany",
+  "type": "assembly",
+  "description": "Delivers a measured spray of fuel to an engine at the right moment. In Diesel's working engine, compressed air carried the fuel into the cylinder. Later injectors used the pressure of the fuel itself to break it into fine droplets.",
+  "draw": "Close view of a single injector tip in the roof of an engine cylinder. A fine cone of droplets spreads into the space above the piston."
+ },
+ {
+  "id": "rocket-nozzle",
+  "gap": "rocket nozzle",
+  "title": "Rocket nozzle",
+  "year": 1888,
+  "inventor": "Gustaf de Laval",
+  "location": "Sweden",
+  "type": "assembly",
+  "description": "Turns the pressure of hot gas into a fast jet. The passage narrows to a throat and then widens towards the outlet. De Laval developed the shape for steam turbines. In a rocket the escaping gas pushes the vehicle the other way.",
+  "draw": "Side cutaway of one smooth hollow nozzle, narrowing to a throat then widening into a bell. Show a pale exhaust plume leaving the wide end, no dimensions.",
+  "source": "https://patentimages.storage.googleapis.com/c3/11/e2/cdf054a48a514a/US522066.pdf"
+ },
+ {
+  "id": "tuning-fork",
+  "gap": "tuning fork",
+  "title": "Tuning fork",
+  "year": 1711,
+  "inventor": "John Shore",
+  "location": "England",
+  "type": "assembly",
+  "description": "Sounds a steady note that a musician can use to tune an instrument. The two prongs of a struck steel fork spring apart and together at a rate set by their shape. The same regular vibration can keep time in a watch.",
+  "draw": "A steel U-shaped fork on a short central stem resting on a wooden sound box. Subtle paired outlines show both prongs moving inward together.",
+  "source": "https://collection.sciencemuseumgroup.org.uk/objects/co77909/tuning-fork-tuning-fork",
+  "assembly": {
+   "job": "keeps time",
+   "slots": [
+    {
+     "part": "prongs and stem",
+     "job": "forms the body",
+     "fill": "steel",
+     "gap": null,
+     "note": null
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "movable-type",
+  "gap": "movable type",
+  "title": "Movable type",
+  "year": 1040,
+  "inventor": "Bi Sheng",
+  "location": "China",
+  "type": "assembly",
+  "description": "Lets a printer reuse the same characters on page after page. Each character stands in relief on its own small block. Bi Sheng arranged fired-clay pieces in a frame, inked the surface and printed a page, then freed the pieces for the next one.",
+  "draw": "A shallow tray of small squared clay type blocks, a hand lifting one from a row. Raised strokes stand out on the upward faces, no modern Latin letters."
+ },
+ {
+  "id": "saltpeter",
+  "gap": "saltpeter",
+  "title": "Saltpeter",
+  "year": 850,
+  "inventor": "",
+  "location": "China",
+  "type": "assembly",
+  "description": "A crystalline salt known in China by the ninth century. Its modern name is potassium nitrate. The nitrate supplies nitrogen and the potassium is another nutrient, which makes the salt useful as a fertiliser.",
+  "draw": "A museum mineral specimen of transparent to whitish prismatic salt crystals on a muted mineral matrix, with one loose crystal beside it."
+ },
+ {
+  "id": "yeast",
+  "gap": "yeast",
+  "title": "Yeast",
+  "year": -7000,
+  "inventor": "",
+  "location": "China",
+  "type": "assembly",
+  "description": "Makes dough rise and turns sugars into alcohol. Yeasts are single-celled fungi that release carbon dioxide as they ferment. Traces on pottery from Qiaotou show that yeast was already part of brewing about nine thousand years ago.",
+  "draw": "An ancient earthenware brewing jar and a single inset showing a cluster of oval yeast cells, a few with smaller buds attached at one end.",
+  "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255833"
+ },
+ {
+  "id": "plant-fibre",
+  "gap": "plant fibre",
+  "title": "Plant fibre",
+  "year": -28000,
+  "inventor": "",
+  "location": "Georgia",
+  "type": "assembly",
+  "description": "Strands from plant stems can be twisted together into thread or teased apart into pulp for paper. Wild flax fibres found in a cave in Georgia show that people collected and worked them about thirty thousand years ago.",
+  "draw": "A flax stalk with its outer stem partly peeled back into long parallel strands. A small hank of those strands twists into a short cord beside it.",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/19745144/"
+ },
+ {
+  "id": "centrifugal-governor",
+  "gap": "centrifugal governor",
+  "title": "Centrifugal governor",
+  "year": 1787,
+  "inventor": "Thomas Mead and James Watt",
+  "location": "England",
+  "type": "assembly",
+  "description": "Keeps a machine turning at a steady speed as its load changes. Two weights swing outward as a spindle speeds up, lifting a sleeve linked to the control. Mead used a governor in a windmill in 1787. Watt adapted it to regulate steam admission in 1788.",
+  "draw": "Two equal metal balls on hinged arms rotate around one vertical spindle. Short links from the arms lift a common sliding sleeve, with a lever from sleeve to valve.",
+  "assembly": {
+   "job": "regulates speed",
+   "slots": [],
+   "phen": [
+    {
+     "card": "centrifugal-force",
+     "effect": "the spinning weights swing farther out as speed rises"
+    }
+   ]
+  }
+ },
+ {
+  "id": "antisepsis",
+  "gap": "antisepsis",
+  "title": "Antisepsis",
+  "year": 1865,
+  "inventor": "Joseph Lister",
+  "location": "Scotland",
+  "type": "phenomenon",
+  "description": "A chemical can kill or disable microbes before they infect a wound. In Glasgow, Lister applied this principle to surgical dressings using carbolic acid. It explained why the way a wound was dressed could change whether a patient developed an infection.",
+  "draw": "A folded nineteenth-century surgical dressing, a shallow enamel dish and a stoppered glass bottle on a clean table. No patient or wound."
+ },
+ {
+  "id": "general-anaesthesia",
+  "gap": "general anaesthesia",
+  "title": "General anaesthesia",
+  "year": 1842,
+  "inventor": "Crawford Long",
+  "location": "United States",
+  "type": "phenomenon",
+  "description": "Some drugs temporarily interrupt the activity of the nervous system enough for a person to lose consciousness and awareness of pain. Long used ether during surgery in 1842. A public demonstration four years later helped spread the practice.",
+  "draw": "A small historical glass ether inhaler with a sponge inside and a curved mouthpiece, on a plain wooden table. No patient.",
+  "source": "https://www.woodlibrarymuseum.org/history-of-anesthesia/"
+ },
+ {
+  "id": "hydration",
+  "gap": "hydration",
+  "title": "Hydration",
+  "year": 1887,
+  "inventor": "Henri Le Chatelier",
+  "location": "France",
+  "type": "phenomenon",
+  "description": "Plaster and cement harden when their minerals react with water. New solid material grows between the grains and binds them together. Le Chatelier studied these changes to explain why a wet paste can set into stone even under water.",
+  "draw": "Magnified cross-section of damp cement grains, with fine pale hydration products bridging the gaps. Show a small intact hardened sample alongside."
+ },
+ {
+  "id": "antibody-specificity",
+  "gap": "antibody specificity",
+  "title": "Antibody specificity",
+  "year": 1900,
+  "inventor": "Paul Ehrlich",
+  "location": "Germany",
+  "type": "phenomenon",
+  "description": "An antibody recognises a small patch of a molecule by how closely it fits the binding site at the tip of an arm. That selective grip lets a test pick one substance out of a mixture.",
+  "draw": "One Y-shaped antibody with two identical tip pockets. A small matching shape sits in one tip, while differently shaped molecules float nearby.",
+  "source": "https://educationalgames.nobelprize.org/educational/medicine/immuneresponses/overview/index.php"
+ },
+ {
+  "id": "restriction-enzymes",
+  "gap": "restriction enzymes",
+  "title": "Restriction enzymes",
+  "year": 1970,
+  "inventor": "Hamilton Smith and Kent Wilcox",
+  "location": "United States",
+  "type": "phenomenon",
+  "description": "Certain enzymes recognise a particular pattern along DNA and cut the strand at predictable places. This makes it possible to compare fragments from different samples. Smith and Wilcox described one such enzyme in 1970.",
+  "draw": "A single schematic double ribbon passing through a globular enzyme. Show two separated ends at the recognition site, with no letters, sequences or lab equipment.",
+  "source": "https://www.nobelprize.org/uploads/2018/06/smith-lecture.pdf"
+ },
+ {
+  "id": "carbon-nanotubes",
+  "gap": "carbon nanotubes",
+  "title": "Carbon nanotubes",
+  "year": 1991,
+  "inventor": "Sumio Iijima",
+  "location": "Japan",
+  "type": "phenomenon",
+  "description": "Carbon atoms can form hollow cylinders whose walls are a mesh of hexagons. Strong bonds running along the tube give it high tensile strength for its weight. Iijima's electron micrographs showed several such walls nested inside one another.",
+  "draw": "Enlarged open end of a nanoscale cylinder made of a hexagonal carbon lattice, with two smaller coaxial cylinders visible inside. Long axis lies diagonally across the image.",
+  "source": "https://www.nature.com/articles/354056a0"
+ },
+ {
+  "id": "packet-switching",
+  "gap": "packet switching",
+  "title": "Packet switching",
+  "year": 1965,
+  "inventor": "Donald Davies and Paul Baran",
+  "location": "England and United States",
+  "type": "assembly",
+  "description": "Lets many conversations share the same line. A message travels in small addressed pieces called packets. At each junction a switch forwards a packet towards its destination, leaving the line free between packets for someone else's traffic.",
+  "draw": "Five network junctions joined by thin lines, with interleaved blue and ochre rectangular packets on a shared line, diverging towards two destinations.",
+  "source": "https://www.npl.co.uk/about-us/history/timeline"
+ },
+ {
+  "id": "hypertext",
+  "gap": "hypertext",
+  "title": "Hypertext",
+  "year": 1965,
+  "inventor": "Ted Nelson",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets a reader follow a reference straight to another passage. A link stores the destination along with the text the reader selects. Nelson named the idea in 1965, before the Web connected documents across the internet.",
+  "draw": "Two simple document panes offset side by side, a single highlighted phrase on one linked to a paragraph on the other. Represent writing with short strokes.",
+  "assembly": {
+   "slots": [],
+   "job": "links documents"
+  }
+ },
+ {
+  "id": "operating-system",
+  "gap": "operating system",
+  "title": "Operating system",
+  "year": 1956,
+  "inventor": "General Motors and North American Aviation",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Manages a computer so different programs can share it. An early system automatically started the next job on a mainframe. Modern systems also divide up memory and processor time and give programs a common way to read files and use devices.",
+  "draw": "A mid-century mainframe operator beside a card reader, with three separate short stacks of punched cards queued for the same machine.",
+  "source": "https://softwarepreservation.computerhistory.org/os/",
+  "assembly": {
+   "job": "controls",
+   "slots": [
+    {
+     "part": "directory-entry cache",
+     "job": "stores data",
+     "fill": "hash-table",
+     "gap": null,
+     "note": "Later operating systems such as Linux use a hash table to look up recently accessed filenames."
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "artificial-neuron",
+  "gap": "artificial neuron",
+  "title": "Artificial neuron",
+  "year": 1943,
+  "inventor": "Warren McCulloch and Walter Pitts",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Combines several signals into one decision. The first mathematical model fired when its inputs met a threshold. Later models give each input a weight and can pass on a graded response, so many units together can represent intricate patterns.",
+  "draw": "Three incoming lines meet at one circular unit, with one outgoing line. Show two bright inputs and one dim input, and a single bright output."
+ },
+ {
+  "id": "perceptron",
+  "gap": "perceptron",
+  "title": "Perceptron",
+  "year": 1958,
+  "inventor": "Frank Rosenblatt",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Learns a simple distinction from labelled examples. A perceptron adds up weighted inputs and makes a yes-or-no decision. When it guesses wrong during training it adjusts the weights, moving the boundary between the two answers.",
+  "draw": "Two clusters of flat coloured points separated by a straight diagonal line. A second faint line shows the earlier position of the boundary before one misclassified point changed it.",
+  "assembly": {
+   "job": "computes",
+   "slots": [
+    {
+     "part": "threshold unit",
+     "job": "computes",
+     "fill": "artificial-neuron",
+     "gap": null,
+     "note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "data-compression",
+  "gap": "data compression",
+  "title": "Data compression",
+  "year": 1952,
+  "inventor": "David Huffman",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Fits a message into fewer bits. One way, published by Huffman, gives common symbols short codes and rare symbols longer ones. The reader follows a branching tree to recover the original symbols without losing any information.",
+  "draw": "A small binary tree with a frequent blue symbol just one branch from the root and rarer coloured shapes at deeper leaves. Show a short string of matching shapes beside the tree.",
+  "assembly": {
+   "slots": [],
+   "job": "compresses data"
+  }
+ },
+ {
+  "id": "enzyme-inhibition",
+  "gap": "enzyme inhibition",
+  "title": "Enzyme inhibition",
+  "year": 1913,
+  "inventor": "Leonor Michaelis and Maud Menten",
+  "location": "Germany",
+  "type": "phenomenon",
+  "description": "A molecule that binds to an enzyme can slow the reaction it normally speeds up. Some inhibitors compete with the usual molecule for the same pocket. Michaelis and Menten measured how the products of sugar breakdown inhibited the enzyme carrying it out.",
+  "draw": "A rounded enzyme with a pocket occupied by a small inhibitor. A second differently coloured molecule waits outside the occupied pocket.",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3381512/"
+ },
+ {
+  "id": "drug-receptors",
+  "gap": "drug receptors",
+  "title": "Drug receptors",
+  "year": 1905,
+  "inventor": "John Newport Langley",
+  "location": "England",
+  "type": "phenomenon",
+  "description": "A cell can respond strongly to a tiny amount of a drug because it has receptors that recognise the molecule. Some drugs activate the receptor like a natural signal. Others occupy it and prevent the signal from getting through.",
+  "draw": "Two simplified cell-surface receptors beside one another. A matching signal sits in one pocket, and a differently coloured blocker occupies the corresponding pocket on the other."
+ },
+ {
+  "id": "high-explosive",
+  "gap": "high explosive",
+  "title": "High explosive",
+  "year": 1847,
+  "inventor": "Ascanio Sobrero",
+  "location": "Italy",
+  "type": "assembly",
+  "description": "A class of materials used to break rock for tunnels and quarries. A high explosive releases energy as a shock travels through it. Sobrero described nitroglycerine in 1847, an early example later used in commercial blasting.",
+  "draw": "Distant historical view of an empty stone quarry with a freshly fractured rock face and a light dust cloud. No devices, ingredients or people."
+ },
+ {
+  "id": "polyester-pet",
+  "gap": "polyester (pet)",
+  "title": "Polyester (PET)",
+  "year": 1941,
+  "inventor": "John Whinfield and James Dickson",
+  "location": "England",
+  "type": "assembly",
+  "description": "The same polyester makes drinks bottles and fleece. Its long molecular chains can be drawn into fine fibres for cloth, stretched into film or moulded into a rigid container. Whinfield and Dickson developed the material in 1941.",
+  "draw": "A small mound of translucent polymer pellets between a clear unlabelled bottle and a spool of fine polyester yarn."
+ },
+ {
+  "id": "magnetic-tape",
+  "gap": "magnetic tape",
+  "title": "Magnetic tape",
+  "year": 1928,
+  "inventor": "Fritz Pfleumer",
+  "location": "Germany",
+  "type": "assembly",
+  "description": "Stores sound, pictures or data on a flexible strip. A magnetic coating retains a pattern left by a recording head. On playback the pattern passes the head in the same order and becomes an electrical signal again.",
+  "draw": "A single reel of thin brown recording tape, one length unspooling across the polished face of a recording head. Keep the tape flat against the head.",
+  "assembly": {
+   "job": "records media",
+   "slots": [],
+   "phen": [
+    {
+     "effect": "a magnetised spot stays magnetised",
+     "card": "magnetic-hysteresis"
+    }
+   ]
+  }
+ },
+ {
+  "id": "sodium-glucose-cotransport",
+  "gap": "sodium–glucose cotransport",
+  "title": "Sodium–glucose cotransport",
+  "year": 1960,
+  "inventor": "Robert Crane",
+  "location": "United States",
+  "type": "phenomenon",
+  "description": "A transport protein carries sodium and glucose across a cell membrane together. Sodium moving down its concentration gradient can pull glucose along. The intestine uses this to absorb nutrients and the kidneys use it to recover glucose from filtered fluid.",
+  "draw": "A membrane drawn as two rows of lipid heads with one carrier spanning them. A small sodium sphere and a larger glucose ring share a pocket opening towards the same side."
+ },
+ {
+  "id": "error-correcting-codes",
+  "gap": "error-correcting codes",
+  "title": "Error-correcting codes",
+  "year": 1950,
+  "inventor": "Richard Hamming",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Keep a message readable when some of its bits are damaged. The sender adds check information that depends on several parts of the message. The pattern of disagreements at the receiver can reveal which bits need correcting.",
+  "draw": "Three parallel rows of small light and dark squares. Highlight one changed square in the middle row and its restored counterpart in the last row.",
+  "source": "https://zoo.cs.yale.edu/classes/cs323/doc/Hamming.pdf"
+ },
+ {
+  "id": "power-inverter",
+  "gap": "power inverter",
+  "title": "Power inverter",
+  "year": 1925,
+  "inventor": "David Prince",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets a battery or solar panel supply an alternating-current circuit. Switches send the direct current through the load in alternating directions. Prince described an early electronic inverter in 1925. Modern inverters use semiconductor switches.",
+  "draw": "A battery feeding a small boxed inverter and an illuminated lamp. A small inset shows a flat voltage trace on the battery side and an alternating trace on the output side.",
+  "assembly": {
+   "job": "controls the current",
+   "slots": [
+    {
+     "part": "power switches",
+     "job": "controls the current",
+     "fill": "transistor",
+     "gap": null,
+     "note": "Later solid-state inverters switch current with power transistors."
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "haemoglobin-absorption",
+  "gap": "light absorption by haemoglobin",
+  "title": "Light absorption by haemoglobin",
+  "year": 1864,
+  "inventor": "George Gabriel Stokes",
+  "location": "England",
+  "type": "phenomenon",
+  "description": "Blood absorbs some colours more strongly than others. The pattern changes when haemoglobin takes up oxygen. A pulse oximeter compares red and infrared light, while a pulse monitor can follow changes in the amount of blood by measuring reflected green light.",
+  "draw": "Two narrow glass sample tubes containing different shades of red fluid. Beside each is a small aligned rainbow spectrum with different dark absorption bands. No bodies or needles.",
+  "source": "https://www1.udel.edu/chem/white/teaching/CHEM342/Stokes1864.html"
+ },
+ {
+  "id": "multiplexing",
+  "gap": "multiplexing",
+  "title": "Multiplexing",
+  "year": 1874,
+  "inventor": "Émile Baudot",
+  "location": "France",
+  "type": "assembly",
+  "description": "Carries several streams of messages over the same connection. Baudot’s telegraph gave each operator a turn on the line in a repeating cycle. Later systems also separated conversations by frequency or by giving each signal its own code.",
+  "draw": "Four differently coloured rows of simple pulses feeding one horizontal row of evenly interleaved pulses, then separating again into the four original rows."
+ },
+ {
+  "id": "cryptographic-hash",
+  "gap": "cryptographic hash",
+  "title": "Cryptographic hash",
+  "year": 1990,
+  "inventor": "Ronald Rivest",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Gives a file or message a short fingerprint calculated from its contents. Even a small edit usually produces a very different fingerprint. Rivest described an early widely implemented example in 1990. Newer algorithms are used to check files and sign messages.",
+  "draw": "Two almost identical sheets of paper with one visibly different mark. Beneath each is a short strip of contrasting coloured squares, with clearly different patterns.",
+  "source": "https://datatracker.ietf.org/doc/rfc1186/"
+ },
+ {
+  "id": "prime-numbers",
+  "gap": "prime numbers",
+  "title": "Prime numbers",
+  "year": -300,
+  "inventor": "Euclid",
+  "location": "Egypt",
+  "type": "phenomenon",
+  "description": "A prime is a whole number greater than one that divides evenly only by itself and one. Other whole numbers greater than one break down into products of primes. Multiplying two large primes is easy compared with recovering them from the product alone.",
+  "draw": "Two identical sets of fifteen small counters, one in a single line and one in a three-by-five rectangle, beside a set of seven counters that only makes a single row."
+ },
+ {
+  "id": "flight-control-software",
+  "gap": "flight-control software",
+  "title": "Flight-control software",
+  "year": 1972,
+  "inventor": "NASA Flight Research Center",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Turns a pilot’s commands and sensor readings into movements of the aircraft’s control surfaces. The program repeatedly compares the requested motion with the measured motion and adjusts the controls. A NASA research aircraft flew with a digital system in 1972.",
+  "draw": "Side view of a small civil aircraft in level flight with an inset showing a pilot’s control stick, a control computer and one hinged elevator moving at the tail.",
+  "source": "https://ntrs.nasa.gov/citations/19720056394"
+ },
+ {
+  "id": "natural-gas",
+  "gap": "natural gas",
+  "title": "Natural gas",
+  "year": -200,
+  "inventor": "",
+  "location": "China",
+  "type": "assembly",
+  "description": "Fuel found underground, made chiefly of methane. By about 200 BCE people in China were burning it to evaporate brine for salt. It now heats homes and drives turbines. Cooling the gas into a liquid makes it compact enough to carry by sea.",
+  "draw": "A broad shallow salt pan on a low masonry support, with small flames beneath and steam rising from the brine. An earthen channel brings the fuel to the hearth.",
+  "assembly": {
+   "job": "stores chemical energy",
+   "slots": [],
+   "phen": [
+    {
+     "card": "combustion-and-phlogiston-theory-refinement",
+     "effect": "burns with oxygen from the air"
+    }
+   ]
+  },
+  "source": "https://www.eia.gov/kids/history-of-energy/timelines/natural-gas.php"
+ },
+ {
+  "id": "network-router",
+  "gap": "network router",
+  "title": "Network router",
+  "year": 1977,
+  "inventor": "Virginia Strazisar and the internetworking teams",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Passes packets from one network to another. A router reads the destination on each packet, looks up the next hop and sends it down the corresponding line. Early gateways joined radio, satellite and wired networks in a three-network demonstration in 1977.",
+  "draw": "A 1970s equipment rack with three physically separate network cables. A small diagram beside it shows a packet arriving on one line and leaving on just one of two outgoing lines.",
+  "source": "https://www.computerhistory.org/revolution/networking/19/375/2071",
+  "assembly": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "packet forwarding",
+     "job": "communicates",
+     "fill": "packet-switching",
+     "gap": null,
+     "note": "The router reads each packet’s destination and selects the next network link."
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "heat-exchanger",
+  "title": "Heat exchanger",
+  "year": 1771,
+  "inventor": "Christian Ehrenfried Weigel",
+  "location": "Greifswald",
+  "type": "assembly",
+  "description": "Transfers heat between two fluids while keeping them apart. In an early laboratory design, vapour travelled down an inner tube with cold water flowing around it in an outer jacket. Heat crossed the tube wall and the vapour condensed. The same principle lets a refrigerant coil cool the air in a room.",
+  "draw": "Side view of a simple historical water-jacketed laboratory condenser with a long straight transparent inner glass tube nested inside a clear wider outer jacket. Tilt the parallel tubes down from left to right. Vapour enters the inner tube at the upper left; clear drops emerge into a small flask at lower right. Two short side tubes connect to the outer jacket only. Pale blue cooling water in the annular gap, a few warm amber drops in the inner bore. One tabletop apparatus, no text or arrows.",
+  "assembly": {
+   "job": "carries heat",
+   "slots": [
+    {
+     "part": "tube wall",
+     "fill": "glass",
+     "job": "carries heat",
+     "gap": null,
+     "note": "Glass separates the vapour and cooling water in the laboratory condenser. Many industrial exchangers use metal walls."
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "hash-table",
+  "title": "Hash table",
+  "year": 1956,
+  "inventor": "Arnold Dumey",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Finds a record without searching a whole list. A short calculation turns its key, such as a word, into a numbered place in a table. To look the word up again, the computer repeats the calculation. If several words land in the same place, it checks their keys to find the right one.",
+  "draw": "1950s science textbook illustration of a compact row of six open index-card compartments seen in three-quarter view. A few index cards carry distinct geometric keys in their upper corners. Show a matching key on a card being looked up and one card in its compartment; two distinct cards share that compartment. Clear visual grouping, simple editorial geometry, no hands, no lettering or invented circuit diagram.",
+  "assembly": {
+   "job": "stores data",
+   "slots": [],
+   "phen": []
+  }
+ },
+ {
+  "id": "conveyor-belt",
+  "title": "Conveyor belt",
+  "year": 1795,
+  "inventor": "Oliver Evans",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Carries a stream of objects or loose material from one place to another. A flexible belt loops around two drums. The load rides along the upper stretch and falls off as the belt turns back underneath. Oliver Evans described a belt like this for moving grain in a mill in 1795.",
+  "draw": "An early grain mill, side view. A single broad continuous tan leather belt loops tightly around two wooden drums with parallel axles. The loaded upper stretch slopes slightly downhill toward the right. A few grains spill over the right end into a bin. The empty return stretch runs beneath, with open space between the two stretches. Show the mechanism clearly, no lettering.",
+  "source": "https://www.e-rara.ch/zut/content/pagetext/4620711",
+  "assembly": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "early flexible belt",
+     "job": "forms the body",
+     "fill": "leather",
+     "gap": null,
+     "note": null
+    },
+    {
+     "part": "end drums",
+     "job": "transmits rotation",
+     "fill": "wheel-and-axle",
+     "gap": null,
+     "note": null
+    }
+   ],
+   "phen": []
+  }
+ },
+ {
+  "id": "cathode-ray-display-tube",
+  "title": "Cathode-ray display tube",
+  "year": 1897,
+  "inventor": "Ferdinand Braun",
+  "location": "Strasbourg",
+  "type": "assembly",
+  "description": "Turns a beam of electrons into a visible spot. Inside an evacuated glass tube, a narrow beam strikes a phosphor screen and makes it glow. Steering the beam moves the spot. An oscilloscope uses it to trace a signal, and a television sweeps it across the screen to draw a picture.",
+  "draw": "A long evacuated glass Braun tube resting on wooden cradles, its neck at left and broad circular screen at right in three-quarter view. Show electrodes in the neck and a single green spot on the screen.",
+  "source": "https://collection.sciencemuseumgroup.org.uk/objects/co31178/karl-ferdinand-brauns-braun-tube-1897",
+  "assembly": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "evacuated envelope",
+     "job": "holds the contents",
+     "fill": "glass",
+     "gap": null,
+     "note": null
+    },
+    {
+     "part": "beam source",
+     "job": "emits electrons",
+     "fill": "electron-gun",
+     "gap": null,
+     "note": null
+    },
+    {
+     "part": "screen coating",
+     "job": "makes light",
+     "fill": "phosphor",
+     "gap": null,
+     "note": "The phosphor glows where the electron beam hits it."
+    }
+   ],
+   "phen": []
+  }
+ }
 ]

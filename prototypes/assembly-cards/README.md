@@ -33,12 +33,9 @@ It reuses the universe view, with these changes:
   backs send.
 - **Search** lists every match under the search bar, on screen or not; the one you picked is blue.
 - **No hover, no half cards.** Cards are always full size.
-- **Card type instead of genre.** A card's tint and corner icon say what kind of card it is: object
-  (blue, gear), material (red, ingots), practice (green, cycle) or phenomenon (amber, bolt). The
-  back starts with the type. Types are in `assemblies.json` (`types`); a card reached only through a
-  phenomenon list is a phenomenon.
-- **Phenomena** are shown: the 88 phenomenon cards and their amber links. `?parts=1` opens a
-  parts-only view of the board. A pinned card's
+- **Card types.** Blue gears mark assemblies, including materials and methods. Amber bolts mark
+  phenomena. Each card's back shows its type. A leaf is an assembly with no listed parts.
+- **Phenomena** and their amber links appear in the default view. `?parts=1` opens the parts-only view. A pinned card's
   links are labelled with the job or the effect. The phenomena are in `assemblies.json` under
   "phenomena"; how they were decided is in `PHENOMENA.md`.
 

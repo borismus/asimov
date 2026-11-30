@@ -20,6 +20,9 @@ if os.path.exists(_ADD) and not os.environ.get('NO_ADDITIONS'):
     for _k in ('new_cards', 'cards', 'types'):
         A[_k] = {**A[_k], **_a[_k]}
     _ph = {k: list(v) for k, v in A.get('phenomena', {}).items()}
+    for _r in _a.get('phenomena_remove', []):
+        _cid = _r['card']
+        _ph[_cid] = [link for link in _ph[_cid] if link.get('gap') != _r['gap']]
     for _r in _a['phenomena_replace']:
         _links = _ph.setdefault(_r['card'], [])
         _i = next((n for n, l in enumerate(_links) if _r['old'] in (l.get('card'), l.get('gap'))), None)
@@ -35,8 +38,7 @@ if os.path.exists(_ADD) and not os.environ.get('NO_ADDITIONS'):
             if not _s.get('fill') and (_s.get('gap') or '').lower() == _f['gap'].lower():
                 _s['fill'], _s['gap'] = _f['fill'], None
 
-# What kind of card each one is: object, material or practice. Cards reached only through
-# a phenomenon list aren't in it; the build types them as phenomena.
+# Board card types. Untyped cards reached through an effect link are phenomena.
 TYPES = A['types']
 
 NEW_CARDS = {**pilot_data.NEW_CARDS, **batches.NEW_CARDS, **{k: tuple(v[:3]) for k, v in A['new_cards'].items()}}

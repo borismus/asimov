@@ -1,0 +1,882 @@
+{
+ "inventions/world-wide-web": {
+  "vote": "revise",
+  "note": "hypertext and internet communicates? suspicious",
+  "links": {
+   "[\"part\", \"internet\", \"communicates\", null]": "keep",
+   "[\"part\", \"hypertext\", \"communicates\", null]": "question"
+  },
+  "revision": 1
+ },
+ "inventions/social-media": {
+  "vote": "keep",
+  "note": "relational db somehow feels weird here.",
+  "links": {
+   "[\"part\", \"relational-database\", \"stores data\", \"profiles and posts\"]": "keep"
+  },
+  "revision": 2,
+  "rulings": {
+   "social-storage": "Omit the database link"
+  }
+ },
+ "inventions/search-engine": {
+  "vote": "revise",
+  "note": "there might be some mathy stuff needed here? as a phenom?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/internet": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/deep-learning": {
+  "vote": "revise",
+  "note": "dont think we need backprop as a standalone card.",
+  "links": {},
+  "revision": 3,
+  "rulings": {
+   "training-method": "Explain it on Deep learning and remove its standalone card"
+  }
+ },
+ "inventions/smartphone": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/online-maps-and-navigation": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/email": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/public-key-encryption": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/compressed-media": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/streaming-video": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/video-calling": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/relational-database": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/graphical-user-interface": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/online-shopping": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/wi-fi": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/large-language-models": {
+  "vote": "drop",
+  "note": "why is this OpenAI? and maybe its better to have this be Transformer",
+  "links": {},
+  "revision": 4,
+  "rulings": {
+   "architecture": "Replace the language-model card with Transformer"
+  }
+ },
+ "inventions/machine-translation": {
+  "vote": "keep",
+  "note": "Maybe this is LSTM?",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "translation-card": "Keep Machine translation"
+  }
+ },
+ "inventions/voice-assistants": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/mobile-money": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/online-banking": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/cloud-data-centres": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/self-driving-cars": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/spreadsheet": {
+  "vote": "revise",
+  "note": "a few of these had 'contains operating system' but this is not actually true. like a spreadsheet computer would include an OS but that is a weird framing. the spreadsheet itself doesnt really contain an OS",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/computer-aided-design": {
+  "vote": "keep",
+  "note": "",
+  "links": {
+   "[\"part\", \"operating-system\", \"controls\", \"files and program resources\"]": "question",
+   "[\"effect\", \"analytic-geometry\", \"each line and curve is stored as coordinates and equations\", null]": "keep"
+  },
+  "revision": 2
+ },
+ "inventions/transformer-neural-network": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/ai-image-generation": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "image-generation-card": "Keep AI image generation"
+  }
+ },
+ "inventions/ace-inhibitors": {
+  "vote": "revise",
+  "note": "is this important? no idea",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "treatment-group": "Keep all eight"
+  }
+ },
+ "inventions/active-matrix-lcd": {
+  "vote": "revise",
+  "note": "is this just a refinement of LCDs?",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "imaging-variants": "Fold active-matrix LCD and keep the CMOS camera chip"
+  }
+ },
+ "inventions/biometric-digital-id": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/cancer-immunotherapy": {
+  "vote": "revise",
+  "note": "is this widespread?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/cmos-camera-chip": {
+  "vote": "revise",
+  "note": "is this just a refinement of CCD?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/computer-generated-imagery": {
+  "vote": "keep",
+  "note": "what happened in 1982?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/conjugate-vaccines": {
+  "vote": "revise",
+  "note": "Is this significant enough",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/contactless-card": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/coronary-stent": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/cyberweapons": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/anti-rejection-drugs": {
+  "vote": "revise",
+  "note": "Significant?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/defibrillator": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/desktop-publishing": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/digital-cellular-network-2g": {
+  "vote": "keep",
+  "note": "Is multiplexing a part? How is that a part?",
+  "links": {
+   "[\"part\", \"multiplexing\", \"communicates\", \"time slots\"]": "question"
+  },
+  "revision": 2
+ },
+ "inventions/digital-synthesizer-and-midi": {
+  "vote": "keep",
+  "note": "Picture is fucked there's a disembodied finger",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/direct-oral-anticoagulants": {
+  "vote": "revise",
+  "note": "Dont know. What this?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/direct-to-home-satellite-tv": {
+  "vote": "drop",
+  "note": "Dont think its significant enough",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/distributed-version-control": {
+  "vote": "drop",
+  "note": "Dont think its significant enough. Probably derivative of version control",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/dna-fingerprinting": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/electric-bicycle-2000s": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/electronic-cigarette": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/electronic-stability-control": {
+  "vote": "keep",
+  "note": "Important?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/electronic-voting-machine": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/emoji": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/end-to-end-encrypted-messaging": {
+  "vote": "drop",
+  "note": "Is it really so recent?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/facial-recognition": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/fly-by-wire-airliner": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/fpv-attack-drone": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/geographic-information-system": {
+  "vote": "revise",
+  "note": "IDK. ",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/graphics-processor-gpu": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/grid-battery-storage": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/hepatitis-c-cure": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/home-blood-glucose-meter": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/home-broadband-dsl-and-cable-modem": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/hpv-vaccine": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/ivermectin": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/kinase-inhibitor-cancer-drugs": {
+  "vote": "revise",
+  "note": "I dont know :(",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/local-area-network-ethernet": {
+  "vote": "revise",
+  "note": "Is packaet switching a part though? Sounds like more of a concept. Maybe it should be \"Packet Switch\"?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/qr-code": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/medical-abortion-pill": {
+  "vote": "keep",
+  "note": "really? 1988?!",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/mobile-broadband-3g-data": {
+  "vote": "drop",
+  "note": "Dont we already have 2G? Something like \"Mobile internet\" should cover both",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "mobile-scope": "Combine the two proposals into one card covering digital calls and mobile internet"
+  }
+ },
+ "inventions/monoclonal-antibodies": {
+  "vote": "revise",
+  "note": "Dont know",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/mems-motion-sensors": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/neodymium-magnet": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/off-grid-solar-lighting": {
+  "vote": "drop",
+  "note": "Is this significant enough? Seems very derivative of PV",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/oled-display-2000s": {
+  "vote": "drop",
+  "note": "Again isnt this just a LED improvement?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/online-encyclopedia-wiki": {
+  "vote": "drop",
+  "note": "How is this an 'invention' exactly? Just a website? More of a social invention?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/open-source-operating-system": {
+  "vote": "drop",
+  "note": "Also not an invention exactly",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/podcasting": {
+  "vote": "keep",
+  "note": "Mayybe",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/polar-fleece": {
+  "vote": "keep",
+  "note": "Not sure significant enough",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/prenatal-dna-blood-test": {
+  "vote": "keep",
+  "note": "Check inventor and date",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/proton-pump-inhibitors": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/ready-to-use-therapeutic-food": {
+  "vote": "drop",
+  "note": "dont think sigifnicant enough",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/recombinant-protein-drugs": {
+  "vote": "revise",
+  "note": "Is it significant?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/ride-hailing-apps": {
+  "vote": "revise",
+  "note": "\"First automobile\" ? weird name for a card",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/rocket-interceptor-system": {
+  "vote": "keep",
+  "note": "Is this like Iron Dome? Israel's is really the first?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/rolling-suitcase": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/rotavirus-vaccine": {
+  "vote": "revise",
+  "note": "Is this significant enough?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/secure-web-connection-ssl-tls": {
+  "vote": "drop",
+  "note": "Isnt this just an extension of PKE?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/semiconductor-laser": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/sglt2-inhibitors": {
+  "vote": "revise",
+  "note": "Significantce?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/short-video-feed-apps": {
+  "vote": "revise",
+  "note": "Maybe name needs to be more evocative of attention ",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/smart-electricity-meter": {
+  "vote": "drop",
+  "note": "Dont think significant enough",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/smartwatch-and-fitness-tracker": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/software-containers": {
+  "vote": "drop",
+  "note": "Dont tink significant enough",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/solar-farm": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/stroke-clot-retrieval": {
+  "vote": "revise",
+  "note": "Is this significant?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/text-messaging-sms": {
+  "vote": "keep",
+  "note": "Is this significant enough? Maybe needs instant messaging? OR something less transport dependent",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "message-scope": "Broaden to personal text messaging"
+  }
+ },
+ "inventions/unicode-text-encoding": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/universal-serial-port-usb": {
+  "vote": "drop",
+  "note": "Its a standard",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/viral-vector-vaccines": {
+  "vote": "revise",
+  "note": "Significant?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/word-processor-software": {
+  "vote": "drop",
+  "note": "Isnt this same as desktop publishing?",
+  "links": {},
+  "revision": 1
+ },
+ "canon/contact-lenses": {
+  "vote": "unreviewed",
+  "note": "",
+  "links": {},
+  "revision": 1,
+  "rulings": {
+   "add-part": "Add Glass"
+  }
+ },
+ "canon/xerography": {
+  "vote": "unreviewed",
+  "note": "",
+  "links": {},
+  "revision": 1,
+  "rulings": {
+   "add-part": "Add Paper"
+  }
+ },
+ "inventions/sleep-apnoea-mask": {
+  "vote": "keep",
+  "note": "how many ppl suffer from this?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/satellite-distress-location": {
+  "vote": "keep",
+  "note": "what exacctly is this? like in terms of tech/brand/etc",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/domain-name-system": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/bone-density-scanner": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/electronic-toll-collection": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/newborn-hearing-screen": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/aortic-stent-graft": {
+  "vote": "keep",
+  "note": "is this just stents?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/high-pressure-food-preservation": {
+  "vote": "keep",
+  "note": "is this important?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/speech-to-text-dictation": {
+  "vote": "keep",
+  "note": "feel like this needs an \"eventually neural networks\" or something like that",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/automatic-milking": {
+  "vote": "keep",
+  "note": "wait so is this invention about the arm or the pulsing vacuum?",
+  "links": {},
+  "revision": 3
+ },
+ "inventions/friction-stir-welding": {
+  "vote": "drop",
+  "note": "is this a common way to weld? no idea",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/suction-wound-dressing": {
+  "vote": "keep",
+  "note": "How common is this? Impact?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/micromirror-projector": {
+  "vote": "keep",
+  "note": "Imapact?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/retinal-optical-tomography": {
+  "vote": "keep",
+  "note": "Imapct of this?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/optical-recycling-sorter": {
+  "vote": "keep",
+  "note": "Is \"conveyor belt\" something that we should add as a supporting invention?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/clear-aligner-treatment": {
+  "vote": "keep",
+  "note": "Impact? Is this invisiline?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/content-delivery-network": {
+  "vote": "keep",
+  "note": "Significant enough?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/deep-ocean-tsunami-buoy": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/regenerating-diesel-filter": {
+  "vote": "keep",
+  "note": "IDK? Again impact",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/aircraft-position-broadcast": {
+  "vote": "keep",
+  "note": "Oh interesting..  is this common in ATC?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/lane-keeping-assist": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/song-fingerprinting": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/parcel-collection-locker": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/automatic-collision-braking": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/dual-clutch-transmission": {
+  "vote": "drop",
+  "note": "Is it important? I still don't undersatnd how widespread this is in cars? Also like EVs dont have it right?",
+  "links": {},
+  "revision": 3
+ },
+ "inventions/electronic-tax-invoice": {
+  "vote": "drop",
+  "note": "IDK. Is this so good?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/wide-area-satellite-navigation-correction": {
+  "vote": "keep",
+  "note": "Is this just a GPS improvement?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/agrivoltaics": {
+  "vote": "drop",
+  "note": "Seems insuffiiently awesome",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/household-water-purification-packet": {
+  "vote": "keep",
+  "note": "Significance?",
+  "links": {},
+  "revision": 2
+ },
+ "inventions/mobile-public-warning": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/platform-clinical-trial": {
+  "vote": "drop",
+  "note": "Cant tell if tihs is diff from RCT",
+  "links": {},
+  "revision": 1
+ },
+ "canon/alternating-currents": {
+  "vote": "keep",
+  "note": "Are there AC related phenomenon already?",
+  "links": {},
+  "revision": 1,
+  "rulings": {
+   "ac-system-or-effect": "Keep the AC power system as an assembly"
+  }
+ },
+ "canon/electric-motors": {
+  "vote": "unreviewed",
+  "note": "",
+  "links": {},
+  "revision": 1,
+  "rulings": {
+   "motor-external-supply": "Remove the battery from the motor"
+  }
+ },
+ "canon/improved-steam-engine": {
+  "vote": "unreviewed",
+  "note": "",
+  "links": {},
+  "revision": 1,
+  "rulings": {
+   "governor-inherited-effect": "Keep the effect on the governor only"
+  }
+ },
+ "canon/refrigerators": {
+  "vote": "revise",
+  "note": "Not sure about this. Does heat exchanger already exist as a card?",
+  "links": {},
+  "revision": 2,
+  "rulings": {
+   "fridge-coils": "Leave the parts list as it is"
+  }
+ },
+ "canon/television-in-the-home": {
+  "vote": "unreviewed",
+  "note": "",
+  "links": {},
+  "revision": 1,
+  "rulings": {
+   "display-tube-proxy": "Use the tube on both TVs and the oscilloscope"
+  }
+ }
+}

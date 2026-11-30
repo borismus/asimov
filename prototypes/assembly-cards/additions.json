@@ -31,7 +31,7 @@
   "computer-mouse": [
    "Computer mouse",
    1964,
-   "A pointer you move by hand. A rubber ball underneath grips the desk and rolls rather than slides, turning two small wheels at right angles, so the computer can count how far the hand moved left-right and up-down.",
+   "Moves a pointer as a person slides the mouse across a desk. In the 1964 prototype, two wheels at right angles tracked movement across and along the desk. A button sent the user’s selection to the computer. Later mechanical mice used a ball to turn two rollers.",
    "",
    ""
   ],
@@ -94,7 +94,7 @@
   "lcd": [
    "Liquid crystal display",
    1968,
-   "The flat screen of watches, laptops and TVs. A film of liquid crystal sits between two crossed polarizing sheets; its molecules twist the light so it gets through, and a small voltage straightens them so that dot goes dark.",
+   "The flat screen of watches, laptops and TVs. A film of liquid crystal sits between two crossed polarizing sheets; its molecules twist the light so it gets through, and a small voltage straightens them so that dot goes dark. Later active-matrix screens use a thin-film transistor at each subpixel to control its voltage between refreshes.",
    "",
    ""
   ],
@@ -314,13 +314,6 @@
    "Stretch or squeeze a wire or a chip of silicon and its electrical resistance changes, so measuring the resistance tells you the force. Lord Kelvin found it in metals in 1856, and in 1954 Charles Smith found it is many times stronger in silicon and germanium. Strain gauges in scales and bridges, car engine pressure sensors and airbag crash sensors use it.",
    "Lord Kelvin",
    "Scotland"
-  ],
-  "radioluminescence": [
-   "Radioluminescence",
-   1903,
-   "Some materials glow when struck by radiation from radioactive substances, each particle making a tiny flash of light. In 1903 William Crookes looked through a lens at a zinc sulfide screen near a speck of radium, saw it sparkle with countless separate flashes, and built the spinthariscope to show it. Tritium-lit watch hands and exit signs, and the scintillation counters that detect radiation, use it.",
-   "William Crookes",
-   "England"
   ],
   "resonance-vibration": [
    "Resonance",
@@ -924,13 +917,6 @@
    "Bob Gore, W. L. Gore & Associates",
    "United States"
   ],
-  "word-processor-software": [
-   "Word processor",
-   1976,
-   "Lets people type, correct and rearrange writing on a screen before anything is printed. The words sit in the computer's memory as a long string of character codes; inserting or deleting a letter just shifts the rest along, and the program re-flows the lines to fit the page, so a document can be revised endlessly and printed clean.",
-   "Michael Shrayer",
-   "United States"
-  ],
   "personal-computer": [
    "Personal computer",
    1977,
@@ -1019,14 +1005,14 @@
    "Computer-aided design",
    1982,
    "Lets engineers and architects draw on a computer instead of a drawing board. Each line, arc and surface is stored as exact numbers, the coordinates of its ends and the curve between them, rather than as ink, so a drawing can be zoomed, measured, changed and copied without redrawing, and sent straight to machines that cut the parts.",
-   "Autodesk",
+   "Autodesk (1982 desktop drafting program)",
    "United States"
   ],
   "computer-generated-imagery": [
    "Computer-generated imagery",
    1982,
-   "Puts on screen things that were never in front of a camera, from film monsters to whole animated films. Every object is built as a mesh of tiny flat triangles; for each dot of the picture the computer works out how light from the lamps bounces off those surfaces into the camera, giving colour, shine and shadow, 24 pictures for every second of film.",
-   "",
+   "In 1982, a planet came to life on screen in the Genesis sequence of Star Trek II. Artists at Lucasfilm built the landscape inside a computer. Given the shapes, lighting and viewpoint, a program calculated a series of pictures that could be shown as a moving shot.",
+   "Lucasfilm Computer Division (1982 Genesis sequence)",
    "United States"
   ],
   "solar-farm": [
@@ -1105,13 +1091,6 @@
    "The strongest permanent magnet, small enough for earbuds and strong enough for electric-car motors and wind turbines. An alloy of neodymium, iron and boron is ground to powder, lined up in a magnetic field, pressed and baked solid, then magnetised; its crystals hold their magnetism so stubbornly that a disc the size of a coin can lift several kilograms of steel.",
    "Masato Sagawa, Sumitomo Special Metals; John Croat, General Motors",
    "Japan and United States"
-  ],
-  "active-matrix-lcd": [
-   "Active-matrix LCD",
-   1984,
-   "The flat colour screen of laptops, televisions and phones. Each dot of the picture is a tiny window of liquid crystal between polarising filters, which twists light more or less to let it through. Printed on the glass behind each dot is its own transistor switch, which holds the voltage steady between refreshes, so a big screen stays sharp, fast and bright.",
-   "T. Peter Brody; Seiko Epson",
-   "United States and Japan"
   ],
   "desktop-publishing": [
    "Desktop publishing",
@@ -1194,7 +1173,7 @@
    "Medical abortion pill",
    1988,
    "Ends an early pregnancy with pills instead of surgery. A pregnancy needs the hormone progesterone to keep the lining of the womb in place; mifepristone fits into the cells' progesterone receptors without switching them on, so the lining breaks down. A second drug, misoprostol, taken a day or two later makes the womb contract and empty.",
-   "Étienne-Émile Baulieu, Roussel Uclaf",
+   "Étienne-Émile Baulieu and the Roussel Uclaf team (French authorisation, 1988)",
    "France"
   ],
   "proton-pump-inhibitors": [
@@ -1218,13 +1197,6 @@
    "Stephen Trokel; Theo Seiler",
    "United States and Germany"
   ],
-  "direct-to-home-satellite-tv": [
-   "Direct-to-home satellite TV",
-   1989,
-   "Brings hundreds of TV channels to any home with a clear view of the sky. A satellite 36,000 km above the equator circles once a day, so it hangs over one spot and beams down microwaves; a small dish focuses them onto a receiver head, which amplifies the faint signal and lowers its frequency so it can run down a cable to the TV.",
-   "SES (Astra satellite) and Sky Television",
-   "Luxembourg and England"
-  ],
   "lithium-ion-battery": [
    "Lithium-ion battery",
    1991,
@@ -1240,25 +1212,18 @@
    "Switzerland"
   ],
   "digital-cellular-network-2g": [
-   "Digital cellular network (2G)",
+   "Digital cellular network",
    1991,
-   "Made mobile phones cheap enough for billions of people, with clearer calls and text messages. The phone turns speech into compressed numbers and sends them in short bursts; each radio channel is shared by eight calls taking turns, each getting one time slot in eight. A small chip card in the phone, the SIM, proves who is paying.",
-   "European GSM group",
+   "A mobile phone turns speech into numbers and sends them by radio to a nearby base station. Finland’s GSM network opened in 1991. Digital networks carried calls and short texts, then connected phones to the internet. In Japan, people could browse on their phones in 1999, and a faster 3G service followed in 2001.",
+   "European GSM group and Radiolinja (1991 GSM launch)",
    "Finland"
   ],
   "unicode-text-encoding": [
-   "Unicode text encoding",
+   "Multilingual character encoding",
    1991,
-   "Lets computers store and show text in every writing system, from English and Arabic to Chinese and emoji, without garbling it. Each character in the world's scripts gets its own number, over 150,000 so far, and every computer agrees on them; a compact scheme stores common letters in one byte and rarer ones in up to four.",
+   "Early codes such as ASCII let computers exchange English letters, digits and punctuation. In 1991 Unicode began assigning numbers to characters across many writing systems, so a single document could contain Arabic, Chinese and English. Computers that share the numbering can exchange the text.",
    "Joe Becker, Lee Collins and Mark Davis",
    "United States"
-  ],
-  "open-source-operating-system": [
-   "Open-source operating system",
-   1991,
-   "Free software that runs most of the world's servers, supercomputers and phones, written by thousands of volunteers and companies. Its source code, the human-readable instructions, is published for anyone to read, change and share; changes are sent in over the Internet, reviewed, and merged by maintainers into the next version, which anyone can download.",
-   "Linus Torvalds; Richard Stallman",
-   "Finland"
   ],
   "compressed-media": [
    "Compressed media",
@@ -1282,10 +1247,10 @@
    "Japan"
   ],
   "text-messaging-sms": [
-   "Text messaging (SMS)",
+   "Personal text messaging",
    1993,
-   "Sends a short typed message from one mobile phone to another, delivered even if the other phone is switched off. The message, up to 160 characters, rides on the radio channel the network already uses to set up calls; a message centre holds it and keeps trying until the phone reappears, then passes it on.",
-   "Friedhelm Hillebrand and Bernard Ghillebaert",
+   "Someone can send a few words to another person and get a reply without making a call. With phone-to-phone SMS in 1993, the mobile network held a message until the recipient’s phone could receive it. People were already chatting online from computers. Later, phone apps carried those conversations over the internet too.",
+   "Friedhelm Hillebrand and Bernard Ghillebaert (SMS proposal)",
    "Germany and France"
   ],
   "genetically-modified-crops": [
@@ -1337,13 +1302,6 @@
    "",
    "United States and Canada"
   ],
-  "secure-web-connection-ssl-tls": [
-   "Secure web connection (SSL/TLS)",
-   1995,
-   "Keeps passwords and card numbers secret on their way between your browser and a website, and proves the site is genuine. The site presents a certificate vouched for by a trusted authority; the browser uses public-key encryption to agree a fresh secret key with the site, then scrambles everything sent both ways with that key.",
-   "Taher Elgamal, Netscape",
-   "United States"
-  ],
   "antiretroviral-hiv-therapy": [
    "Antiretroviral HIV therapy",
    1996,
@@ -1364,13 +1322,6 @@
    "Pays a fare or a bill with a tap, with no battery in the card. A coil of wire loops around the card's edge; the reader's coil makes a rapidly changing magnetic field that induces a current in it, powering the chip, which answers by switching its coil's load on and off, a flicker the reader detects.",
    "Mikron (Austria); Seoul Bus Union",
    "South Korea"
-  ],
-  "universal-serial-port-usb": [
-   "Universal serial bus (USB)",
-   1996,
-   "One plug that connects keyboards, mice, drives and chargers to any computer. When a device is plugged in, the computer asks what it is; the device answers with a description of itself, and the computer loads the right software, no restart needed. Data then travels one bit after another down a pair of twisted wires, while two more wires carry power.",
-   "Ajay Bhatt, Intel",
-   "United States"
   ],
   "electronic-voting-machine": [
    "Electronic voting machine",
@@ -1410,7 +1361,7 @@
   "social-media": [
    "Social media",
    1997,
-   "Lets people keep up with friends and share news, photos and opinions with anyone. Each person makes a profile and links to friends; a central website stores everyone's posts and, every time someone looks, a program assembles a fresh feed from the people they follow, picking and ordering what to show.",
+   "People make profiles and link them to friends, building a network that shows who knows whom. Following those connections lets someone discover people beyond their own circle. Later services also use connections to build a feed: one post can appear for many followers without its author addressing a message to each of them.",
    "Andrew Weinreich",
    "United States"
   ],
@@ -1460,7 +1411,7 @@
    "Graphics processor (GPU)",
    1999,
    "Draws the moving pictures of video games, and now does the heavy arithmetic of artificial intelligence. A screen has millions of dots, and working out each one's colour is the same small sum done over and over, so the chip packs hundreds or thousands of simple arithmetic units side by side, each taking a share and all working at once.",
-   "Nvidia",
+   "Nvidia (1999 graphics chip with on-chip geometry processing)",
    "United States"
   ],
   "emoji": [
@@ -1477,40 +1428,12 @@
    "Intuitive Surgical",
    "United States"
   ],
-  "ready-to-use-therapeutic-food": [
-   "Ready-to-use therapeutic food",
-   2000,
-   "Lets starving children recover at home instead of in a hospital ward. It is a thick paste of peanuts, milk powder, sugar, oil, vitamins and minerals in a sealed foil packet; because it holds almost no water, germs cannot grow in it, so it keeps for two years without a fridge and a child can eat it straight from the packet.",
-   "André Briend and Michel Lescanne",
-   "France"
-  ],
   "kinase-inhibitor-cancer-drugs": [
    "Kinase-inhibitor cancer drugs",
    2001,
    "Pills that hold some cancers in check for years, first of all a leukaemia that used to be fatal. Some cancers are driven by one faulty enzyme, a kinase stuck 'on', that keeps telling cells to divide. The drug is a small molecule shaped to fit the pocket where that kinase takes in its fuel, plugging it so the signal stops.",
    "Brian Druker; Nicholas Lydon, Ciba-Geigy (Novartis)",
    "United States and Switzerland"
-  ],
-  "smart-electricity-meter": [
-   "Smart electricity meter",
-   2001,
-   "Measures a home's electricity and reports it to the power company by itself, so no one has to read the dial and prices can change by the hour. A chip samples the voltage and current thousands of times a second and multiplies them to get the power used; a modem sends the totals back over the power wires or by radio.",
-   "Enel",
-   "Italy"
-  ],
-  "mobile-broadband-3g-data": [
-   "Mobile broadband (3G data)",
-   2001,
-   "Brings the internet to a phone, fast enough for web pages, maps and video calls. Every phone transmits across the same wide band of radio at once, each signal mixed with its own fast code; the mast picks out each phone by matching that code, and data moves in packets only when there is something to send.",
-   "NTT Docomo",
-   "Japan"
-  ],
-  "online-encyclopedia-wiki": [
-   "Online encyclopedia (wiki)",
-   2001,
-   "A free encyclopedia that anyone with a web browser can read and edit, with millions of articles in hundreds of languages. Every page has an edit button; each change is saved as a new version, so nothing is lost and a bad edit can be undone in one click, while volunteers watch the stream of recent changes and argue out disputes on discussion pages.",
-   "Jimmy Wales and Larry Sanger",
-   "United States"
   ],
   "video-calling": [
    "Video calling",
@@ -1554,13 +1477,6 @@
    "Lars and Jens Rasmussen, Google",
    "Australia and United States"
   ],
-  "distributed-version-control": [
-   "Distributed version control",
-   2005,
-   "Lets thousands of programmers work on the same code at once without overwriting each other. Every programmer keeps a full copy of the project and its whole history; each saved change is labelled with a fingerprint calculated from its contents, so copies can be compared and swapped over the Internet, and the software merges different people's edits line by line.",
-   "Linus Torvalds",
-   "United States"
-  ],
   "cloud-data-centres": [
    "Cloud data centre",
    2006,
@@ -1572,7 +1488,7 @@
    "Machine translation",
    2006,
    "Translates text, signs and speech between dozens of languages in an instant, for free. The computer learns from millions of documents that exist in two languages, such as United Nations records, finding which words and phrases usually match which; given new text, it assembles the most likely translation. Since 2016 neural networks have done this a whole sentence at a time.",
-   "Franz Och, Google",
+   "Franz Och and the Google team (2006 statistical translation service)",
    "United States"
   ],
   "hpv-vaccine": [
@@ -1596,26 +1512,12 @@
    "Safaricom, Vodafone (Nick Hughes, Susie Lonie)",
    "Kenya"
   ],
-  "oled-display-2000s": [
-   "OLED display",
-   2007,
-   "The screen in most smartphones and many TVs, thin enough to bend, where each dot makes its own light. Every pixel is a sandwich of thin films of carbon-based molecules between two electrodes; current pushed through makes them glow red, green or blue, and a tiny transistor behind each one sets its brightness. With no backlight, black pixels are simply off.",
-   "Ching Tang and Steven Van Slyke, Kodak",
-   "United States"
-  ],
   "direct-oral-anticoagulants": [
    "Direct oral anticoagulants",
    2008,
    "Pills that prevent dangerous blood clots and strokes without the blood tests and diet rules of the older warfarin. Clotting is a chain of enzymes, each switching on the next until threads of fibrin knit a clot. These drugs fit into one enzyme near the end of the chain, thrombin or factor Xa, and block it directly, so a fixed dose works predictably.",
    "Boehringer Ingelheim; Bayer",
    "Germany"
-  ],
-  "off-grid-solar-lighting": [
-   "Off-grid solar lighting",
-   2008,
-   "Gives homes without electricity clean, bright light in place of smoky kerosene lamps. A small solar panel charges a lithium-ion battery during the day; at night the battery powers a white LED, which turns electricity into light so efficiently that a few hours of sunshine runs the lamp all evening, and often charges a phone too.",
-   "Sam Goldman and Ned Tozun, d.light",
-   "United States"
   ],
   "grid-battery-storage": [
    "Grid battery storage",
@@ -1626,17 +1528,10 @@
   ],
   "quadcopter-drone": [
    "Quadcopter drone",
-   2010,
-   "A small flying camera that anyone can steer. Four propellers on electric motors lift it, two spinning clockwise and two anticlockwise so the craft doesn't twirl; a computer reads tiny gyroscopes hundreds of times a second and speeds up or slows each motor to keep it level, tilt it and steer.",
-   "Parrot",
-   "France"
-  ],
-  "cyberweapons": [
-   "Cyberweapons",
-   2010,
-   "Software built to wreck a country's machinery, not just steal its secrets. The first known one, found in 2010, slipped into Iran's uranium plant on memory sticks through software flaws nobody knew of, hunted for the controllers of its centrifuges and made them spin too fast and then too slow, breaking them, while showing the operators normal readings.",
-   "United States and Israel (attributed)",
-   "United States and Israel"
+   1989,
+   "A small uncrewed aircraft that flies on four rotors. Keyence sold a model called the Gyrosaucer in Japan in 1989. Later versions carried cameras for aerial photography. In 2010 the French company Parrot released a model people could fly with a phone.",
+   "Keyence (Gyrosaucer)",
+   "Japan"
   ],
   "biometric-digital-id": [
    "Biometric digital ID",
@@ -1660,14 +1555,14 @@
    "United States"
   ],
   "rocket-interceptor-system": [
-   "Rocket interceptor system",
+   "Short-range rocket defence",
    2011,
-   "Shoots down rockets fired at towns, while ignoring those headed for empty ground. A radar tracks each rocket moments after launch and a computer predicts where it will land; only if that is a populated area does it fire an interceptor missile, steered by radio updates and then its own radar to explode beside the rocket in mid-air.",
+   "Protects communities from short-range rockets. Israel’s Iron Dome recorded its first operational interception in 2011. Earlier missile-defence systems served other roles.",
    "Rafael Advanced Defense Systems",
    "Israel"
   ],
   "cancer-immunotherapy": [
-   "Cancer immunotherapy",
+   "Cancer checkpoint inhibitors",
    2011,
    "Lets the body's own immune system destroy cancer, sometimes for good, even after it has spread. Killer white blood cells carry brakes, switch proteins that stop them attacking the body's own tissue, and many tumours press those brakes. The drugs are antibodies that cover the brake switches, so the killer cells go back to attacking the tumour.",
    "James Allison",
@@ -1676,9 +1571,9 @@
   "prenatal-dna-blood-test": [
    "Prenatal DNA blood test",
    2011,
-   "Checks an unborn baby for Down syndrome and some other conditions from a sample of the mother's blood, with no needle into the womb. Tiny fragments of the baby's DNA, shed by the placenta, float in her blood; the test reads millions of fragments and counts which chromosome each came from, so an extra copy of one shows up as a small surplus.",
-   "Dennis Lo",
-   "Hong Kong"
+   "Screens a pregnancy for conditions such as Down syndrome using a blood sample from the mother. The sample contains small fragments of DNA from the placenta. A laboratory counts how many fragments come from each chromosome. An unusually high share from chromosome 21 can flag a pregnancy for diagnostic testing. Commercial screening began in 2011.",
+   "Dennis Lo and Stephen Quake",
+   "Hong Kong and United States"
   ],
   "crispr-gene-editing": [
    "CRISPR gene editing",
@@ -1690,7 +1585,7 @@
   "deep-learning": [
    "Deep learning",
    2012,
-   "Lets computers recognise faces, speech and objects in photos by learning from examples rather than rules. Each example passes through many stacked layers of simple number-crunching units; whenever the answer comes out wrong, every connection is nudged slightly in the direction that would have shrunk the error, millions of times over.",
+   "Learns to recognise speech, faces or objects from examples. Each layer combines signals from the one before it. During training, a method called backpropagation works backwards from the error at the output to calculate how much each connection affected it. Those calculations guide small changes to the connections before the next example.",
    "Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton",
    "Canada"
   ],
@@ -1699,13 +1594,6 @@
    2012,
    "Pills for diabetes that also protect the heart and kidneys. The kidneys filter sugar out of the blood and then pull nearly all of it back in through tiny pumps lining their tubes. The drug blocks the main pump, so around 70 grams of surplus sugar a day leaves in the urine instead of staying in the blood.",
    "Bristol-Myers Squibb and AstraZeneca",
-   "United States"
-  ],
-  "software-containers": [
-   "Software containers",
-   2013,
-   "Packs a program with everything it needs, so it runs the same on a laptop as on a thousand servers. The operating system walls each container off, giving it its own view of files and network and a fixed share of memory and processor, while all of them share one system underneath, so they start in a second and pack many to a machine.",
-   "Solomon Hykes, dotCloud",
    "United States"
   ],
   "hepatitis-c-cure": [
@@ -1737,18 +1625,11 @@
    "Netherlands"
   ],
   "short-video-feed-apps": [
-   "Short-video feed",
+   "Personalised short-video feed",
    2016,
    "An endless stream of short phone videos, picked for each viewer by a learning program. Every swipe, replay and pause is recorded; the program compares it with the behaviour of millions of others to predict which clip will hold this viewer longest, shows that one next, and keeps retraining itself on what people actually watch.",
    "ByteDance (Zhang Yiming)",
    "China"
-  ],
-  "end-to-end-encrypted-messaging": [
-   "End-to-end encrypted messaging",
-   2016,
-   "Lets people text and call so that nobody in between, not even the company running the service, can read the messages. Each phone keeps its own secret keys and uses public-key encryption to agree a shared key with the other phone; the key changes with every message, so a key stolen today cannot unlock older messages.",
-   "Moxie Marlinspike and Trevor Perrin",
-   "United States"
   ],
   "facial-recognition": [
    "Facial recognition",
@@ -1785,11 +1666,11 @@
    "SpaceX",
    "United States"
   ],
-  "large-language-models": [
-   "Large language models",
-   2022,
-   "Answers questions, writes and translates in everyday language. A huge neural network is trained on a vast library of text to predict the next word, adjusting billions of internal settings until it gets good at it; to reply, it predicts one word after another, each time feeding everything so far back in.",
-   "OpenAI",
+  "transformer-neural-network": [
+   "Transformer neural network",
+   2017,
+   "In the sentence “the bat flew,” the word “flew” helps tell you what kind of bat it was. A Transformer learns how much weight to give each word when interpreting another. Layer by layer, it combines those clues. First used to translate sentences, the same design lets large language models predict the next piece of text.",
+   "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser and Illia Polosukhin",
    "United States"
   ],
   "ai-image-generation": [
@@ -1802,9 +1683,191 @@
   "fpv-attack-drone": [
    "FPV attack drone",
    2022,
-   "A cheap racing drone turned into a guided bomb. The pilot wears video goggles showing the live view from a small camera in the drone's nose, as if sitting aboard, and steers it by radio straight into a tank, trench or vehicle, where an explosive charge strapped under it goes off. Each costs a few hundred dollars.",
+   "FPV stands for first-person view. In drone racing, video goggles show the real landscape from the aircraft’s point of view. This experience carried over from the civilian sport to the small drones that became prominent in the war in Ukraine after the 2022 invasion.",
    "",
    "Ukraine"
+  ],
+  "sleep-apnoea-mask": [
+   "Sleep apnoea machine",
+   1980,
+   "Keeps a sleeper’s airway open when the soft walls of the throat would otherwise fall together. A blower sends air under slight pressure through a hose to a mask. A 2019 study estimated that 425 million adults aged 30–69 worldwide had moderate or severe obstructive sleep apnoea.",
+   "Colin Sullivan",
+   "Australia"
+  ],
+  "satellite-distress-location": [
+   "Satellite distress location",
+   1982,
+   "Lets rescuers find a downed aircraft, a boat or a walker beyond radio range of shore. A distress beacon sends an alert through the international Cospas-Sarsat satellite system. Early ground stations found the beacon by measuring the shift in its radio frequency as a satellite passed overhead.",
+   "Cospas-Sarsat",
+   "International"
+  ],
+  "domain-name-system": [
+   "Domain name system",
+   1983,
+   "Finds the numbered internet address behind a name. A resolver asks a series of name servers, each responsible for a smaller branch of the naming tree, until one supplies the requested record. The resolver saves the answer for a limited time.",
+   "Paul Mockapetris",
+   "United States"
+  ],
+  "electronic-toll-collection": [
+   "Electronic toll collection",
+   1987,
+   "Charges a vehicle for using a road as it passes a reader. A roadside antenna exchanges a short radio message with a tag attached to the vehicle. The toll operator matches the tag to an account and records the crossing.",
+   "Norwegian road authorities",
+   "Norway"
+  ],
+  "bone-density-scanner": [
+   "Bone density scanner",
+   1987,
+   "Measures how much mineral a bone contains. The scanner passes X-rays of two different energies through the hip or spine. Bone and soft tissue absorb the two beams in different proportions, so the machine can separate their contributions to the shadow.",
+   "Hologic",
+   "United States"
+  ],
+  "newborn-hearing-screen": [
+   "Newborn hearing screen",
+   1988,
+   "Checks a baby’s hearing before the baby can answer a question. A soft probe plays clicks into the ear. A tiny microphone listens for the much fainter sounds made by a working inner ear in response. An absent response calls for a further hearing test.",
+   "David Kemp and Peter Bray",
+   "England"
+  ],
+  "aortic-stent-graft": [
+   "Aortic stent graft",
+   1990,
+   "Gives blood a new path through a weakened stretch of the aorta. A fabric tube arrives folded inside a catheter. A metal support opens against healthy artery on either side, so blood flows through the lining and takes pressure off the bulge.",
+   "Juan Parodi and Julio Palmaz",
+   "Argentina"
+  ],
+  "high-pressure-food-preservation": [
+   "High-pressure food processing",
+   1990,
+   "Preserves juice, fruit and other foods after packaging. Sealed packs go into a strong vessel filled with water. A pump raises the pressure throughout the vessel, disabling many spoilage microbes while leaving much of the food’s fresh flavour intact.",
+   "Meidi-ya",
+   "Japan"
+  ],
+  "automatic-milking": [
+   "Robotic milking",
+   1992,
+   "A cow enters the milking stall on her own. Sensors locate each teat and a robot arm attaches the cups, a job a farmer used to do by hand. The cups then draw milk by vacuum, just as they do in a conventional milking parlour.",
+   "Lely",
+   "Netherlands"
+  ],
+  "suction-wound-dressing": [
+   "Suction wound dressing",
+   1995,
+   "Draws fluid away from a wound under a sealed dressing. A porous pad sits beneath an airtight film. A small pump lowers the pressure through a tube, drawing fluid into a collection container and pulling the dressing gently against the wound.",
+   "L. Argenta and M. Morykwas",
+   "United States"
+  ],
+  "retinal-optical-tomography": [
+   "Optical coherence tomography",
+   1996,
+   "Shows the layers at the back of a living eye. The instrument splits a beam of light, sending one part into the eye and the other along a known path. Comparing the returning waves at successive points builds a cross-section of the retina.",
+   "MIT and Zeiss",
+   "United States"
+  ],
+  "optical-recycling-sorter": [
+   "Optical recycling sorter",
+   1996,
+   "Separates different kinds of discarded packaging on a moving belt. A sensor reads the infrared light reflected by each piece. When the piece reaches the end of the belt, a timed puff of air sends the selected material into a separate chute.",
+   "Titech",
+   "Norway"
+  ],
+  "micromirror-projector": [
+   "Micromirror projector",
+   1996,
+   "Projects a picture with an array of tilting mirrors so small that each represents one pixel. Each mirror tips light towards the projection lens or away from it. The fraction of time it spends facing the lens sets the brightness of that spot.",
+   "Larry Hornbeck, TI",
+   "United States"
+  ],
+  "deep-ocean-tsunami-buoy": [
+   "Deep-ocean tsunami buoy",
+   1999,
+   "Detects a tsunami while it is still far from land. A recorder on the seabed senses the tiny pressure change as the wave passes overhead and sends a sound signal up to a buoy. The buoy relays the measurements to a warning centre by satellite.",
+   "NOAA",
+   "United States"
+  ],
+  "content-delivery-network": [
+   "Content delivery network",
+   1999,
+   "Delivers a website’s files from servers near its readers. The network directs each request to a suitable server. If that server has a fresh copy it sends it at once, and if it lacks one it fetches the file from the publisher.",
+   "Akamai",
+   "United States"
+  ],
+  "clear-aligner-treatment": [
+   "Clear aligner treatment",
+   1999,
+   "Straightens teeth with a succession of removable clear trays. Software plans a series of small movements. Trays formed over models of those intermediate positions press on selected teeth, and the patient changes to the next tray as the teeth move.",
+   "Align Technology",
+   "United States"
+  ],
+  "aircraft-position-broadcast": [
+   "Aircraft position broadcast",
+   2001,
+   "Lets controllers see aircraft flying beyond the reach of ground radar. Each aircraft determines its own position by satellite and broadcasts it along with its identity and motion. Ground receivers can plot the reports on an air traffic display.",
+   "FAA Capstone programme",
+   "United States"
+  ],
+  "song-fingerprinting": [
+   "Song identification by sound",
+   2002,
+   "Identifies a recorded song from a few seconds heard in a shop or on the radio. Software picks out prominent frequencies and the times between them. It looks for the same pattern at a consistent time offset in an index of recordings.",
+   "Avery Wang and Shazam",
+   "England"
+  ],
+  "parcel-collection-locker": [
+   "Automated parcel locker",
+   2003,
+   "Lets a courier deliver parcels even when nobody is home. The courier places each parcel in a separate compartment. The service sends the recipient a collection credential, and presenting it at the machine releases the door of that compartment.",
+   "Deutsche Post and DHL",
+   "Germany"
+  ],
+  "automatic-collision-braking": [
+   "Automatic collision braking",
+   2003,
+   "Slows a car when it is closing too quickly on a vehicle ahead. A forward radar measures distance and closing speed. If the driver does not react in time, the controller applies the brakes to reduce the force of a crash.",
+   "Honda",
+   "Japan"
+  ],
+  "wide-area-satellite-navigation-correction": [
+   "Satellite navigation corrections",
+   2003,
+   "Makes satellite navigation trustworthy enough to guide an aircraft on approach. Stations at surveyed sites compare their known positions with the incoming signals. The system broadcasts corrections and warnings by satellite, letting an aircraft tell when a reading is unsafe to use.",
+   "FAA",
+   "United States"
+  ],
+  "mobile-public-warning": [
+   "Cell broadcast warning",
+   2005,
+   "Sends the same emergency warning to phones in a threatened area. Authorities select the affected cells and their towers broadcast the message. A handset can receive it without registering for a list or giving the sender its phone number.",
+   "National emergency agency",
+   "South Korea"
+  ],
+  "lane-keeping-assist": [
+   "Lane keeping assist",
+   2001,
+   "Helps a driver keep a car within its lane. A camera watches the painted lines ahead. The controller estimates where the car is heading and applies a small steering correction as it approaches a line. The driver retains control of the wheel.",
+   "Nissan",
+   "Japan"
+  ],
+  "household-water-purification-packet": [
+   "Packet water treatment",
+   2004,
+   "Makes cloudy water clearer and safer to drink. A salt in the powder draws fine dirt into clumps that settle out and can be strained away. A chlorine compound in the same packet disinfects the water.",
+   "P&G and CDC",
+   "United States"
+  ],
+  "regenerating-diesel-filter": [
+   "Regenerating diesel soot filter",
+   2000,
+   "Traps fine soot that would otherwise leave a diesel car’s exhaust. Gas passes through the porous walls of a ceramic block, leaving particles behind. Periodically the engine raises the exhaust temperature so the collected soot burns away and the filter can keep working.",
+   "PSA Peugeot Citroën",
+   "France"
+  ],
+  "speech-to-text-dictation": [
+   "Speech-to-text dictation",
+   1990,
+   "Turns spoken words into editable text. An early general-purpose system compared sounds with likely word sequences and asked speakers to pause between words. Later systems understood continuous speech. By 2012, deep neural networks were recognising speech on phones.",
+   "James and Janet Baker",
+   "United States"
   ],
   "centrifugal-pump": [
    "Centrifugal pump",
@@ -1847,6 +1910,286 @@
    "A growing plant draws a great deal of water up from its roots and breathes most of it out through its leaves; without a steady supply it wilts and stops growing. Hales weighed potted plants in 1727 and measured how much water they pass. Irrigation of every kind exists to meet that need.",
    "Stephen Hales",
    "England"
+  ],
+  "soft-iron-core": [
+   "Soft iron core",
+   1825,
+   "An iron core concentrates the magnetic field inside a coil of wire. Soft iron picks up magnetism readily and loses most of it when the current stops. Sturgeon's horseshoe electromagnet used this to lift iron and release it again.",
+   "William Sturgeon",
+   "England"
+  ],
+  "fuel-injector": [
+   "Fuel injector",
+   1897,
+   "Delivers a measured spray of fuel to an engine at the right moment. In Diesel's working engine, compressed air carried the fuel into the cylinder. Later injectors used the pressure of the fuel itself to break it into fine droplets.",
+   "Rudolf Diesel and the Augsburg engine works",
+   "Germany"
+  ],
+  "rocket-nozzle": [
+   "Rocket nozzle",
+   1888,
+   "Turns the pressure of hot gas into a fast jet. The passage narrows to a throat and then widens towards the outlet. De Laval developed the shape for steam turbines. In a rocket the escaping gas pushes the vehicle the other way.",
+   "Gustaf de Laval",
+   "Sweden"
+  ],
+  "tuning-fork": [
+   "Tuning fork",
+   1711,
+   "Sounds a steady note that a musician can use to tune an instrument. The two prongs of a struck steel fork spring apart and together at a rate set by their shape. The same regular vibration can keep time in a watch.",
+   "John Shore",
+   "England"
+  ],
+  "movable-type": [
+   "Movable type",
+   1040,
+   "Lets a printer reuse the same characters on page after page. Each character stands in relief on its own small block. Bi Sheng arranged fired-clay pieces in a frame, inked the surface and printed a page, then freed the pieces for the next one.",
+   "Bi Sheng",
+   "China"
+  ],
+  "saltpeter": [
+   "Saltpeter",
+   850,
+   "A crystalline salt known in China by the ninth century. Its modern name is potassium nitrate. The nitrate supplies nitrogen and the potassium is another nutrient, which makes the salt useful as a fertiliser.",
+   "",
+   "China"
+  ],
+  "yeast": [
+   "Yeast",
+   -7000,
+   "Makes dough rise and turns sugars into alcohol. Yeasts are single-celled fungi that release carbon dioxide as they ferment. Traces on pottery from Qiaotou show that yeast was already part of brewing about nine thousand years ago.",
+   "",
+   "China"
+  ],
+  "plant-fibre": [
+   "Plant fibre",
+   -28000,
+   "Strands from plant stems can be twisted together into thread or teased apart into pulp for paper. Wild flax fibres found in a cave in Georgia show that people collected and worked them about thirty thousand years ago.",
+   "",
+   "Georgia"
+  ],
+  "centrifugal-governor": [
+   "Centrifugal governor",
+   1787,
+   "Keeps a machine turning at a steady speed as its load changes. Two weights swing outward as a spindle speeds up, lifting a sleeve linked to the control. Mead used a governor in a windmill in 1787. Watt adapted it to regulate steam admission in 1788.",
+   "Thomas Mead and James Watt",
+   "England"
+  ],
+  "antisepsis": [
+   "Antisepsis",
+   1865,
+   "A chemical can kill or disable microbes before they infect a wound. In Glasgow, Lister applied this principle to surgical dressings using carbolic acid. It explained why the way a wound was dressed could change whether a patient developed an infection.",
+   "Joseph Lister",
+   "Scotland"
+  ],
+  "general-anaesthesia": [
+   "General anaesthesia",
+   1842,
+   "Some drugs temporarily interrupt the activity of the nervous system enough for a person to lose consciousness and awareness of pain. Long used ether during surgery in 1842. A public demonstration four years later helped spread the practice.",
+   "Crawford Long",
+   "United States"
+  ],
+  "hydration": [
+   "Hydration",
+   1887,
+   "Plaster and cement harden when their minerals react with water. New solid material grows between the grains and binds them together. Le Chatelier studied these changes to explain why a wet paste can set into stone even under water.",
+   "Henri Le Chatelier",
+   "France"
+  ],
+  "antibody-specificity": [
+   "Antibody specificity",
+   1900,
+   "An antibody recognises a small patch of a molecule by how closely it fits the binding site at the tip of an arm. That selective grip lets a test pick one substance out of a mixture.",
+   "Paul Ehrlich",
+   "Germany"
+  ],
+  "restriction-enzymes": [
+   "Restriction enzymes",
+   1970,
+   "Certain enzymes recognise a particular pattern along DNA and cut the strand at predictable places. This makes it possible to compare fragments from different samples. Smith and Wilcox described one such enzyme in 1970.",
+   "Hamilton Smith and Kent Wilcox",
+   "United States"
+  ],
+  "carbon-nanotubes": [
+   "Carbon nanotubes",
+   1991,
+   "Carbon atoms can form hollow cylinders whose walls are a mesh of hexagons. Strong bonds running along the tube give it high tensile strength for its weight. Iijima's electron micrographs showed several such walls nested inside one another.",
+   "Sumio Iijima",
+   "Japan"
+  ],
+  "packet-switching": [
+   "Packet switching",
+   1965,
+   "Lets many conversations share the same line. A message travels in small addressed pieces called packets. At each junction a switch forwards a packet towards its destination, leaving the line free between packets for someone else's traffic.",
+   "Donald Davies and Paul Baran",
+   "England and United States"
+  ],
+  "hypertext": [
+   "Hypertext",
+   1965,
+   "Lets a reader follow a reference straight to another passage. A link stores the destination along with the text the reader selects. Nelson named the idea in 1965, before the Web connected documents across the internet.",
+   "Ted Nelson",
+   "United States"
+  ],
+  "operating-system": [
+   "Operating system",
+   1956,
+   "Manages a computer so different programs can share it. An early system automatically started the next job on a mainframe. Modern systems also divide up memory and processor time and give programs a common way to read files and use devices.",
+   "General Motors and North American Aviation",
+   "United States"
+  ],
+  "artificial-neuron": [
+   "Artificial neuron",
+   1943,
+   "Combines several signals into one decision. The first mathematical model fired when its inputs met a threshold. Later models give each input a weight and can pass on a graded response, so many units together can represent intricate patterns.",
+   "Warren McCulloch and Walter Pitts",
+   "United States"
+  ],
+  "perceptron": [
+   "Perceptron",
+   1958,
+   "Learns a simple distinction from labelled examples. A perceptron adds up weighted inputs and makes a yes-or-no decision. When it guesses wrong during training it adjusts the weights, moving the boundary between the two answers.",
+   "Frank Rosenblatt",
+   "United States"
+  ],
+  "data-compression": [
+   "Data compression",
+   1952,
+   "Fits a message into fewer bits. One way, published by Huffman, gives common symbols short codes and rare symbols longer ones. The reader follows a branching tree to recover the original symbols without losing any information.",
+   "David Huffman",
+   "United States"
+  ],
+  "enzyme-inhibition": [
+   "Enzyme inhibition",
+   1913,
+   "A molecule that binds to an enzyme can slow the reaction it normally speeds up. Some inhibitors compete with the usual molecule for the same pocket. Michaelis and Menten measured how the products of sugar breakdown inhibited the enzyme carrying it out.",
+   "Leonor Michaelis and Maud Menten",
+   "Germany"
+  ],
+  "drug-receptors": [
+   "Drug receptors",
+   1905,
+   "A cell can respond strongly to a tiny amount of a drug because it has receptors that recognise the molecule. Some drugs activate the receptor like a natural signal. Others occupy it and prevent the signal from getting through.",
+   "John Newport Langley",
+   "England"
+  ],
+  "high-explosive": [
+   "High explosive",
+   1847,
+   "A class of materials used to break rock for tunnels and quarries. A high explosive releases energy as a shock travels through it. Sobrero described nitroglycerine in 1847, an early example later used in commercial blasting.",
+   "Ascanio Sobrero",
+   "Italy"
+  ],
+  "polyester-pet": [
+   "Polyester (PET)",
+   1941,
+   "The same polyester makes drinks bottles and fleece. Its long molecular chains can be drawn into fine fibres for cloth, stretched into film or moulded into a rigid container. Whinfield and Dickson developed the material in 1941.",
+   "John Whinfield and James Dickson",
+   "England"
+  ],
+  "magnetic-tape": [
+   "Magnetic tape",
+   1928,
+   "Stores sound, pictures or data on a flexible strip. A magnetic coating retains a pattern left by a recording head. On playback the pattern passes the head in the same order and becomes an electrical signal again.",
+   "Fritz Pfleumer",
+   "Germany"
+  ],
+  "sodium-glucose-cotransport": [
+   "Sodium–glucose cotransport",
+   1960,
+   "A transport protein carries sodium and glucose across a cell membrane together. Sodium moving down its concentration gradient can pull glucose along. The intestine uses this to absorb nutrients and the kidneys use it to recover glucose from filtered fluid.",
+   "Robert Crane",
+   "United States"
+  ],
+  "error-correcting-codes": [
+   "Error-correcting codes",
+   1950,
+   "Keep a message readable when some of its bits are damaged. The sender adds check information that depends on several parts of the message. The pattern of disagreements at the receiver can reveal which bits need correcting.",
+   "Richard Hamming",
+   "United States"
+  ],
+  "power-inverter": [
+   "Power inverter",
+   1925,
+   "Lets a battery or solar panel supply an alternating-current circuit. Switches send the direct current through the load in alternating directions. Prince described an early electronic inverter in 1925. Modern inverters use semiconductor switches.",
+   "David Prince",
+   "United States"
+  ],
+  "haemoglobin-absorption": [
+   "Light absorption by haemoglobin",
+   1864,
+   "Blood absorbs some colours more strongly than others. The pattern changes when haemoglobin takes up oxygen. A pulse oximeter compares red and infrared light, while a pulse monitor can follow changes in the amount of blood by measuring reflected green light.",
+   "George Gabriel Stokes",
+   "England"
+  ],
+  "multiplexing": [
+   "Multiplexing",
+   1874,
+   "Carries several streams of messages over the same connection. Baudot’s telegraph gave each operator a turn on the line in a repeating cycle. Later systems also separated conversations by frequency or by giving each signal its own code.",
+   "Émile Baudot",
+   "France"
+  ],
+  "cryptographic-hash": [
+   "Cryptographic hash",
+   1990,
+   "Gives a file or message a short fingerprint calculated from its contents. Even a small edit usually produces a very different fingerprint. Rivest described an early widely implemented example in 1990. Newer algorithms are used to check files and sign messages.",
+   "Ronald Rivest",
+   "United States"
+  ],
+  "prime-numbers": [
+   "Prime numbers",
+   -300,
+   "A prime is a whole number greater than one that divides evenly only by itself and one. Other whole numbers greater than one break down into products of primes. Multiplying two large primes is easy compared with recovering them from the product alone.",
+   "Euclid",
+   "Egypt"
+  ],
+  "flight-control-software": [
+   "Flight-control software",
+   1972,
+   "Turns a pilot’s commands and sensor readings into movements of the aircraft’s control surfaces. The program repeatedly compares the requested motion with the measured motion and adjusts the controls. A NASA research aircraft flew with a digital system in 1972.",
+   "NASA Flight Research Center",
+   "United States"
+  ],
+  "natural-gas": [
+   "Natural gas",
+   -200,
+   "Fuel found underground, made chiefly of methane. By about 200 BCE people in China were burning it to evaporate brine for salt. It now heats homes and drives turbines. Cooling the gas into a liquid makes it compact enough to carry by sea.",
+   "",
+   "China"
+  ],
+  "network-router": [
+   "Network router",
+   1977,
+   "Passes packets from one network to another. A router reads the destination on each packet, looks up the next hop and sends it down the corresponding line. Early gateways joined radio, satellite and wired networks in a three-network demonstration in 1977.",
+   "Virginia Strazisar and the internetworking teams",
+   "United States"
+  ],
+  "heat-exchanger": [
+   "Heat exchanger",
+   1771,
+   "Transfers heat between two fluids while keeping them apart. In an early laboratory design, vapour travelled down an inner tube with cold water flowing around it in an outer jacket. Heat crossed the tube wall and the vapour condensed. The same principle lets a refrigerant coil cool the air in a room.",
+   "Christian Ehrenfried Weigel",
+   "Greifswald"
+  ],
+  "hash-table": [
+   "Hash table",
+   1956,
+   "Finds a record without searching a whole list. A short calculation turns its key, such as a word, into a numbered place in a table. To look the word up again, the computer repeats the calculation. If several words land in the same place, it checks their keys to find the right one.",
+   "Arnold Dumey",
+   "United States"
+  ],
+  "conveyor-belt": [
+   "Conveyor belt",
+   1795,
+   "Carries a stream of objects or loose material from one place to another. A flexible belt loops around two drums. The load rides along the upper stretch and falls off as the belt turns back underneath. Oliver Evans described a belt like this for moving grain in a mill in 1795.",
+   "Oliver Evans",
+   "United States"
+  ],
+  "cathode-ray-display-tube": [
+   "Cathode-ray display tube",
+   1897,
+   "Turns a beam of electrons into a visible spot. Inside an evacuated glass tube, a narrow beam strikes a phosphor screen and makes it glow. Steering the beam moves the spot. An oscilloscope uses it to trace a signal, and a television sweeps it across the screen to draw a picture.",
+   "Ferdinand Braun",
+   "Strasbourg"
   ]
  },
  "cards": {
@@ -1910,6 +2253,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "pixel array",
+     "job": "forms the body",
+     "fill": "silicon",
+     "gap": null,
+     "kind": "inside",
+     "note": "Light releases charge in the silicon array."
     }
    ]
   },
@@ -1946,17 +2297,17 @@
    "job": "takes input",
    "slots": [
     {
-     "part": "ball-bearing",
-     "job": "reduces friction",
-     "fill": "ball-bearing",
+     "part": "tracking wheels",
+     "job": "measures",
+     "fill": "wheel-and-axle",
      "gap": null,
      "kind": "inside",
      "note": null
     },
     {
-     "part": "Computers",
-     "job": "computes",
-     "fill": "computer",
+     "part": "selection button",
+     "job": "takes input",
+     "fill": "keys",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -2002,6 +2353,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "cell capacitor",
+     "job": "stores electricity",
+     "fill": "leyden-jar",
+     "gap": null,
+     "kind": "inside",
+     "note": "A microscopic capacitor holds the bit. The Leyden jar is the board’s early capacitor."
     }
    ]
   },
@@ -2067,12 +2426,12 @@
      "note": null
     },
     {
-     "part": "Transformer",
-     "job": "changes voltage",
-     "fill": "transformer",
+     "part": "work coil",
+     "job": "carries current",
+     "fill": "insulated-wire",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Alternating current flows in the coil beneath the cooking surface."
     }
    ]
   },
@@ -2099,6 +2458,14 @@
      "part": "Electric motors",
      "job": "provides power",
      "fill": "electric-motors",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "print medium",
+     "job": "takes the print",
+     "fill": "paper",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -2173,6 +2540,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "pixel switch",
+     "job": "controls the current",
+     "fill": "transistor",
+     "gap": null,
+     "kind": "inside",
+     "note": "Added later in active-matrix displays. Each subpixel has a thin-film switching transistor."
     }
    ]
   },
@@ -2386,6 +2761,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": null,
+     "job": "records media",
+     "fill": "magnetic-tape",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   },
@@ -2491,14 +2874,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": null,
-     "job": "controls flow",
-     "fill": null,
-     "gap": "S-bend trap",
-     "kind": "inside",
-     "note": "Key part (Cumming's 1775 patent): water left standing in the bend seals out sewer gas."
     }
    ]
   },
@@ -2511,7 +2886,7 @@
      "fill": "centrifugal-pump",
      "gap": null,
      "kind": "inside",
-     "note": "Shared gap: the pump that drives the spray; no pump card for water besides Savery's steam pump."
+     "note": null
     },
     {
      "part": null,
@@ -2520,6 +2895,14 @@
      "gap": null,
      "kind": "inside",
      "note": "Electric home machines from the 1920s; Cochrane's were hand-cranked or steam-driven at first."
+    },
+    {
+     "part": "inlet valve",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": "In plumbed machines, the inlet valve admits the wash water."
     }
    ]
   },
@@ -2559,20 +2942,20 @@
   },
   "zipper": {
    "job": "fastens",
-   "slots": [
-    {
-     "part": null,
-     "job": "fastens",
-     "fill": null,
-     "gap": "Slider",
-     "kind": "inside",
-     "note": "Key part: the Y-shaped slider bends the two rows apart and wedges them together."
-    }
-   ]
+   "slots": []
   },
   "sewage-treatment": {
    "job": "cleans",
-   "slots": []
+   "slots": [
+    {
+     "part": "oxygen from the air",
+     "job": "supplies oxygen",
+     "fill": "oxygen",
+     "gap": null,
+     "kind": "inside",
+     "note": "In activated sludge, aeration supplies oxygen to the microbes treating the water."
+    }
+   ]
   },
   "frozen-food": {
    "job": "preserves food",
@@ -2584,21 +2967,20 @@
      "gap": null,
      "kind": "inside",
      "note": "Refrigerated plates or belts chill the packs."
+    },
+    {
+     "part": "double-belt freezer",
+     "job": "transports",
+     "fill": "conveyor-belt",
+     "gap": null,
+     "kind": "inside",
+     "note": "The belts carry food packs through Birdseye’s belt version."
     }
    ]
   },
   "plastics-polyethylene": {
    "job": "forms the body",
-   "slots": [
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Ethylene",
-     "kind": "inside",
-     "note": "Key ingredient: chains of ethylene molecules."
-    }
-   ]
+   "slots": []
   },
   "gas-turbine-power-station": {
    "job": "makes electricity",
@@ -2612,12 +2994,12 @@
      "note": null
     },
     {
-     "part": "natural gas",
+     "part": null,
      "job": "stores chemical energy",
-     "fill": "oil-wells",
+     "fill": "natural-gas",
      "gap": null,
      "kind": "inside",
-     "note": "Oil wells stand in: natural gas has no card."
+     "note": null
     },
     {
      "part": "combined cycle",
@@ -2634,6 +3016,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "heat-recovery boiler",
+     "job": "makes steam",
+     "fill": "boiler",
+     "gap": null,
+     "kind": "inside",
+     "note": "In later combined-cycle plants, exhaust from the gas turbine heats water for the steam turbine."
     }
    ]
   },
@@ -2645,12 +3035,15 @@
    "job": "makes payments",
    "slots": [
     {
-     "part": "chip",
+     "part": "magnetic stripe",
      "job": "stores data",
-     "fill": "microchips",
+     "fill": "magnetic-tape",
      "gap": null,
      "kind": "inside",
-     "note": "Added later (chip cards from the 1990s). The magnetic stripe (1960s) came first and has no card; Diners Club's 1950 card was printed cardboard."
+     "note": "Magnetic stripes were introduced after the first printed cards.",
+     "later": [
+      "microchips"
+     ]
     }
    ]
   },
@@ -2687,7 +3080,7 @@
      "fill": "centrifugal-pump",
      "gap": null,
      "kind": "inside",
-     "note": "Shared gap: the well pump."
+     "note": null
     }
    ]
   },
@@ -2848,14 +3241,6 @@
    "job": "forms the body",
    "slots": [
     {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Carbon fibre",
-     "kind": "inside",
-     "note": "Key ingredient."
-    },
-    {
      "part": "resin",
      "job": "is an ingredient",
      "fill": "bakelite",
@@ -2875,14 +3260,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": null,
-     "job": "controls flow",
-     "fill": null,
-     "gap": "Dripper",
-     "kind": "inside",
-     "note": "Key part: the zigzag emitter set into the tube."
     }
    ]
   },
@@ -2904,6 +3281,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "receiving paper",
+     "job": "takes the print",
+     "fill": "paper",
+     "gap": null,
+     "kind": "inside",
+     "note": "The receiving machine reproduces the page on a fresh sheet."
     }
    ]
   },
@@ -2917,28 +3302,12 @@
      "gap": null,
      "kind": "inside",
      "note": "The WHO drink has sodium and potassium salts."
-    },
-    {
-     "part": null,
-     "job": "supplies a nutrient",
-     "fill": null,
-     "gap": "Glucose",
-     "kind": "inside",
-     "note": "Key ingredient: sugar carries the salt in with it."
     }
    ]
   },
   "email": {
    "job": "communicates",
    "slots": [
-    {
-     "part": null,
-     "job": "computes",
-     "fill": "computer",
-     "gap": null,
-     "kind": "inside",
-     "note": "Stand-in for the time-shared computers that held the mailboxes."
-    },
     {
      "part": "network",
      "job": "communicates",
@@ -2959,22 +3328,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": "bitmap",
-     "job": "stores data",
-     "fill": "dram",
-     "gap": null,
-     "kind": "inside",
-     "note": "Every dot on the screen is a bit in memory."
-    },
-    {
-     "part": "screen",
-     "job": "shows the image",
-     "fill": "oscilloscope",
-     "gap": null,
-     "kind": "inside",
-     "note": "The cathode-ray tube card."
     }
    ]
   },
@@ -3033,14 +3386,6 @@
    "slots": [
     {
      "part": null,
-     "job": "measures",
-     "fill": null,
-     "gap": "Wheel-speed sensor",
-     "kind": "inside",
-     "note": "Key part: a toothed ring passing a magnetic pickup."
-    },
-    {
-     "part": null,
      "job": "computes",
      "fill": "microchips",
      "gap": null,
@@ -3081,12 +3426,15 @@
      "note": null
     },
     {
-     "part": null,
+     "part": "rechargeable pack",
      "job": "stores electricity",
-     "fill": "lithium-ion-battery",
+     "fill": "storage-battery",
      "gap": null,
      "kind": "inside",
-     "note": "Added later: the DynaTAC ran on nickel-cadmium, which has no card."
+     "note": "Early handsets used rechargeable nickel-cadmium packs. Later handsets use lithium-ion cells.",
+     "later": [
+      "lithium-ion-battery"
+     ]
     },
     {
      "part": null,
@@ -3110,14 +3458,6 @@
    "job": "communicates",
    "slots": [
     {
-     "part": "routers",
-     "job": "computes",
-     "fill": "microchips",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
      "part": "lines",
      "job": "communicates",
      "fill": "telephone",
@@ -3131,10 +3471,18 @@
     {
      "part": null,
      "job": "communicates",
-     "fill": null,
-     "gap": "Packet switching",
+     "fill": "packet-switching",
+     "gap": null,
      "kind": "inside",
-     "note": "Key technique: messages chopped into labelled packets."
+     "note": null
+    },
+    {
+     "part": "gateways between networks",
+     "job": "communicates",
+     "fill": "network-router",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   },
@@ -3156,14 +3504,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": null,
-     "job": "stores electricity",
-     "fill": null,
-     "gap": "Floating gate",
-     "kind": "inside",
-     "note": "Key part: the sealed island that traps the charge."
     }
    ]
   },
@@ -3189,15 +3529,15 @@
      "fill": "internet",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Carries requests to the server and pages back to the browser."
     },
     {
-     "part": "servers and browsers",
-     "job": "computes",
-     "fill": "personal-computer",
+     "part": null,
+     "job": "links documents",
+     "fill": "hypertext",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Readers follow a reference from a passage to another document."
     }
    ]
   },
@@ -3284,14 +3624,6 @@
      "note": null
     },
     {
-     "part": null,
-     "job": "accelerates particles",
-     "fill": null,
-     "gap": "Accelerating grids",
-     "kind": "inside",
-     "note": "Key part: charged grids that fling the ions out."
-    },
-    {
      "part": "solar panels",
      "job": "makes electricity",
      "fill": "photovoltaic-cells",
@@ -3343,7 +3675,7 @@
     },
     {
      "part": null,
-     "job": "records media",
+     "job": "compresses data",
      "fill": "compressed-media",
      "gap": null,
      "kind": "inside",
@@ -3358,9 +3690,17 @@
      "note": null
     },
     {
-     "part": null,
-     "job": "computes",
-     "fill": "personal-computer",
+     "part": "voice input",
+     "job": "turns sound into current",
+     "fill": "microphone",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "voice output",
+     "job": "turns current into sound",
+     "fill": "loudspeaker",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -3403,12 +3743,12 @@
      "note": null
     },
     {
-     "part": "camera chip",
+     "part": "camera module",
      "job": "records media",
-     "fill": "ccd",
+     "fill": "digital-camera",
      "gap": null,
      "kind": "inside",
-     "note": "Phones use CMOS sensors; CCD is the image-sensor card."
+     "note": "The module contains the lens and image sensor. Sensor types are listed on Digital camera."
     },
     {
      "part": null,
@@ -3424,7 +3764,47 @@
      "fill": "accelerometer",
      "gap": null,
      "kind": "inside",
-     "note": "Shared gap: a microscopic weight on springs in a chip."
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "controls",
+     "fill": "operating-system",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "voice input",
+     "job": "turns sound into current",
+     "fill": "microphone",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "earpiece and speaker",
+     "job": "turns current into sound",
+     "fill": "loudspeaker",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "built-in storage",
+     "job": "stores data",
+     "fill": "flash-memory",
+     "gap": null,
+     "kind": "inside",
+     "note": "Flash keeps apps, photographs and other files when the phone is off."
+    },
+    {
+     "part": "working memory",
+     "job": "stores data",
+     "fill": "dram",
+     "gap": null,
+     "kind": "inside",
+     "note": "Running programs use working memory while the phone is on."
     }
    ]
   },
@@ -3453,7 +3833,7 @@
      "fill": "lithium-ion-battery",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Rechargeable lithium packs belong to later models."
     },
     {
      "part": null,
@@ -3461,7 +3841,7 @@
      "fill": "gyroscope",
      "gap": null,
      "kind": "inside",
-     "note": "Tiny vibrating chip gyroscopes; the Gyroscope card is the only one of its kind."
+     "note": "The 1989 Gyrosaucer used a mechanical gyroscope. Later models used chip sensors."
     },
     {
      "part": null,
@@ -3469,7 +3849,7 @@
      "fill": "microchips",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Shown for later camera quadcopters."
     },
     {
      "part": null,
@@ -3477,7 +3857,7 @@
      "fill": "digital-camera",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Shown for later camera quadcopters."
     },
     {
      "part": null,
@@ -3485,7 +3865,15 @@
      "fill": "accelerometer",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Shown for later camera quadcopters."
+    },
+    {
+     "part": "flight stabilisation",
+     "job": "controls",
+     "fill": "flight-control-software",
+     "gap": null,
+     "kind": "inside",
+     "note": "Shown for later camera quadcopters."
     }
    ]
   },
@@ -3493,35 +3881,18 @@
    "job": "computes",
    "slots": [
     {
-     "part": "graphics chips",
+     "part": "feedforward units",
      "job": "computes",
-     "fill": "microchips",
+     "fill": "perceptron",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Layered networks use a generalisation of the perceptron, with an activation that permits gradient training."
     }
    ]
   },
   "mrna-vaccines": {
    "job": "prevents disease",
-   "slots": [
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Messenger RNA",
-     "kind": "inside",
-     "note": "Key ingredient: the instructions for one virus protein."
-    },
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Lipid nanoparticles",
-     "kind": "inside",
-     "note": "The fat bubbles that carry the RNA into cells."
-    }
-   ]
+   "slots": []
   },
   "refrigerated-transport": {
    "job": "preserves food",
@@ -3629,6 +4000,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "cooling and condensing coils",
+     "job": "carries heat",
+     "fill": "heat-exchanger",
+     "gap": null,
+     "kind": "inside",
+     "note": "One coil absorbs heat from indoor air. The other releases it outside."
     }
    ]
   },
@@ -3650,6 +4029,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "water inlet",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": "Automatic washers open the inlet valves to fill the tub."
     }
    ]
   },
@@ -3677,14 +4064,6 @@
   "drywall": {
    "job": "forms the body",
    "slots": [
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Gypsum plaster",
-     "kind": "inside",
-     "note": "key part, no card"
-    },
     {
      "part": "facing sheets",
      "job": "is an ingredient",
@@ -3720,14 +4099,6 @@
    "job": "treats illness",
    "slots": [
     {
-     "part": "anticoagulant",
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Sodium citrate",
-     "kind": "inside",
-     "note": "key part, no card: stops clotting by taking up calcium"
-    },
-    {
      "part": "cold store",
      "job": "preserves food",
      "fill": "refrigerators",
@@ -3746,7 +4117,7 @@
      "fill": "turbofan-jet-engine",
      "gap": null,
      "kind": "inside",
-     "note": "added later: the first (V-1) used a pulsejet; the Jet engine key-part gap on Jet planes is the same part"
+     "note": "Turbofan engines were adopted later."
     },
     {
      "part": null,
@@ -3929,16 +4300,7 @@
   },
   "spandex": {
    "job": "forms the body",
-   "slots": [
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Polyurethane",
-     "kind": "inside",
-     "note": "key part, no card"
-    }
-   ]
+   "slots": []
   },
   "aluminium-drink-can": {
    "job": "holds the contents",
@@ -3955,16 +4317,7 @@
   },
   "high-yield-dwarf-wheat-and-rice": {
    "job": "grows food",
-   "slots": [
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Dwarfing genes",
-     "kind": "inside",
-     "note": "key part, no card: bred in from Japanese wheat and Taiwanese rice"
-    }
-   ]
+   "slots": []
   },
   "beta-blockers": {
    "job": "treats illness",
@@ -3991,19 +4344,11 @@
     },
     {
      "part": null,
-     "job": "amplifies a signal",
-     "fill": null,
-     "gap": "Electron multiplier",
-     "kind": "inside",
-     "note": "key part, no card (microchannel plate); photomultiplier tubes share it"
-    },
-    {
-     "part": null,
      "job": "makes light",
      "fill": "phosphor",
      "gap": null,
      "kind": "inside",
-     "note": "same gap as Oscilloscope's key part"
+     "note": null
     }
    ]
   },
@@ -4063,10 +4408,13 @@
     {
      "part": "game circuits",
      "job": "computes",
-     "fill": "integrated-circuits",
+     "fill": "transistor",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "The first home console used discrete transistors to generate the moving spots. Later consoles put game logic on chips.",
+     "later": [
+      "integrated-circuits"
+     ]
     },
     {
      "part": "family TV",
@@ -4087,15 +4435,7 @@
      "fill": "accelerometer",
      "gap": null,
      "kind": "inside",
-     "note": "shared: Airbag, Smartphone (tilt sensor), Quadcopter drone, Intercontinental ballistic missile guidance"
-    },
-    {
-     "part": "gas generator",
-     "job": "explodes",
-     "fill": null,
-     "gap": "Sodium azide",
-     "kind": "inside",
-     "note": "key part, no card"
+     "note": null
     },
     {
      "part": "bag",
@@ -4132,7 +4472,10 @@
      "fill": "ccd",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "The 1975 prototype used a CCD. Later cameras also used active-pixel CMOS sensors.",
+     "later": [
+      "cmos-camera-chip"
+     ]
     },
     {
      "part": null,
@@ -4143,12 +4486,15 @@
      "note": null
     },
     {
-     "part": "memory card",
+     "part": "image storage",
      "job": "stores data",
-     "fill": "flash-memory",
+     "fill": "magnetic-tape",
      "gap": null,
      "kind": "inside",
-     "note": "added later: the 1975 prototype recorded to cassette tape"
+     "note": "The 1975 prototype recorded each picture on a cassette. Later cameras stored pictures on flash cards.",
+     "later": [
+      "flash-memory"
+     ]
     }
    ]
   },
@@ -4188,23 +4534,35 @@
      "note": "later models"
     },
     {
-     "part": "screen",
+     "part": "display",
      "job": "shows the image",
-     "fill": "oscilloscope",
+     "fill": "television-in-the-home",
      "gap": null,
      "kind": "inside",
-     "note": "the board's cathode-ray display card",
+     "note": "The 1977 Apple II could use a home television with an RF adapter. Later personal computers also used flat-panel monitors.",
      "later": [
       "lcd"
      ]
     },
     {
-     "part": "disk",
+     "part": "file storage",
      "job": "stores data",
-     "fill": "hard-disk-drive",
+     "fill": "magnetic-tape",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "A 1977 Apple II could save programs on cassette. Later PCs offered hard disks and solid-state drives.",
+     "later": [
+      "hard-disk-drive",
+      "flash-memory"
+     ]
+    },
+    {
+     "part": "system software",
+     "job": "controls",
+     "fill": "operating-system",
+     "gap": null,
+     "kind": "inside",
+     "note": "On disk-equipped personal computers, the operating system manages files and loads programs."
     }
    ]
   },
@@ -4212,12 +4570,15 @@
    "job": "records media",
    "slots": [
     {
-     "part": "cassette",
-     "job": "records media",
-     "fill": null,
-     "gap": "Magnetic tape",
+     "part": "music storage",
+     "job": "stores data",
+     "fill": "magnetic-tape",
+     "gap": null,
      "kind": "inside",
-     "note": "shared: Portable music player, Video tape recorder, and magnetic stripes on Credit card and ATM cards"
+     "note": "Cassette players read music from tape. Later digital players read files from flash memory.",
+     "later": [
+      "flash-memory"
+     ]
     },
     {
      "part": null,
@@ -4252,12 +4613,12 @@
      "note": null
     },
     {
-     "part": null,
-     "job": "stores data",
-     "fill": "flash-memory",
+     "part": "audio decoder",
+     "job": "computes",
+     "fill": "compressed-media",
      "gap": null,
      "kind": "inside",
-     "note": "later players"
+     "note": "Added in later digital players. The decoder reconstructs audio from the compressed file."
     }
    ]
   },
@@ -4295,6 +4656,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "recorded data",
+     "job": "protects",
+     "fill": "error-correcting-codes",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   },
@@ -4316,14 +4685,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": null,
-     "job": "protects",
-     "fill": null,
-     "gap": "Radar-absorbent coating",
-     "kind": "inside",
-     "note": "key part, no card"
     }
    ]
   },
@@ -4345,14 +4706,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": null,
-     "job": "forms the body",
-     "fill": null,
-     "gap": "Photopolymer resin",
-     "kind": "inside",
-     "note": "key part, no card"
     }
    ]
   },
@@ -4415,12 +4768,12 @@
    ]
   },
   "compressed-media": {
-   "job": "records media",
+   "job": "compresses data",
    "slots": [
     {
      "part": null,
-     "job": "computes",
-     "fill": "microchips",
+     "job": "compresses data",
+     "fill": "data-compression",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -4498,6 +4851,22 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "wheel motors",
+     "job": "provides power",
+     "fill": "electric-motors",
+     "gap": null,
+     "kind": "inside",
+     "note": "Sojourner had a drive motor for each of its six wheels."
+    },
+    {
+     "part": "backup cells",
+     "job": "stores electricity",
+     "fill": "lithium-battery",
+     "gap": null,
+     "kind": "inside",
+     "note": "Sojourner carried nonrechargeable lithium cells for use when its solar panels supplied too little power."
     }
    ]
   },
@@ -4535,6 +4904,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "traction inverter",
+     "job": "controls the current",
+     "fill": "power-inverter",
+     "gap": null,
+     "kind": "inside",
+     "note": "The inverter supplies AC to the traction motor from the battery."
     }
    ]
   },
@@ -4542,28 +4919,28 @@
    "job": "communicates",
    "slots": [
     {
-     "part": "crawlers",
-     "job": "communicates",
-     "fill": "internet",
+     "part": "linked pages",
+     "job": "links documents",
+     "fill": "world-wide-web",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "The crawler follows links between pages when building its index."
     },
     {
-     "part": "servers",
+     "part": "query interpretation",
      "job": "computes",
-     "fill": "microchips",
+     "fill": "transformer-neural-network",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "Added in 2019. A search engine can use surrounding words to interpret a query before ranking pages."
     },
     {
-     "part": "index",
+     "part": "index vocabulary",
      "job": "stores data",
-     "fill": "hard-disk-drive",
+     "fill": "hash-table",
      "gap": null,
      "kind": "inside",
-     "note": null
+     "note": "The 1998 search engine used an in-memory hash table to look up words in its lexicon."
     }
    ]
   },
@@ -4596,7 +4973,7 @@
    "job": "makes payments",
    "slots": [
     {
-     "part": "basic phone",
+     "part": "payment instructions",
      "job": "communicates",
      "fill": "mobile-phone",
      "gap": null,
@@ -4631,6 +5008,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "command interpretation",
+     "job": "computes",
+     "fill": "transformer-neural-network",
+     "gap": null,
+     "kind": "inside",
+     "note": "Added in 2021 for alarms and timers. After speech recognition, the model works out which timer the speaker means."
     }
    ]
   },
@@ -4644,14 +5029,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": null,
-     "job": "steers",
-     "fill": null,
-     "gap": "Grid fins",
-     "kind": "inside",
-     "note": "key part, no card"
     }
    ]
   },
@@ -4667,34 +5044,26 @@
      "note": null
     },
     {
-     "part": "flat dish",
-     "job": "radiates waves",
-     "fill": null,
-     "gap": "Phased-array antenna",
-     "kind": "inside",
-     "note": "key part, no card: steers its beam electronically"
-    },
-    {
      "part": "ground stations",
      "job": "communicates",
      "fill": "internet",
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "user-terminal antenna",
+     "job": "radiates waves",
+     "fill": "radio-antennas",
+     "gap": null,
+     "kind": "inside",
+     "note": "The antenna on the ground tracks satellites as they pass overhead."
     }
    ]
   },
   "hydroelectric-power-station": {
    "job": "makes electricity",
    "slots": [
-    {
-     "part": "dam and reservoir",
-     "job": "holds the contents",
-     "fill": null,
-     "gap": "Dam",
-     "kind": "inside",
-     "note": "Key part with no card (rule 16 exception)."
-    },
     {
      "part": "water turbine",
      "job": "turns flow into rotation",
@@ -4768,6 +5137,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "binary-cycle exchanger",
+     "job": "carries heat",
+     "fill": "heat-exchanger",
+     "gap": null,
+     "kind": "inside",
+     "note": "Added later in binary plants. Hot geothermal water heats a separate working fluid across a wall."
     }
    ]
   },
@@ -4818,16 +5195,7 @@
   },
   "hybrid-corn": {
    "job": "grows food",
-   "slots": [
-    {
-     "part": "parent lines",
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Inbred lines",
-     "kind": "inside",
-     "note": "Key part with no card."
-    }
-   ]
+   "slots": []
   },
   "fibreglass": {
    "job": "insulates",
@@ -4876,6 +5244,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "indoor and outdoor coils",
+     "job": "carries heat",
+     "fill": "heat-exchanger",
+     "gap": null,
+     "kind": "inside",
+     "note": "The refrigerant takes in heat at one coil and gives it up at the other."
     }
    ]
   },
@@ -4902,16 +5278,7 @@
   },
   "cataract-lens-implant": {
    "job": "bends light",
-   "slots": [
-    {
-     "part": null,
-     "job": "bends light",
-     "fill": null,
-     "gap": "Acrylic plastic",
-     "kind": "inside",
-     "note": "Key part with no card: Ridley's canopy plastic (PMMA)."
-    }
-   ]
+   "slots": []
   },
   "tunnel-boring-machine": {
    "job": "cuts",
@@ -4939,6 +5306,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "spoil belt",
+     "job": "transports",
+     "fill": "conveyor-belt",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   },
@@ -4946,12 +5321,12 @@
    "job": "carries current",
    "slots": [
     {
-     "part": "converter valves",
+     "part": "sending station",
      "job": "controls the current",
      "fill": "electronic-rectifier",
      "gap": null,
      "kind": "inside",
-     "note": "Stand-in: the 1954 link used mercury-arc valves, the only rectifier card is the vacuum diode."
+     "note": "Converts alternating current to direct current for transmission."
     },
     {
      "part": null,
@@ -4968,20 +5343,20 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "receiving station",
+     "job": "controls the current",
+     "fill": "power-inverter",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   },
   "container-shipping": {
    "job": "transports",
    "slots": [
-    {
-     "part": "standard steel boxes",
-     "job": "holds the contents",
-     "fill": null,
-     "gap": "Shipping container",
-     "kind": "inside",
-     "note": "Key part with no card."
-    },
     {
      "part": "dockside cranes",
      "job": "transports",
@@ -5033,14 +5408,6 @@
    "job": "transports",
    "slots": [
     {
-     "part": "cargo and boil-off fuel",
-     "job": "stores chemical energy",
-     "fill": null,
-     "gap": "Natural gas",
-     "kind": "inside",
-     "note": "Key part with no card."
-    },
-    {
      "part": "insulated tanks",
      "job": "insulates",
      "fill": "dewar-flask",
@@ -5055,6 +5422,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "engine fuel",
+     "job": "stores chemical energy",
+     "fill": "natural-gas",
+     "gap": null,
+     "kind": "inside",
+     "note": "Boil-off gas from the cargo can fuel the ship."
     }
    ]
   },
@@ -5067,7 +5442,7 @@
      "fill": "jet-engine",
      "gap": null,
      "kind": "inside",
-     "note": "Existing key-part gap from Jet planes."
+     "note": null
     },
     {
      "part": "fan",
@@ -5143,10 +5518,10 @@
     {
      "part": "screw",
      "job": "forms the body",
-     "fill": null,
-     "gap": "Titanium",
+     "fill": "titanium",
+     "gap": null,
      "kind": "inside",
-     "note": "Key part with no card."
+     "note": null
     },
     {
      "part": "false tooth",
@@ -5226,16 +5601,7 @@
   },
   "artemisinin-malaria-drug": {
    "job": "treats illness",
-   "slots": [
-    {
-     "part": null,
-     "job": "is an ingredient",
-     "fill": null,
-     "gap": "Sweet wormwood",
-     "kind": "inside",
-     "note": "Key part with no card: the herb it is extracted from."
-    }
-   ]
+   "slots": []
   },
   "plastic-bottle": {
    "job": "holds the contents",
@@ -5243,10 +5609,10 @@
     {
      "part": null,
      "job": "forms the body",
-     "fill": null,
-     "gap": "PET plastic",
+     "fill": "polyester-pet",
+     "gap": null,
      "kind": "inside",
-     "note": "Key part with no card (a polyester, not Polyethylene)."
+     "note": null
     }
    ]
   },
@@ -5281,42 +5647,15 @@
   },
   "public-key-encryption": {
    "job": "protects",
-   "slots": [
-    {
-     "part": null,
-     "job": "computes",
-     "fill": "computer",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    }
-   ]
+   "slots": []
   },
   "spreadsheet": {
    "job": "computes",
-   "slots": [
-    {
-     "part": null,
-     "job": "computes",
-     "fill": "personal-computer",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    }
-   ]
+   "slots": []
   },
   "pcr-dna-copying": {
    "job": "builds molecules",
-   "slots": [
-    {
-     "part": "heat-proof enzyme",
-     "job": "builds molecules",
-     "fill": null,
-     "gap": "DNA polymerase",
-     "kind": "inside",
-     "note": "Key part with no card; Taq polymerase came in 1988."
-    }
-   ]
+   "slots": []
   },
   "insecticide-treated-bed-nets": {
    "job": "protects",
@@ -5328,14 +5667,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": "permethrin coating",
-     "job": "protects",
-     "fill": null,
-     "gap": "Insecticide",
-     "kind": "inside",
-     "note": "Key part with no card."
     }
    ]
   },
@@ -5373,7 +5704,7 @@
    "slots": [
     {
      "part": null,
-     "job": "records media",
+     "job": "compresses data",
      "fill": "compressed-media",
      "gap": null,
      "kind": "inside",
@@ -5396,14 +5727,6 @@
      "part": "website",
      "job": "communicates",
      "fill": "world-wide-web",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": "servers",
-     "job": "stores data",
-     "fill": "hard-disk-drive",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -5494,6 +5817,22 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "internal network",
+     "job": "communicates",
+     "fill": "network-router",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "server working memory",
+     "job": "stores data",
+     "fill": "dram",
+     "gap": null,
+     "kind": "inside",
+     "note": "The processors keep running programs and their active data in RAM."
     }
    ]
   },
@@ -5518,21 +5857,20 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "traction inverter",
+     "job": "controls the current",
+     "fill": "power-inverter",
+     "gap": null,
+     "kind": "inside",
+     "note": "In cars with AC traction motors, the inverter converts the battery’s direct current to alternating current."
     }
    ]
   },
   "crispr-gene-editing": {
    "job": "modifies organisms",
-   "slots": [
-    {
-     "part": "guide-carrying enzyme",
-     "job": "cuts",
-     "fill": null,
-     "gap": "Cas9",
-     "kind": "inside",
-     "note": "Key part with no card."
-    }
-   ]
+   "slots": []
   },
   "self-driving-cars": {
    "job": "transports",
@@ -5568,10 +5906,219 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": "road cameras",
+     "job": "records media",
+     "fill": "digital-camera",
+     "gap": null,
+     "kind": "inside",
+     "note": "Cameras capture road markings, traffic lights and other road users."
     }
    ]
   },
-  "large-language-models": {
+  "monoclonal-antibodies": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "ivermectin": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "computer-aided-design": {
+   "job": "draws pictures",
+   "slots": []
+  },
+  "relational-database": {
+   "job": "stores data",
+   "slots": [
+    {
+     "part": "hash index",
+     "job": "stores data",
+     "fill": "hash-table",
+     "gap": null,
+     "kind": "inside",
+     "note": "Some database engines use hash indexes to find rows matching an exact key. Other indexes use trees."
+    }
+   ]
+  },
+  "neodymium-magnet": {
+   "job": "makes a magnetic field",
+   "slots": [
+    {
+     "part": "neodymium",
+     "job": "is an ingredient",
+     "fill": "praseodymium-and-neodymium",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "dna-fingerprinting": {
+   "job": "identifies people",
+   "slots": [
+    {
+     "part": "gel",
+     "job": "separates mixtures",
+     "fill": "electrophoresis",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "medical-abortion-pill": {
+   "job": "regulates the body",
+   "slots": []
+  },
+  "digital-cellular-network-2g": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "phones",
+     "job": "communicates",
+     "fill": "mobile-phone",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "smartphone"
+     ]
+    },
+    {
+     "part": "speech coding",
+     "job": "compresses data",
+     "fill": "compressed-media",
+     "gap": null,
+     "kind": "inside",
+     "note": "GSM compressed speech from launch. The linked card illustrates the shared technique."
+    },
+    {
+     "part": "SIM card",
+     "job": "stores data",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "internet gateway",
+     "job": "communicates",
+     "fill": "network-router",
+     "gap": null,
+     "kind": "inside",
+     "note": "In later packet-data services, a gateway routes data between the mobile network and the internet."
+    },
+    {
+     "part": "base-station antennas",
+     "job": "radiates waves",
+     "fill": "radio-antennas",
+     "gap": null,
+     "kind": "inside",
+     "note": "The antenna at the base station carries the radio link to phones in its cell."
+    }
+   ]
+  },
+  "qr-code": {
+   "job": "stores data",
+   "slots": [
+    {
+     "part": "encoded data",
+     "job": "protects",
+     "fill": "error-correcting-codes",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electronic-stability-control": {
+   "job": "holds direction",
+   "slots": [
+    {
+     "part": "brakes",
+     "job": "slows motion",
+     "fill": "anti-lock-brakes",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "yaw sensor",
+     "job": "measures",
+     "fill": "gyroscope",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "sideways sensor",
+     "job": "measures",
+     "fill": "accelerometer",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "mems-motion-sensors"
+     ]
+    },
+    {
+     "part": null,
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "graphics-processor-gpu": {
+   "job": "computes",
+   "slots": [
+    {
+     "part": "arithmetic units",
+     "job": "computes",
+     "fill": "integrated-circuits",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electric-bicycle-2000s": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": null,
+     "job": "transports",
+     "fill": "bicycle",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "provides power",
+     "fill": "electric-motors",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "stores electricity",
+     "fill": "storage-battery",
+     "gap": null,
+     "kind": "inside",
+     "note": "Rechargeable packs supply the motor. Lithium-ion packs became widespread in later models.",
+     "later": [
+      "lithium-ion-battery"
+     ]
+    }
+   ]
+  },
+  "machine-translation": {
    "job": "writes",
    "slots": [
     {
@@ -5580,47 +6127,2330 @@
      "fill": "deep-learning",
      "gap": null,
      "kind": "inside",
+     "note": "Added in the 2016 system. LSTM networks encoded the input sentence and generated the translation. By 2020, a Transformer encoder read the source sentence in a deployed translation service.",
+     "later": [
+      "transformer-neural-network"
+     ]
+    }
+   ]
+  },
+  "direct-oral-anticoagulants": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "solar-farm": {
+   "job": "makes electricity",
+   "slots": [
+    {
+     "part": "panels",
+     "job": "makes electricity",
+     "fill": "photovoltaic-cells",
+     "gap": null,
+     "kind": "inside",
      "note": null
     },
     {
-     "part": "servers",
-     "job": "computes",
-     "fill": "cloud-data-centres",
+     "part": "sun-tracking mounts",
+     "job": "provides power",
+     "fill": "electric-motors",
+     "gap": null,
+     "kind": "inside",
+     "note": "Motorised trackers turn the panels at sites that follow the sun. Fixed-tilt sites have stationary mounts."
+    },
+    {
+     "part": null,
+     "job": "controls the current",
+     "fill": "power-inverter",
      "gap": null,
      "kind": "inside",
      "note": null
     }
    ]
+  },
+  "cancer-immunotherapy": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "antibody",
+     "job": "is an ingredient",
+     "fill": "monoclonal-antibodies",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "hepatitis-c-cure": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "short-video-feed-apps": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "video playback",
+     "job": "communicates",
+     "fill": "streaming-video",
+     "gap": null,
+     "kind": "inside",
+     "note": "Delivers the chosen clip while it is being watched."
+    },
+    {
+     "part": "recommendations",
+     "job": "computes",
+     "fill": "deep-learning",
+     "gap": null,
+     "kind": "inside",
+     "note": "Scores candidate clips using a viewer’s previous watches and skips."
+    }
+   ]
+  },
+  "ai-image-generation": {
+   "job": "draws pictures",
+   "slots": [
+    {
+     "part": "denoiser",
+     "job": "computes",
+     "fill": "deep-learning",
+     "gap": null,
+     "kind": "inside",
+     "note": "Estimates the noise to remove at each step using the text prompt. In 2024, a diffusion Transformer served as the denoiser in a later image generator.",
+     "later": [
+      "transformer-neural-network"
+     ]
+    }
+   ]
+  },
+  "polar-fleece": {
+   "job": "insulates",
+   "slots": [
+    {
+     "part": "polyester",
+     "job": "is an ingredient",
+     "fill": "polyester-pet",
+     "gap": null,
+     "kind": "inside",
+     "note": "Since 1993 often spun from recycled drinks bottles (plastic-bottle)"
+    }
+   ]
+  },
+  "semiconductor-laser": {
+   "job": "makes light",
+   "slots": [
+    {
+     "part": "crystal",
+     "job": "makes light",
+     "fill": "gallium",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "anti-rejection-drugs": {
+   "job": "regulates the body",
+   "slots": []
+  },
+  "digital-synthesizer-and-midi": {
+   "job": "records media",
+   "slots": [
+    {
+     "part": "keyboard",
+     "job": "takes input",
+     "fill": "keys",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "coronary-stent": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "mesh",
+     "job": "bears the load",
+     "fill": "stainless-steel",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "proton-pump-inhibitors": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "unicode-text-encoding": {
+   "job": "stores data",
+   "slots": []
+  },
+  "text-messaging-sms": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "message delivery",
+     "job": "communicates",
+     "fill": "digital-cellular-network-2g",
+     "gap": null,
+     "kind": "inside",
+     "note": "SMS travels through the carrier’s messaging service. Internet chat and later phone apps send messages through an internet connection.",
+     "later": [
+      "internet"
+     ]
+    }
+   ]
+  },
+  "online-banking": {
+   "job": "makes payments",
+   "slots": [
+    {
+     "part": "bank's website",
+     "job": "communicates",
+     "fill": "world-wide-web",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "secure connection",
+     "job": "protects",
+     "fill": "public-key-encryption",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "cmos-camera-chip": {
+   "job": "records media",
+   "slots": [
+    {
+     "part": "amplifier in each pixel",
+     "job": "amplifies a signal",
+     "fill": "transistor",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "read-out circuits",
+     "job": "computes",
+     "fill": "integrated-circuits",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "photosensitive silicon",
+     "job": "forms the body",
+     "fill": "silicon",
+     "gap": null,
+     "kind": "inside",
+     "note": "The pixel array and readout electronics share a silicon substrate."
+    }
+   ]
+  },
+  "podcasting": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "sound files",
+     "job": "compresses data",
+     "fill": "compressed-media",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "web feed",
+     "job": "communicates",
+     "fill": "world-wide-web",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "hpv-vaccine": {
+   "job": "prevents disease",
+   "slots": []
+  },
+  "prenatal-dna-blood-test": {
+   "job": "diagnoses",
+   "slots": [
+    {
+     "part": null,
+     "job": "reads DNA",
+     "fill": "dna-sequencing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "sglt2-inhibitors": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "viral-vector-vaccines": {
+   "job": "prevents disease",
+   "slots": []
+  },
+  "home-blood-glucose-meter": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": null,
+     "job": "makes light",
+     "fill": "light-emitting-diodes",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "light sensor",
+     "job": "turns light into current",
+     "fill": "photocell",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "geographic-information-system": {
+   "job": "computes",
+   "slots": []
+  },
+  "computer-generated-imagery": {
+   "job": "draws pictures",
+   "slots": []
+  },
+  "local-area-network-ethernet": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "shared cable",
+     "job": "carries current",
+     "fill": "insulated-wire",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "desktop-publishing": {
+   "job": "prints",
+   "slots": [
+    {
+     "part": "on-screen page",
+     "job": "takes input",
+     "fill": "graphical-user-interface",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "prints",
+     "fill": "laser-printers",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "rolling-suitcase": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "two corner wheels",
+     "job": "rolls",
+     "fill": "wheel-and-axle",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "mems-motion-sensors": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "weight and springs",
+     "job": "forms the body",
+     "fill": "silicon",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "comb fingers",
+     "job": "measures",
+     "fill": "leyden-jar",
+     "gap": null,
+     "kind": "inside",
+     "note": "The comb fingers are a capacitor; Leyden jar is the board's capacitor card."
+    },
+    {
+     "part": "readout circuits",
+     "job": "computes",
+     "fill": "integrated-circuits",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "contactless-card": {
+   "job": "makes payments",
+   "slots": [
+    {
+     "part": "chip",
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "coil around the edge",
+     "job": "carries current",
+     "fill": "insulated-wire",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "home-broadband-dsl-and-cable-modem": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "phone line",
+     "job": "communicates",
+     "fill": "telephone",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "cable-TV line",
+     "job": "carries current",
+     "fill": "insulated-wire",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "modem",
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "kinase-inhibitor-cancer-drugs": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "electronic-cigarette": {
+   "job": "sprays",
+   "slots": [
+    {
+     "part": null,
+     "job": "stores electricity",
+     "fill": "lithium-ion-battery",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "online-maps-and-navigation": {
+   "job": "finds direction",
+   "slots": [
+    {
+     "part": "satellite positioning",
+     "job": "finds direction",
+     "fill": "gps",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "communicates",
+     "fill": "internet",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "map layers",
+     "job": "computes",
+     "fill": "geographic-information-system",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "emoji": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "number codes",
+     "job": "stores data",
+     "fill": "unicode-text-encoding",
+     "gap": null,
+     "kind": "inside",
+     "note": "Docomo's 1999 set used its own codes; Unicode took emoji in 2010."
+    }
+   ]
+  },
+  "rocket-interceptor-system": {
+   "job": "protects",
+   "slots": [
+    {
+     "part": "radar",
+     "job": "measures",
+     "fill": "radar",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "smartwatch-and-fitness-tracker": {
+   "job": "monitors health continuously",
+   "slots": [
+    {
+     "part": "accelerometer chip",
+     "job": "measures",
+     "fill": "mems-motion-sensors",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "green lights",
+     "job": "makes light",
+     "fill": "light-emitting-diodes",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "light sensor",
+     "job": "turns light into current",
+     "fill": "photocell",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "link to the phone",
+     "job": "communicates",
+     "fill": "short-range-wireless-link",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "rechargeable cell",
+     "job": "stores electricity",
+     "fill": "lithium-ion-battery",
+     "gap": null,
+     "kind": "inside",
+     "note": "The cell powers the sensors, processor and radio between charges."
+    }
+   ]
+  },
+  "facial-recognition": {
+   "job": "identifies people",
+   "slots": [
+    {
+     "part": "face representation",
+     "job": "computes",
+     "fill": "deep-learning",
+     "gap": null,
+     "kind": "inside",
+     "note": "Converts the face image into a list of numbers for comparison."
+    },
+    {
+     "part": "camera",
+     "job": "records media",
+     "fill": "cmos-camera-chip",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "defibrillator": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "capacitor",
+     "job": "stores electricity",
+     "fill": "leyden-jar",
+     "gap": null,
+     "kind": "inside",
+     "note": "Lown's 1962 capacitor design; Beck's 1947 machine shocked straight from the mains through a transformer."
+    }
+   ]
+  },
+  "ace-inhibitors": {
+   "job": "treats illness",
+   "slots": []
+  },
+  "recombinant-protein-drugs": {
+   "job": "regulates the body",
+   "slots": []
+  },
+  "conjugate-vaccines": {
+   "job": "prevents disease",
+   "slots": []
+  },
+  "fly-by-wire-airliner": {
+   "job": "flies",
+   "slots": [
+    {
+     "part": "flight computers",
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "signal wires",
+     "job": "carries current",
+     "fill": "insulated-wire",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "holds direction",
+     "fill": "gyroscope",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "measures",
+     "fill": "accelerometer",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "hydraulic rams",
+     "job": "pushes",
+     "fill": "piston-and-cylinder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "wing and tail control surfaces",
+     "job": "steers",
+     "fill": "rudder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "controls",
+     "fill": "flight-control-software",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electronic-voting-machine": {
+   "job": "computes",
+   "slots": [
+    {
+     "part": "numbered keys",
+     "job": "takes input",
+     "fill": "keys",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "small screen",
+     "job": "shows the image",
+     "fill": "lcd",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "sealed memory",
+     "job": "stores data",
+     "fill": "flash-memory",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "encrypted results",
+     "job": "protects",
+     "fill": "public-key-encryption",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "rotavirus-vaccine": {
+   "job": "prevents disease",
+   "slots": []
+  },
+  "biometric-digital-id": {
+   "job": "identifies people",
+   "slots": [
+    {
+     "part": "iris and face cameras",
+     "job": "records media",
+     "fill": "cmos-camera-chip",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "communicates",
+     "fill": "internet",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "ride-hailing-apps": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "live map",
+     "job": "finds direction",
+     "fill": "online-maps-and-navigation",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "makes payments",
+     "fill": "credit-card",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "stroke-clot-retrieval": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "catheter",
+     "job": "treats illness",
+     "fill": "cardiac-catheter",
+     "gap": null,
+     "kind": "inside",
+     "note": "Label follows Balloon angioplasty."
+    },
+    {
+     "part": "stent retriever",
+     "job": "holds the contents",
+     "fill": "coronary-stent",
+     "gap": null,
+     "kind": "inside",
+     "note": "A stent on a wire, pulled back out instead of left in."
+    },
+    {
+     "part": "imaging",
+     "job": "makes x-rays",
+     "fill": "coolidge-tube",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "grid-battery-storage": {
+   "job": "stores electricity",
+   "slots": [
+    {
+     "part": "cells",
+     "job": "stores electricity",
+     "fill": "lithium-ion-battery",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "inverters",
+     "job": "controls the current",
+     "fill": "power-inverter",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "fpv-attack-drone": {
+   "job": "explodes",
+   "slots": [
+    {
+     "part": "aircraft",
+     "job": "flies",
+     "fill": "quadcopter-drone",
+     "gap": null,
+     "kind": "inside",
+     "note": "FPV names the view shown in video goggles: a live image of the actual surroundings."
+    }
+   ]
+  },
+  "transformer-neural-network": {
+   "job": "computes",
+   "slots": [
+    {
+     "part": "layered neural network",
+     "job": "computes",
+     "fill": "deep-learning",
+     "gap": null,
+     "kind": "inside",
+     "note": "Each layer combines attention with a feedforward network."
+    }
+   ]
+  },
+  "sleep-apnoea-mask": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "blower motor",
+     "job": "provides power",
+     "fill": "electric-motors",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "satellite-distress-location": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "distress beacon",
+     "job": "communicates",
+     "fill": "radio",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "orbiting relay",
+     "job": "communicates",
+     "fill": "communications-satellites",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "domain-name-system": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "name queries and replies",
+     "job": "communicates",
+     "fill": "internet",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electronic-toll-collection": {
+   "job": "makes payments",
+   "slots": [
+    {
+     "part": "roadside tag reader",
+     "job": "communicates",
+     "fill": "radio",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "bone-density-scanner": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "X-ray source",
+     "job": "makes x-rays",
+     "fill": "coolidge-tube",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "newborn-hearing-screen": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "probe speaker",
+     "job": "turns current into sound",
+     "fill": "loudspeaker",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "probe microphone",
+     "job": "takes input",
+     "fill": "microphone",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "aortic-stent-graft": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "woven graft",
+     "job": "forms the body",
+     "fill": "polyester-pet",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "expanding support",
+     "job": "bears the load",
+     "fill": "stainless-steel",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "high-pressure-food-preservation": {
+   "job": "preserves food",
+   "slots": [
+    {
+     "part": "pressure intensifier",
+     "job": "pushes",
+     "fill": "piston-and-cylinder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "automatic-milking": {
+   "job": "prepares food",
+   "slots": [
+    {
+     "part": "cup-positioning arm",
+     "job": "controls",
+     "fill": "robots",
+     "gap": null,
+     "kind": "inside",
+     "note": "Sensors guide the arm as it fits a cup to each teat."
+    },
+    {
+     "part": "vacuum pump",
+     "job": "makes a vacuum",
+     "fill": "air-pump",
+     "gap": null,
+     "kind": "inside",
+     "note": "Supplies the suction that draws milk through the cups, as in earlier milking machines."
+    }
+   ]
+  },
+  "suction-wound-dressing": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "suction pump",
+     "job": "controls flow",
+     "fill": "air-pump",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "retinal-optical-tomography": {
+   "job": "diagnoses",
+   "slots": [
+    {
+     "part": "optical path comparison",
+     "job": "measures",
+     "fill": "interferometer",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "scanning mirror",
+     "job": "reflects light",
+     "fill": "mirror",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "optical-recycling-sorter": {
+   "job": "separates mixtures",
+   "slots": [
+    {
+     "part": "compressed air supply",
+     "job": "provides power",
+     "fill": "air-pump",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "air jet valve",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "sorting belt",
+     "job": "transports",
+     "fill": "conveyor-belt",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "micromirror-projector": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "hinged pixel mirrors",
+     "job": "reflects light",
+     "fill": "mirror",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "projection lamp",
+     "job": "makes light",
+     "fill": "electric-light",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "projection lens",
+     "job": "bends light",
+     "fill": "achromatic-lens",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "mirror control chip",
+     "job": "controls",
+     "fill": "integrated-circuits",
+     "gap": null,
+     "kind": "inside",
+     "note": "Memory cells beneath the mirrors set which electrode attracts each mirror."
+    }
+   ]
+  },
+  "deep-ocean-tsunami-buoy": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "buoy transmitter",
+     "job": "communicates",
+     "fill": "radio",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "content-delivery-network": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "request routing",
+     "job": "controls",
+     "fill": "domain-name-system",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "web requests and responses",
+     "job": "communicates",
+     "fill": "world-wide-web",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "clear-aligner-treatment": {
+   "job": "treats illness",
+   "slots": [
+    {
+     "part": "planned tooth positions",
+     "job": "computes",
+     "fill": "computer-aided-design",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "successive dental models",
+     "job": "forms the body",
+     "fill": "3d-printing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "aircraft-position-broadcast": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "onboard position receiver",
+     "job": "measures",
+     "fill": "gps",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "position transmitter",
+     "job": "communicates",
+     "fill": "radio",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "song-fingerprinting": {
+   "job": "computes",
+   "slots": [
+    {
+     "part": "fingerprint index",
+     "job": "stores data",
+     "fill": "hash-table",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "parcel-collection-locker": {
+   "job": "holds the contents",
+   "slots": [
+    {
+     "part": "electrically released latch",
+     "job": "controls",
+     "fill": "electromagnets",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "compartment selection",
+     "job": "controls",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "automatic-collision-braking": {
+   "job": "protects",
+   "slots": [
+    {
+     "part": "forward range and closing speed",
+     "job": "measures",
+     "fill": "radar",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "brake controller",
+     "job": "controls",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "wide-area-satellite-navigation-correction": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "reference receivers",
+     "job": "measures",
+     "fill": "gps",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "correction broadcast",
+     "job": "communicates",
+     "fill": "communications-satellites",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "mobile-public-warning": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "broadcast cells",
+     "job": "communicates",
+     "fill": "digital-cellular-network-2g",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "lane-keeping-assist": {
+   "job": "steers",
+   "slots": [
+    {
+     "part": "lane-marking camera",
+     "job": "takes input",
+     "fill": "digital-camera",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "steering correction",
+     "job": "controls",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "household-water-purification-packet": {
+   "job": "cleans",
+   "slots": [
+    {
+     "part": "disinfection after clumping",
+     "job": "cleans",
+     "fill": "water-chlorination",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "regenerating-diesel-filter": {
+   "job": "cleans exhaust",
+   "slots": [
+    {
+     "part": "porous silicon carbide filter",
+     "job": "forms the body",
+     "fill": "carborundum",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "speech-to-text-dictation": {
+   "job": "writes",
+   "slots": [
+    {
+     "part": "speech input",
+     "job": "turns sound into current",
+     "fill": "microphone",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "later speech recogniser",
+     "job": "computes",
+     "fill": "deep-learning",
+     "gap": null,
+     "kind": "inside",
+     "note": "Used in later speech recognition systems, including Android in 2012."
+    }
+   ]
+  },
+  "centrifugal-pump": {
+   "job": "pumps water",
+   "slots": []
+  },
+  "jet-engine": {
+   "job": "provides thrust",
+   "slots": [
+    {
+     "part": "fuel injector",
+     "job": "sprays",
+     "fill": "fuel-injector",
+     "gap": null,
+     "kind": "inside",
+     "note": "The injector distributes fuel into the combustor."
+    },
+    {
+     "part": "jet fuel",
+     "job": "stores chemical energy",
+     "fill": "kerosene",
+     "gap": null,
+     "kind": "inside",
+     "note": "Kerosene-based fuels are used in commercial turbojets."
+    }
+   ]
+  },
+  "accelerometer": {
+   "job": "measures",
+   "slots": [
+    {
+     "part": "suspension spring",
+     "job": "stores energy",
+     "fill": "spring",
+     "gap": null,
+     "kind": "inside",
+     "note": "The suspended mass deflects the spring when the case accelerates."
+    }
+   ]
+  },
+  "tuning-fork": {
+   "job": "keeps time",
+   "slots": [
+    {
+     "part": "prongs and stem",
+     "job": "forms the body",
+     "fill": "steel",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "centrifugal-governor": {
+   "job": "regulates speed",
+   "slots": []
+  },
+  "hypertext": {
+   "job": "links documents",
+   "slots": []
+  },
+  "operating-system": {
+   "job": "controls",
+   "slots": [
+    {
+     "part": "directory-entry cache",
+     "job": "stores data",
+     "fill": "hash-table",
+     "gap": null,
+     "kind": "inside",
+     "note": "Later operating systems such as Linux use a hash table to look up recently accessed filenames."
+    }
+   ]
+  },
+  "perceptron": {
+   "job": "computes",
+   "slots": [
+    {
+     "part": "threshold unit",
+     "job": "computes",
+     "fill": "artificial-neuron",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "data-compression": {
+   "job": "compresses data",
+   "slots": []
+  },
+  "magnetic-tape": {
+   "job": "records media",
+   "slots": []
+  },
+  "power-inverter": {
+   "job": "controls the current",
+   "slots": [
+    {
+     "part": "power switches",
+     "job": "controls the current",
+     "fill": "transistor",
+     "gap": null,
+     "kind": "inside",
+     "note": "Later solid-state inverters switch current with power transistors."
+    }
+   ]
+  },
+  "natural-gas": {
+   "job": "stores chemical energy",
+   "slots": []
+  },
+  "network-router": {
+   "job": "communicates",
+   "slots": [
+    {
+     "part": "packet forwarding",
+     "job": "communicates",
+     "fill": "packet-switching",
+     "gap": null,
+     "kind": "inside",
+     "note": "The router reads each packet’s destination and selects the next network link."
+    }
+   ]
+  },
+  "heat-exchanger": {
+   "job": "carries heat",
+   "slots": [
+    {
+     "part": "tube wall",
+     "job": "carries heat",
+     "fill": "glass",
+     "gap": null,
+     "kind": "inside",
+     "note": "Glass separates the vapour and cooling water in the laboratory condenser. Many industrial exchangers use metal walls."
+    }
+   ]
+  },
+  "hash-table": {
+   "job": "stores data",
+   "slots": []
+  },
+  "conveyor-belt": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "early flexible belt",
+     "job": "forms the body",
+     "fill": "leather",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "end drums",
+     "job": "transmits rotation",
+     "fill": "wheel-and-axle",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "cathode-ray-display-tube": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "evacuated envelope",
+     "job": "holds the contents",
+     "fill": "glass",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "beam source",
+     "job": "emits electrons",
+     "fill": "electron-gun",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "screen coating",
+     "job": "makes light",
+     "fill": "phosphor",
+     "gap": null,
+     "kind": "inside",
+     "note": "The phosphor glows where the electron beam hits it."
+    }
+   ]
+  },
+  "miners-friend": {
+   "job": "pumps water",
+   "slots": [
+    {
+     "part": "steam",
+     "job": "makes steam",
+     "fill": "boiler",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "control",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "newcomen-steam-engine": {
+   "job": "provides power",
+   "slots": [
+    {
+     "part": "steam",
+     "job": "makes steam",
+     "fill": "boiler",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "power stroke",
+     "job": "pushes",
+     "fill": "piston-and-cylinder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "control",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "steam-engine": {
+   "job": "provides power",
+   "slots": [
+    {
+     "part": "steam",
+     "job": "makes steam",
+     "fill": "boiler",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "power stroke",
+     "job": "pushes",
+     "fill": "piston-and-cylinder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "control",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "improved-steam-engine": {
+   "job": "provides power",
+   "slots": [
+    {
+     "part": "steam",
+     "job": "makes steam",
+     "fill": "boiler",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "power stroke",
+     "job": "pushes",
+     "fill": "piston-and-cylinder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "control",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "rotary drive",
+     "job": "transmits rotation",
+     "fill": "gear-train",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "speed control",
+     "job": "regulates speed",
+     "fill": "centrifugal-governor",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "turbines": {
+   "job": "turns flow into rotation",
+   "slots": [
+    {
+     "part": "support",
+     "job": "reduces friction",
+     "fill": "ball-bearing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "regulates speed",
+     "fill": "centrifugal-governor",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "steam-turbine": {
+   "job": "provides power",
+   "slots": [
+    {
+     "part": "steam",
+     "job": "makes steam",
+     "fill": "boiler",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "rotor",
+     "job": "turns flow into rotation",
+     "fill": "turbines",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "control",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "support",
+     "job": "reduces friction",
+     "fill": "ball-bearing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "regulates speed",
+     "fill": "centrifugal-governor",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "diesel-engine": {
+   "job": "provides power",
+   "slots": [
+    {
+     "part": "power stroke",
+     "job": "pushes",
+     "fill": "piston-and-cylinder",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "intake and exhaust",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "fuel",
+     "job": "stores chemical energy",
+     "fill": "kerosene",
+     "gap": null,
+     "kind": "inside",
+     "note": "Diesel's 1897 engine ran on kerosene."
+    },
+    {
+     "part": "injection",
+     "job": "controls flow",
+     "fill": "fuel-injector",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": null,
+     "job": "regulates speed",
+     "fill": "centrifugal-governor",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "liquid-fuel-rockets": {
+   "job": "provides thrust",
+   "slots": [
+    {
+     "part": "oxidizer",
+     "job": "supplies oxygen",
+     "fill": "liquid-oxygen",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "fuel",
+     "job": "stores chemical energy",
+     "fill": "gasoline",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "feed",
+     "job": "controls flow",
+     "fill": "valve",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "nozzle",
+     "job": "provides thrust",
+     "fill": "rocket-nozzle",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "glider-improved": {
+   "job": "flies",
+   "slots": [
+    {
+     "part": "lift",
+     "job": "provides lift",
+     "fill": "wing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "airplane": {
+   "job": "flies",
+   "slots": [
+    {
+     "part": "lift",
+     "job": "provides lift",
+     "fill": "wing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "engine",
+     "job": "provides power",
+     "fill": "four-stroke-engine",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "thrust",
+     "job": "provides thrust",
+     "fill": "screw-propeller",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "seaplanes": {
+   "job": "flies",
+   "slots": [
+    {
+     "part": "airframe",
+     "job": "flies",
+     "fill": "airplane",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "helicopter": {
+   "job": "flies",
+   "slots": [
+    {
+     "part": "rotor",
+     "job": "provides lift",
+     "fill": "wing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "engine",
+     "job": "provides power",
+     "fill": "four-stroke-engine",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "transmission",
+     "job": "transmits rotation",
+     "fill": "gear-train",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "jet-planes": {
+   "job": "flies",
+   "slots": [
+    {
+     "part": "lift",
+     "job": "provides lift",
+     "fill": "wing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "thrust",
+     "job": "provides thrust",
+     "fill": "jet-engine",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electromagnets": {
+   "job": "makes a magnetic field",
+   "slots": [
+    {
+     "part": "coil",
+     "job": "carries current",
+     "fill": "copper",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "insulated-wire"
+     ]
+    },
+    {
+     "part": "core",
+     "job": "makes a magnetic field",
+     "fill": "soft-iron-core",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electronic-rectifier": {
+   "job": "controls the current",
+   "slots": [
+    {
+     "part": "bulb",
+     "job": "emits electrons",
+     "fill": "electric-light",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "triode": {
+   "job": "controls the current",
+   "slots": [
+    {
+     "part": "tube",
+     "job": "controls the current",
+     "fill": "electronic-rectifier",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "transistor": {
+   "job": "controls the current",
+   "slots": [
+    {
+     "part": "semiconductor",
+     "job": "controls the current",
+     "fill": "germanium",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "leyden-jar": {
+   "job": "stores electricity",
+   "slots": [
+    {
+     "part": "jar",
+     "job": "insulates",
+     "fill": "glass",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electric-light": {
+   "job": "makes light",
+   "slots": [
+    {
+     "part": "bulb",
+     "job": "holds the contents",
+     "fill": "glass",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "makes light",
+     "fill": "tungsten-wire",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": []
+    }
+   ]
+  },
+  "transformer": {
+   "job": "changes voltage",
+   "slots": [
+    {
+     "part": "coils",
+     "job": "carries current",
+     "fill": "insulated-wire",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "core",
+     "job": "makes a magnetic field",
+     "fill": "soft-iron-core",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "radio-antennas": {
+   "job": "radiates waves",
+   "slots": [
+    {
+     "part": "",
+     "job": "stores electricity",
+     "fill": "electric-battery",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "oscilloscope": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "display",
+     "job": "shows the image",
+     "fill": "cathode-ray-display-tube",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "deflection",
+     "job": "makes a magnetic field",
+     "fill": "electromagnets",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "sonar": {
+   "job": "detects objects",
+   "slots": [
+    {
+     "part": "hydrophone",
+     "job": "turns sound into current",
+     "fill": "microphone",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "amplifies a signal",
+     "fill": "triode",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "microphone": {
+   "job": "turns sound into current",
+   "slots": []
+  },
+  "electronic-watch": {
+   "job": "keeps time",
+   "slots": [
+    {
+     "part": "display",
+     "job": "makes light",
+     "fill": "light-emitting-diodes",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "controls the current",
+     "fill": "transistor",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "integrated-circuits"
+     ]
+    },
+    {
+     "part": "",
+     "job": "stores electricity",
+     "fill": "dry-cell",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "lithium-battery"
+     ]
+    },
+    {
+     "part": "",
+     "job": "keeps time",
+     "fill": "tuning-fork",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "quartz-oscillator"
+     ]
+    }
+   ]
+  },
+  "paper": {
+   "job": "takes the print",
+   "slots": [
+    {
+     "part": "pulp",
+     "job": "is an ingredient",
+     "fill": "plant-fibre",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "printing-press": {
+   "job": "prints",
+   "slots": [
+    {
+     "part": "medium",
+     "job": "takes the print",
+     "fill": "paper",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "ink",
+     "job": "makes marks",
+     "fill": "ink",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "type",
+     "job": "makes marks",
+     "fill": "movable-type",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "fermentation": {
+   "job": "prepares food",
+   "slots": [
+    {
+     "part": "",
+     "job": "prepares food",
+     "fill": "yeast",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "gunpowder": {
+   "job": "explodes",
+   "slots": [
+    {
+     "part": "",
+     "job": "supplies oxygen",
+     "fill": "saltpeter",
+     "gap": null,
+     "kind": "inside",
+     "note": "Saltpeter is potassium nitrate."
+    },
+    {
+     "part": "sulfur",
+     "job": "stores chemical energy",
+     "fill": "sulfur",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "electric-motors": {
+   "job": "provides power",
+   "slots": [
+    {
+     "part": "field",
+     "job": "makes a magnetic field",
+     "fill": "electromagnets",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "windings",
+     "job": "carries current",
+     "fill": "copper",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "insulated-wire"
+     ]
+    },
+    {
+     "part": "bearings",
+     "job": "reduces friction",
+     "fill": "ball-bearing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "simple-electromagnet": {
+   "job": "makes a magnetic field",
+   "slots": [
+    {
+     "part": "coil",
+     "job": "carries current",
+     "fill": "copper",
+     "gap": null,
+     "kind": "inside",
+     "note": null,
+     "later": [
+      "insulated-wire"
+     ]
+    }
+   ]
+  },
+  "television-in-the-home": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "display",
+     "job": "shows the image",
+     "fill": "cathode-ray-display-tube",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "tuner",
+     "job": "amplifies a signal",
+     "fill": "superheterodyne-receiver",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "turns current into sound",
+     "fill": "loudspeaker",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "color-television": {
+   "job": "shows the image",
+   "slots": [
+    {
+     "part": "camera",
+     "job": "records media",
+     "fill": "iconoscope",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "display",
+     "job": "shows the image",
+     "fill": "cathode-ray-display-tube",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "phosphor",
+     "job": "makes light",
+     "fill": "europium",
+     "gap": null,
+     "kind": "inside",
+     "note": "Red phosphor, later."
+    }
+   ]
   }
  },
  "types": {
-  "barcode-scanner": "object",
-  "catalytic-converter": "object",
-  "ccd": "object",
-  "cochlear-implant": "object",
-  "computer-mouse": "object",
-  "dna-sequencing": "practice",
-  "dram": "object",
-  "hard-disk-drive": "object",
-  "hovercraft": "object",
-  "induction-cooktop": "object",
-  "inkjet-printer": "object",
-  "kevlar": "material",
-  "laser-rangefinder": "object",
-  "lcd": "object",
-  "microwave-oven": "object",
-  "mri": "object",
-  "reverse-osmosis": "object",
-  "smoke-detector": "object",
-  "superconducting-magnet": "object",
-  "thermal-camera": "object",
-  "touchscreen": "object",
-  "ultrasound-scanner": "object",
-  "video-tape-recorder": "object",
-  "ft-limestone-heat-battery": "object",
-  "ft-moire-swelling-band": "object",
-  "ft-nanotube-skyhook": "object",
-  "ft-greenhouse-pollinating-robot": "object",
+  "barcode-scanner": "assembly",
+  "catalytic-converter": "assembly",
+  "ccd": "assembly",
+  "cochlear-implant": "assembly",
+  "computer-mouse": "assembly",
+  "dna-sequencing": "assembly",
+  "dram": "assembly",
+  "hard-disk-drive": "assembly",
+  "hovercraft": "assembly",
+  "induction-cooktop": "assembly",
+  "inkjet-printer": "assembly",
+  "kevlar": "assembly",
+  "laser-rangefinder": "assembly",
+  "lcd": "assembly",
+  "microwave-oven": "assembly",
+  "mri": "assembly",
+  "reverse-osmosis": "assembly",
+  "smoke-detector": "assembly",
+  "superconducting-magnet": "assembly",
+  "thermal-camera": "assembly",
+  "touchscreen": "assembly",
+  "ultrasound-scanner": "assembly",
+  "video-tape-recorder": "assembly",
+  "ft-limestone-heat-battery": "assembly",
+  "ft-moire-swelling-band": "assembly",
+  "ft-nanotube-skyhook": "assembly",
+  "ft-greenhouse-pollinating-robot": "assembly",
   "adiabatic-heating-and-cooling": "phenomenon",
   "avalanche-breakdown": "phenomenon",
   "centrifugal-force": "phenomenon",
@@ -5639,7 +8469,6 @@
   "photodissociation": "phenomenon",
   "photophoresis": "phenomenon",
   "piezoresistive-effect": "phenomenon",
-  "radioluminescence": "phenomenon",
   "resonance-vibration": "phenomenon",
   "stroboscopic-effect": "phenomenon",
   "supercooling": "phenomenon",
@@ -5648,216 +8477,267 @@
   "total-internal-reflection": "phenomenon",
   "townsend-discharge": "phenomenon",
   "tyndall-effect": "phenomenon",
-  "flush-toilet": "object",
-  "refrigerated-transport": "practice",
-  "hydroelectric-power-station": "object",
-  "dishwasher": "object",
-  "electric-car": "object",
-  "tractor": "object",
-  "escalator": "object",
-  "vacuum-cleaner": "object",
-  "air-conditioning": "object",
-  "geothermal-power": "object",
-  "water-chlorination": "practice",
-  "washing-machine": "object",
-  "stainless-steel": "material",
-  "zipper": "object",
-  "tower-crane": "object",
-  "traffic-light": "object",
-  "sewage-treatment": "practice",
-  "drywall": "material",
-  "hybrid-corn": "material",
-  "frozen-food": "practice",
-  "prestressed-concrete": "material",
-  "fibreglass": "material",
-  "plastics-polyethylene": "material",
-  "blood-bank": "practice",
-  "heat-pump": "object",
-  "gas-turbine-power-station": "object",
-  "cruise-missile": "object",
-  "offshore-oil-platform": "object",
-  "defibrillator": "object",
-  "randomized-controlled-trial": "practice",
-  "disposable-diaper": "object",
-  "cataract-lens-implant": "object",
-  "credit-card": "practice",
-  "hearing-aid": "object",
-  "tunnel-boring-machine": "object",
-  "centre-pivot-irrigation": "object",
-  "radiotherapy": "practice",
-  "hvdc-power-lines": "object",
-  "nuclear-submarine": "object",
-  "transistor-radio": "object",
-  "container-shipping": "practice",
-  "disposable-syringe": "object",
-  "intercontinental-ballistic-missile": "object",
-  "wind-turbine": "object",
-  "flexible-endoscope": "object",
-  "spandex": "material",
-  "liquefied-natural-gas-tanker": "object",
-  "three-point-seat-belt": "object",
-  "aluminium-drink-can": "object",
-  "turbofan-jet-engine": "object",
-  "planetary-space-probes": "object",
-  "high-yield-dwarf-wheat-and-rice": "material",
-  "artificial-hip-joint-replacement": "object",
-  "carbon-fibre-composites": "material",
-  "beta-blockers": "material",
-  "high-speed-rail": "practice",
-  "drip-irrigation": "practice",
-  "night-vision-goggles": "object",
-  "dental-implant": "object",
-  "fax-machine": "object",
-  "mammography": "practice",
-  "atm-cash-machine": "object",
-  "oral-rehydration-therapy": "practice",
-  "precision-guided-bombs": "object",
-  "geographic-information-system": "practice",
-  "quartz-watch": "object",
-  "email": "practice",
-  "video-game-console": "object",
-  "artemisinin-malaria-drug": "material",
-  "graphical-user-interface": "practice",
-  "airbag": "object",
-  "plastic-bottle": "object",
-  "local-area-network-ethernet": "practice",
-  "pulse-oximeter": "object",
-  "digital-camera": "object",
-  "pet-scanner": "object",
-  "monoclonal-antibodies": "material",
-  "waterproof-breathable-fabric": "material",
-  "word-processor-software": "practice",
-  "personal-computer": "object",
-  "public-key-encryption": "practice",
-  "anti-lock-brakes": "object",
-  "portable-music-player": "object",
-  "spreadsheet": "practice",
-  "relational-database": "practice",
-  "hepatitis-b-vaccine": "material",
-  "home-blood-glucose-meter": "object",
-  "ivermectin": "material",
-  "polar-fleece": "material",
-  "ace-inhibitors": "material",
-  "compact-disc": "object",
-  "computer-aided-design": "practice",
-  "computer-generated-imagery": "practice",
-  "solar-farm": "object",
-  "semiconductor-laser": "object",
-  "recombinant-protein-drugs": "material",
-  "pcr-dna-copying": "practice",
-  "mobile-phone": "object",
-  "stealth-aircraft": "object",
-  "insecticide-treated-bed-nets": "object",
-  "internet": "practice",
-  "anti-rejection-drugs": "material",
-  "digital-synthesizer-and-midi": "object",
-  "neodymium-magnet": "material",
-  "active-matrix-lcd": "object",
-  "desktop-publishing": "practice",
-  "dna-fingerprinting": "practice",
-  "coronary-stent": "object",
-  "3d-printing": "object",
-  "statins": "material",
-  "flash-memory": "object",
-  "keyhole-surgery": "practice",
-  "antidepressants-ssris": "material",
-  "rolling-suitcase": "object",
-  "conjugate-vaccines": "material",
-  "rapid-test-strip": "object",
-  "medical-abortion-pill": "material",
-  "proton-pump-inhibitors": "material",
-  "fly-by-wire-airliner": "object",
-  "laser-eye-surgery": "practice",
-  "direct-to-home-satellite-tv": "practice",
-  "lithium-ion-battery": "object",
-  "world-wide-web": "practice",
-  "digital-cellular-network-2g": "practice",
-  "unicode-text-encoding": "practice",
-  "open-source-operating-system": "practice",
-  "compressed-media": "practice",
-  "mems-motion-sensors": "object",
-  "electric-bicycle-2000s": "object",
-  "text-messaging-sms": "practice",
-  "genetically-modified-crops": "material",
-  "online-shopping": "practice",
-  "qr-code": "practice",
-  "online-banking": "practice",
-  "military-drones": "object",
-  "electronic-stability-control": "object",
-  "home-broadband-dsl-and-cable-modem": "practice",
-  "secure-web-connection-ssl-tls": "practice",
-  "antiretroviral-hiv-therapy": "practice",
-  "white-led-lighting": "object",
-  "contactless-card": "object",
-  "universal-serial-port-usb": "object",
-  "electronic-voting-machine": "object",
-  "mars-rovers": "object",
-  "streaming-video": "practice",
-  "wi-fi": "practice",
-  "hybrid-car": "object",
-  "social-media": "practice",
-  "ion-thruster": "object",
-  "search-engine": "practice",
-  "fracking": "practice",
-  "cmos-camera-chip": "object",
-  "continuous-glucose-monitor-insulin-pump": "object",
-  "short-range-wireless-link": "practice",
-  "graphics-processor-gpu": "object",
-  "emoji": "practice",
-  "robotic-surgery": "practice",
-  "ready-to-use-therapeutic-food": "material",
-  "kinase-inhibitor-cancer-drugs": "material",
-  "smart-electricity-meter": "object",
-  "mobile-broadband-3g-data": "practice",
-  "online-encyclopedia-wiki": "practice",
-  "video-calling": "practice",
-  "electronic-cigarette": "object",
-  "podcasting": "practice",
-  "rotavirus-vaccine": "material",
-  "glp-1-drugs": "material",
-  "online-maps-and-navigation": "practice",
-  "distributed-version-control": "practice",
-  "cloud-data-centres": "practice",
-  "machine-translation": "practice",
-  "hpv-vaccine": "material",
-  "smartphone": "object",
-  "mobile-money": "practice",
-  "oled-display-2000s": "object",
-  "direct-oral-anticoagulants": "material",
-  "off-grid-solar-lighting": "object",
-  "grid-battery-storage": "object",
-  "quadcopter-drone": "object",
-  "cyberweapons": "practice",
-  "biometric-digital-id": "practice",
-  "ride-hailing-apps": "practice",
-  "voice-assistants": "practice",
-  "rocket-interceptor-system": "object",
-  "cancer-immunotherapy": "material",
-  "prenatal-dna-blood-test": "practice",
-  "crispr-gene-editing": "practice",
-  "deep-learning": "practice",
-  "sglt2-inhibitors": "material",
-  "software-containers": "practice",
-  "hepatitis-c-cure": "material",
-  "reusable-rocket-booster": "object",
-  "smartwatch-and-fitness-tracker": "object",
-  "stroke-clot-retrieval": "practice",
-  "short-video-feed-apps": "practice",
-  "end-to-end-encrypted-messaging": "practice",
-  "facial-recognition": "practice",
-  "viral-vector-vaccines": "material",
-  "self-driving-cars": "object",
-  "mrna-vaccines": "material",
-  "satellite-internet-constellations": "practice",
-  "large-language-models": "practice",
-  "ai-image-generation": "practice",
-  "fpv-attack-drone": "object",
-  "centrifugal-pump": "object",
-  "jet-engine": "object",
-  "phosphor": "material",
-  "accelerometer": "object",
+  "flush-toilet": "assembly",
+  "refrigerated-transport": "assembly",
+  "hydroelectric-power-station": "assembly",
+  "dishwasher": "assembly",
+  "electric-car": "assembly",
+  "tractor": "assembly",
+  "escalator": "assembly",
+  "vacuum-cleaner": "assembly",
+  "air-conditioning": "assembly",
+  "geothermal-power": "assembly",
+  "water-chlorination": "assembly",
+  "washing-machine": "assembly",
+  "stainless-steel": "assembly",
+  "zipper": "assembly",
+  "tower-crane": "assembly",
+  "traffic-light": "assembly",
+  "sewage-treatment": "assembly",
+  "drywall": "assembly",
+  "hybrid-corn": "assembly",
+  "frozen-food": "assembly",
+  "prestressed-concrete": "assembly",
+  "fibreglass": "assembly",
+  "plastics-polyethylene": "assembly",
+  "blood-bank": "assembly",
+  "heat-pump": "assembly",
+  "gas-turbine-power-station": "assembly",
+  "cruise-missile": "assembly",
+  "offshore-oil-platform": "assembly",
+  "defibrillator": "assembly",
+  "randomized-controlled-trial": "assembly",
+  "disposable-diaper": "assembly",
+  "cataract-lens-implant": "assembly",
+  "credit-card": "assembly",
+  "hearing-aid": "assembly",
+  "tunnel-boring-machine": "assembly",
+  "centre-pivot-irrigation": "assembly",
+  "radiotherapy": "assembly",
+  "hvdc-power-lines": "assembly",
+  "nuclear-submarine": "assembly",
+  "transistor-radio": "assembly",
+  "container-shipping": "assembly",
+  "disposable-syringe": "assembly",
+  "intercontinental-ballistic-missile": "assembly",
+  "wind-turbine": "assembly",
+  "flexible-endoscope": "assembly",
+  "spandex": "assembly",
+  "liquefied-natural-gas-tanker": "assembly",
+  "three-point-seat-belt": "assembly",
+  "aluminium-drink-can": "assembly",
+  "turbofan-jet-engine": "assembly",
+  "planetary-space-probes": "assembly",
+  "high-yield-dwarf-wheat-and-rice": "assembly",
+  "artificial-hip-joint-replacement": "assembly",
+  "carbon-fibre-composites": "assembly",
+  "beta-blockers": "assembly",
+  "high-speed-rail": "assembly",
+  "drip-irrigation": "assembly",
+  "night-vision-goggles": "assembly",
+  "dental-implant": "assembly",
+  "fax-machine": "assembly",
+  "mammography": "assembly",
+  "atm-cash-machine": "assembly",
+  "oral-rehydration-therapy": "assembly",
+  "precision-guided-bombs": "assembly",
+  "geographic-information-system": "assembly",
+  "quartz-watch": "assembly",
+  "email": "assembly",
+  "video-game-console": "assembly",
+  "artemisinin-malaria-drug": "assembly",
+  "graphical-user-interface": "assembly",
+  "airbag": "assembly",
+  "plastic-bottle": "assembly",
+  "local-area-network-ethernet": "assembly",
+  "pulse-oximeter": "assembly",
+  "digital-camera": "assembly",
+  "pet-scanner": "assembly",
+  "monoclonal-antibodies": "assembly",
+  "waterproof-breathable-fabric": "assembly",
+  "personal-computer": "assembly",
+  "public-key-encryption": "assembly",
+  "anti-lock-brakes": "assembly",
+  "portable-music-player": "assembly",
+  "spreadsheet": "assembly",
+  "relational-database": "assembly",
+  "hepatitis-b-vaccine": "assembly",
+  "home-blood-glucose-meter": "assembly",
+  "ivermectin": "assembly",
+  "polar-fleece": "assembly",
+  "ace-inhibitors": "assembly",
+  "compact-disc": "assembly",
+  "computer-aided-design": "assembly",
+  "computer-generated-imagery": "assembly",
+  "solar-farm": "assembly",
+  "semiconductor-laser": "assembly",
+  "recombinant-protein-drugs": "assembly",
+  "pcr-dna-copying": "assembly",
+  "mobile-phone": "assembly",
+  "stealth-aircraft": "assembly",
+  "insecticide-treated-bed-nets": "assembly",
+  "internet": "assembly",
+  "anti-rejection-drugs": "assembly",
+  "digital-synthesizer-and-midi": "assembly",
+  "neodymium-magnet": "assembly",
+  "desktop-publishing": "assembly",
+  "dna-fingerprinting": "assembly",
+  "coronary-stent": "assembly",
+  "3d-printing": "assembly",
+  "statins": "assembly",
+  "flash-memory": "assembly",
+  "keyhole-surgery": "assembly",
+  "antidepressants-ssris": "assembly",
+  "rolling-suitcase": "assembly",
+  "conjugate-vaccines": "assembly",
+  "rapid-test-strip": "assembly",
+  "medical-abortion-pill": "assembly",
+  "proton-pump-inhibitors": "assembly",
+  "fly-by-wire-airliner": "assembly",
+  "laser-eye-surgery": "assembly",
+  "lithium-ion-battery": "assembly",
+  "world-wide-web": "assembly",
+  "digital-cellular-network-2g": "assembly",
+  "unicode-text-encoding": "assembly",
+  "compressed-media": "assembly",
+  "mems-motion-sensors": "assembly",
+  "electric-bicycle-2000s": "assembly",
+  "text-messaging-sms": "assembly",
+  "genetically-modified-crops": "assembly",
+  "online-shopping": "assembly",
+  "qr-code": "assembly",
+  "online-banking": "assembly",
+  "military-drones": "assembly",
+  "electronic-stability-control": "assembly",
+  "home-broadband-dsl-and-cable-modem": "assembly",
+  "antiretroviral-hiv-therapy": "assembly",
+  "white-led-lighting": "assembly",
+  "contactless-card": "assembly",
+  "electronic-voting-machine": "assembly",
+  "mars-rovers": "assembly",
+  "streaming-video": "assembly",
+  "wi-fi": "assembly",
+  "hybrid-car": "assembly",
+  "social-media": "assembly",
+  "ion-thruster": "assembly",
+  "search-engine": "assembly",
+  "fracking": "assembly",
+  "cmos-camera-chip": "assembly",
+  "continuous-glucose-monitor-insulin-pump": "assembly",
+  "short-range-wireless-link": "assembly",
+  "graphics-processor-gpu": "assembly",
+  "emoji": "assembly",
+  "robotic-surgery": "assembly",
+  "kinase-inhibitor-cancer-drugs": "assembly",
+  "video-calling": "assembly",
+  "electronic-cigarette": "assembly",
+  "podcasting": "assembly",
+  "rotavirus-vaccine": "assembly",
+  "glp-1-drugs": "assembly",
+  "online-maps-and-navigation": "assembly",
+  "cloud-data-centres": "assembly",
+  "machine-translation": "assembly",
+  "hpv-vaccine": "assembly",
+  "smartphone": "assembly",
+  "mobile-money": "assembly",
+  "direct-oral-anticoagulants": "assembly",
+  "grid-battery-storage": "assembly",
+  "quadcopter-drone": "assembly",
+  "biometric-digital-id": "assembly",
+  "ride-hailing-apps": "assembly",
+  "voice-assistants": "assembly",
+  "rocket-interceptor-system": "assembly",
+  "cancer-immunotherapy": "assembly",
+  "prenatal-dna-blood-test": "assembly",
+  "crispr-gene-editing": "assembly",
+  "deep-learning": "assembly",
+  "sglt2-inhibitors": "assembly",
+  "hepatitis-c-cure": "assembly",
+  "reusable-rocket-booster": "assembly",
+  "smartwatch-and-fitness-tracker": "assembly",
+  "stroke-clot-retrieval": "assembly",
+  "short-video-feed-apps": "assembly",
+  "facial-recognition": "assembly",
+  "viral-vector-vaccines": "assembly",
+  "self-driving-cars": "assembly",
+  "mrna-vaccines": "assembly",
+  "satellite-internet-constellations": "assembly",
+  "transformer-neural-network": "assembly",
+  "ai-image-generation": "assembly",
+  "fpv-attack-drone": "assembly",
+  "sleep-apnoea-mask": "assembly",
+  "satellite-distress-location": "assembly",
+  "domain-name-system": "assembly",
+  "electronic-toll-collection": "assembly",
+  "bone-density-scanner": "assembly",
+  "newborn-hearing-screen": "assembly",
+  "aortic-stent-graft": "assembly",
+  "high-pressure-food-preservation": "assembly",
+  "automatic-milking": "assembly",
+  "suction-wound-dressing": "assembly",
+  "retinal-optical-tomography": "assembly",
+  "optical-recycling-sorter": "assembly",
+  "micromirror-projector": "assembly",
+  "deep-ocean-tsunami-buoy": "assembly",
+  "content-delivery-network": "assembly",
+  "clear-aligner-treatment": "assembly",
+  "aircraft-position-broadcast": "assembly",
+  "song-fingerprinting": "assembly",
+  "parcel-collection-locker": "assembly",
+  "automatic-collision-braking": "assembly",
+  "wide-area-satellite-navigation-correction": "assembly",
+  "mobile-public-warning": "assembly",
+  "lane-keeping-assist": "assembly",
+  "household-water-purification-packet": "assembly",
+  "regenerating-diesel-filter": "assembly",
+  "speech-to-text-dictation": "assembly",
+  "centrifugal-pump": "assembly",
+  "jet-engine": "assembly",
+  "phosphor": "assembly",
+  "accelerometer": "assembly",
   "boiling-points": "phenomenon",
-  "plants-need-water": "phenomenon"
+  "plants-need-water": "phenomenon",
+  "soft-iron-core": "assembly",
+  "fuel-injector": "assembly",
+  "rocket-nozzle": "assembly",
+  "tuning-fork": "assembly",
+  "movable-type": "assembly",
+  "saltpeter": "assembly",
+  "yeast": "assembly",
+  "plant-fibre": "assembly",
+  "centrifugal-governor": "assembly",
+  "antisepsis": "phenomenon",
+  "general-anaesthesia": "phenomenon",
+  "hydration": "phenomenon",
+  "antibody-specificity": "phenomenon",
+  "restriction-enzymes": "phenomenon",
+  "carbon-nanotubes": "phenomenon",
+  "packet-switching": "assembly",
+  "hypertext": "assembly",
+  "operating-system": "assembly",
+  "artificial-neuron": "assembly",
+  "perceptron": "assembly",
+  "data-compression": "assembly",
+  "enzyme-inhibition": "phenomenon",
+  "drug-receptors": "phenomenon",
+  "high-explosive": "assembly",
+  "polyester-pet": "assembly",
+  "magnetic-tape": "assembly",
+  "sodium-glucose-cotransport": "phenomenon",
+  "error-correcting-codes": "assembly",
+  "power-inverter": "assembly",
+  "haemoglobin-absorption": "phenomenon",
+  "multiplexing": "assembly",
+  "cryptographic-hash": "assembly",
+  "prime-numbers": "phenomenon",
+  "flight-control-software": "assembly",
+  "natural-gas": "assembly",
+  "network-router": "assembly",
+  "heat-exchanger": "assembly",
+  "hash-table": "assembly",
+  "conveyor-belt": "assembly",
+  "cathode-ray-display-tube": "assembly",
+  "titanium": "assembly"
  },
  "phenomena_add": {
   "barcode-scanner": [
@@ -5886,8 +8766,8 @@
   ],
   "computer-mouse": [
    {
-    "effect": "a rolling ball grips the surface instead of sliding",
-    "card": "rolling-friction"
+    "effect": "friction with the desk turns the tracking wheels as the mouse moves",
+    "card": "friction"
    }
   ],
   "dna-sequencing": [
@@ -5992,12 +8872,7 @@
     "card": "acoustics"
    }
   ],
-  "video-tape-recorder": [
-   {
-    "effect": "a magnetized spot stays magnetized",
-    "card": "magnetic-hysteresis"
-   }
-  ],
+  "video-tape-recorder": [],
   "ft-limestone-heat-battery": [
    {
     "effect": "heating limestone frees a gas that lime soaks back up",
@@ -6013,7 +8888,7 @@
   "ft-nanotube-skyhook": [
    {
     "effect": "rolled-up carbon sheets are stronger than steel and conduct like metal",
-    "gap": "Carbon nanotubes"
+    "card": "carbon-nanotubes"
    },
    {
     "effect": "the Earth's spin flings the counterweight outward and keeps the cable taut",
@@ -6048,12 +8923,6 @@
    {
     "effect": "one electron multiplies into an avalanche of charge",
     "card": "townsend-discharge"
-   }
-  ],
-  "improved-steam-engine": [
-   {
-    "effect": "spinning flings heavier things outward",
-    "card": "centrifugal-force"
    }
   ],
   "photocopying": [
@@ -6114,12 +8983,6 @@
     "card": "photodissociation"
    }
   ],
-  "oscilloscope": [
-   {
-    "effect": "a screen glows where the beam strikes it",
-    "card": "radioluminescence"
-   }
-  ],
   "electronic-watch": [
    {
     "effect": "a tuning fork rings at its own steady pitch",
@@ -6150,12 +9013,6 @@
     "card": "hydrostatics"
    }
   ],
-  "dishwasher": [
-   {
-    "effect": "reaction thrust",
-    "card": "conservation-momentum"
-   }
-  ],
   "vacuum-cleaner": [
    {
     "effect": "atmospheric pressure",
@@ -6165,13 +9022,7 @@
   "water-chlorination": [
    {
     "effect": "a chemical kills germs on contact",
-    "gap": "Antisepsis"
-   }
-  ],
-  "sewage-treatment": [
-   {
-    "effect": "bacteria feed on dissolved filth and clump into sludge",
-    "gap": "Bacterial decomposition"
+    "card": "antisepsis"
    }
   ],
   "frozen-food": [
@@ -6180,22 +9031,10 @@
     "card": "nucleation"
    }
   ],
-  "gas-turbine-power-station": [
-   {
-    "effect": "burns with oxygen from the air",
-    "card": "combustion-and-phlogiston-theory-refinement"
-   }
-  ],
   "randomized-controlled-trial": [
    {
-    "effect": "chance spreads hidden differences evenly between groups",
-    "gap": "Probability"
-   }
-  ],
-  "credit-card": [
-   {
-    "effect": "a magnetized spot stays magnetized",
-    "card": "magnetic-hysteresis"
+    "effect": "random allocation balances hidden differences on average",
+    "card": "probability"
    }
   ],
   "centre-pivot-irrigation": [
@@ -6230,10 +9069,6 @@
   ],
   "drip-irrigation": [
    {
-    "effect": "water squeezed through a long narrow channel loses its pressure to friction",
-    "gap": "Fluid friction"
-   },
-   {
     "effect": "plants need water",
     "card": "plants-need-water"
    }
@@ -6241,7 +9076,7 @@
   "oral-rehydration-therapy": [
    {
     "effect": "the gut pulls salt and sugar in together",
-    "gap": "Sodium-glucose co-transport"
+    "card": "sodium-glucose-cotransport"
    },
    {
     "effect": "small molecules seep through a membrane",
@@ -6251,7 +9086,7 @@
   "pulse-oximeter": [
    {
     "effect": "oxygen-rich blood lets more red light through than oxygen-poor blood",
-    "gap": "Haemoglobin colour"
+    "card": "haemoglobin-absorption"
    },
    {
     "effect": "each heartbeat swells the arteries",
@@ -6274,12 +9109,6 @@
     "card": "vaccination"
    }
   ],
-  "mobile-phone": [
-   {
-    "effect": "a radio signal fades with distance, so far-apart cells can reuse a frequency",
-    "gap": "Inverse-square law"
-   }
-  ],
   "flash-memory": [
    {
     "effect": "quantum tunnelling",
@@ -6293,14 +9122,10 @@
    },
    {
     "effect": "an antibody binds only its own target",
-    "gap": "Antibody specificity"
+    "card": "antibody-specificity"
    }
   ],
   "white-led-lighting": [
-   {
-    "effect": "a coating soaks up blue light and glows yellow",
-    "gap": "Fluorescence"
-   },
    {
     "effect": "blue and yellow light together look white",
     "card": "color-vision"
@@ -6340,7 +9165,11 @@
   ],
   "deep-learning": [
    {
-    "effect": "the slope of the error shows which way to nudge each setting",
+    "effect": "feedback from the output error guides the next training adjustment",
+    "card": "cybernetics"
+   },
+   {
+    "effect": "the chain rule traces how each weight affects the training error",
     "card": "calculus"
    }
   ],
@@ -6385,7 +9214,7 @@
   "drywall": [
    {
     "effect": "plaster sets hard as its crystals regrow with water",
-    "gap": "Hydration"
+    "card": "hydration"
    },
    {
     "effect": "water locked in the crystals boils off and soaks up the fire's heat",
@@ -6400,8 +9229,8 @@
   ],
   "blood-bank": [
    {
-    "effect": "the body attacks blood of the wrong type",
-    "card": "tissue-transplantation"
+    "card": "blood-types",
+    "effect": "incompatible blood groups can cause red cells to clump"
    }
   ],
   "disposable-diaper": [
@@ -6434,8 +9263,8 @@
   ],
   "beta-blockers": [
    {
-    "effect": "adrenaline speeds the heart by fitting receptors that a drug can block",
-    "card": "hormones"
+    "effect": "a drug occupies a receptor and blocks the usual signal",
+    "card": "drug-receptors"
    }
   ],
   "mammography": [
@@ -6476,10 +9305,6 @@
    {
     "effect": "sound is split into narrow bands of pitch",
     "card": "fourier-analysis"
-   },
-   {
-    "effect": "a quiet sound next to a louder one can't be heard",
-    "gap": "Auditory masking"
    }
   ],
   "hybrid-car": [
@@ -6488,10 +9313,16 @@
     "card": "electromagnetic-induction"
    }
   ],
+  "search-engine": [
+   {
+    "effect": "link ranking estimates how often a random surfer would visit each page",
+    "card": "probability"
+   }
+  ],
   "glp-1-drugs": [
    {
-    "effect": "a gut hormone tells the pancreas to release insulin and the brain that you are full",
-    "card": "hormones"
+    "effect": "a drug activates the receptor for a natural signal",
+    "card": "drug-receptors"
    }
   ],
   "hydroelectric-power-station": [
@@ -6502,31 +9333,15 @@
   ],
   "geothermal-power": [
    {
-    "effect": "the Earth's interior is hot",
-    "gap": "Earth's internal heat"
+    "effect": "radioactive decay supplies part of the heat underground",
+    "card": "radioactivity-and-earth"
    },
    {
     "effect": "hot water flashes into steam when its pressure drops",
     "card": "boiling-points"
    }
   ],
-  "stainless-steel": [
-   {
-    "effect": "chromium forms a thin oxide film that seals the metal and re-forms when scratched",
-    "gap": "Passivation"
-   }
-  ],
-  "hybrid-corn": [
-   {
-    "effect": "a cross between two inbred lines grows unusually vigorous",
-    "gap": "Hybrid vigour"
-   }
-  ],
   "heat-pump": [
-   {
-    "effect": "a liquid soaks up heat as it evaporates and gives it up as it condenses",
-    "card": "latent-heat"
-   },
    {
     "effect": "squeezing the vapour heats it",
     "card": "adiabatic-heating-and-cooling"
@@ -6550,12 +9365,6 @@
     "card": "conservation-momentum"
    }
   ],
-  "dental-implant": [
-   {
-    "effect": "bone grows right up against titanium and locks onto it",
-    "gap": "Osseointegration"
-   }
-  ],
   "artemisinin-malaria-drug": [
    {
     "effect": "a chemical kills the germ but not the patient",
@@ -6564,10 +9373,6 @@
   ],
   "pet-scanner": [
    {
-    "effect": "a positron meets an electron and both vanish into two gamma rays flying apart",
-    "gap": "Positron annihilation"
-   },
-   {
     "effect": "reconstruction from projections",
     "card": "fourier-analysis"
    }
@@ -6575,19 +9380,19 @@
   "public-key-encryption": [
    {
     "effect": "multiplying two primes is easy, but finding them from the product is not",
-    "gap": "Prime factorization"
+    "card": "prime-numbers"
    }
   ],
   "pcr-dna-copying": [
    {
     "effect": "heat parts DNA's two strands, and matching strands pair up again as it cools",
-    "gap": "DNA base pairing"
+    "card": "nucleic-acid-base-balance"
    }
   ],
   "statins": [
    {
     "effect": "a drug jams an enzyme so a body process slows",
-    "gap": "Enzyme inhibition"
+    "card": "enzyme-inhibition"
    }
   ],
   "antidepressants-ssris": [
@@ -6600,10 +9405,6 @@
    {
     "effect": "a reaction drives a current",
     "card": "laws-of-electrolysis"
-   },
-   {
-    "effect": "lithium ions slip in between the layers of a crystal and out again",
-    "gap": "Intercalation"
    }
   ],
   "genetically-modified-crops": [
@@ -6615,7 +9416,7 @@
   "antiretroviral-hiv-therapy": [
    {
     "effect": "a drug jams an enzyme so a body process slows",
-    "gap": "Enzyme inhibition"
+    "card": "enzyme-inhibition"
    },
    {
     "effect": "a chemical kills the germ but not the patient",
@@ -6631,11 +9432,341 @@
   "crispr-gene-editing": [
    {
     "effect": "the guide RNA pairs with the matching letters of DNA",
-    "gap": "DNA base pairing"
+    "card": "nucleic-acid-base-balance"
+   }
+  ],
+  "monoclonal-antibodies": [
+   {
+    "effect": "an antibody binds only its own target",
+    "card": "antibody-specificity"
+   }
+  ],
+  "ivermectin": [
+   {
+    "effect": "a chemical kills the germ but not the patient",
+    "card": "chemotherapy"
+   }
+  ],
+  "computer-aided-design": [
+   {
+    "effect": "each line and curve is stored as coordinates and equations",
+    "card": "analytic-geometry"
+   }
+  ],
+  "relational-database": [
+   {
+    "effect": "a query states in logic which rows are wanted",
+    "card": "symbolic-logic"
+   }
+  ],
+  "neodymium-magnet": [
+   {
+    "effect": "atoms are tiny magnets",
+    "card": "magnetic-moments"
    },
    {
-    "effect": "the cell repairs a cut in its DNA, disabling or rewriting the gene",
-    "gap": "DNA repair"
+    "effect": "it stays magnetized after the field is gone",
+    "card": "magnetic-hysteresis"
+   }
+  ],
+  "dna-fingerprinting": [
+   {
+    "effect": "an enzyme cuts DNA at set places",
+    "card": "restriction-enzymes"
+   }
+  ],
+  "medical-abortion-pill": [
+   {
+    "effect": "the womb lining needs progesterone to stay in place",
+    "card": "sex-hormones"
+   },
+   {
+    "effect": "a drug fits a cell's receptor without switching it on",
+    "card": "drug-receptors"
+   }
+  ],
+  "qr-code": [
+   {
+    "effect": "each black or white block stands for a binary digit",
+    "card": "binary-system"
+   }
+  ],
+  "machine-translation": [
+   {
+    "effect": "the most likely translation is picked from how often phrases matched before",
+    "card": "probability"
+   }
+  ],
+  "direct-oral-anticoagulants": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "hepatitis-c-cure": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "ai-image-generation": [
+   {
+    "card": "probability",
+    "effect": "generation starts with a random sample of noise"
+   }
+  ],
+  "semiconductor-laser": [
+   {
+    "effect": "excited atoms copy the light passing through",
+    "card": "stimulated-emission"
+   }
+  ],
+  "anti-rejection-drugs": [
+   {
+    "effect": "the body attacks tissue that isn't its own",
+    "card": "tissue-transplantation"
+   },
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "digital-synthesizer-and-midi": [
+   {
+    "effect": "one wave wobbles the pitch of another, making rich tones",
+    "card": "frequency-modulation"
+   }
+  ],
+  "proton-pump-inhibitors": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "unicode-text-encoding": [
+   {
+    "effect": "each character becomes a number stored in binary",
+    "card": "binary-system"
+   }
+  ],
+  "cmos-camera-chip": [
+   {
+    "effect": "photoelectric effect",
+    "card": "photoelectric-effect"
+   }
+  ],
+  "hpv-vaccine": [
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "sglt2-inhibitors": [
+   {
+    "effect": "the kidneys pull sugar back into the blood through pumps in their tubes",
+    "card": "sodium-glucose-cotransport"
+   }
+  ],
+  "viral-vector-vaccines": [
+   {
+    "effect": "a cell follows genes put into it",
+    "card": "virus-transduction"
+   },
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "home-blood-glucose-meter": [
+   {
+    "effect": "an enzyme breaks down sugar outside a living cell",
+    "card": "ferments-and-enzymes"
+   }
+  ],
+  "geographic-information-system": [
+   {
+    "effect": "coordinates align features across map layers",
+    "card": "analytic-geometry"
+   }
+  ],
+  "computer-generated-imagery": [
+   {
+    "effect": "solid shapes built from flat triangles are projected onto a flat picture",
+    "card": "geometry"
+   }
+  ],
+  "local-area-network-ethernet": [
+   {
+    "effect": "each machine waits a random instant, so a second clash is unlikely",
+    "card": "probability"
+   }
+  ],
+  "mems-motion-sensors": [
+   {
+    "effect": "a weight on springs lags behind when its case speeds up or tilts",
+    "card": "laws-motion"
+   }
+  ],
+  "contactless-card": [
+   {
+    "effect": "the reader's changing magnetic field drives a current in the card's coil",
+    "card": "electromagnetic-induction"
+   }
+  ],
+  "home-broadband-dsl-and-cable-modem": [
+   {
+    "effect": "a signal splits into separate frequencies",
+    "card": "fourier-analysis"
+   }
+  ],
+  "kinase-inhibitor-cancer-drugs": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   }
+  ],
+  "electronic-cigarette": [
+   {
+    "effect": "current heats a wire",
+    "card": "joule-heating"
+   },
+   {
+    "effect": "the wick draws the liquid up to the coil",
+    "card": "capillary-action"
+   }
+  ],
+  "smartwatch-and-fitness-tracker": [
+   {
+    "effect": "blood soaks up green light, so less comes back with each surge",
+    "card": "haemoglobin-absorption"
+   },
+   {
+    "effect": "each heartbeat swells the arteries",
+    "card": "blood-circulation"
+   }
+  ],
+  "facial-recognition": [
+   {
+    "effect": "faces are compared by how close they lie as points in a space of numbers",
+    "card": "geometry"
+   }
+  ],
+  "defibrillator": [
+   {
+    "effect": "muscles work by electrical impulses",
+    "card": "electrical-stimulation"
+   }
+  ],
+  "ace-inhibitors": [
+   {
+    "effect": "a drug jams an enzyme so a body process slows",
+    "card": "enzyme-inhibition"
+   },
+   {
+    "effect": "a hormone squeezes the blood vessels narrow",
+    "card": "hormones"
+   }
+  ],
+  "recombinant-protein-drugs": [
+   {
+    "effect": "hormones regulate the body",
+    "card": "hormones"
+   }
+  ],
+  "conjugate-vaccines": [
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "rotavirus-vaccine": [
+   {
+    "effect": "the body learns to fight a germ",
+    "card": "vaccination"
+   }
+  ],
+  "biometric-digital-id": [
+   {
+    "effect": "fingerprint ridge patterns distinguish people",
+    "card": "fingerprints"
+   }
+  ],
+  "satellite-distress-location": [
+   {
+    "effect": "the received beacon frequency changes as the satellite passes",
+    "card": "doppler-effect"
+   }
+  ],
+  "bone-density-scanner": [
+   {
+    "effect": "bone and soft tissue absorb X-rays differently",
+    "card": "x-rays"
+   }
+  ],
+  "optical-recycling-sorter": [
+   {
+    "effect": "the pattern of absorbed wavelengths distinguishes materials",
+    "card": "spectral-lines"
+   }
+  ],
+  "micromirror-projector": [
+   {
+    "effect": "electrostatic attraction tips each pixel mirror towards a charged electrode",
+    "card": "positive-negative-charge"
+   }
+  ],
+  "deep-ocean-tsunami-buoy": [
+   {
+    "effect": "a higher water column increases pressure on the seabed",
+    "card": "hydrostatics"
+   }
+  ],
+  "song-fingerprinting": [
+   {
+    "effect": "a sound can be resolved into frequencies",
+    "card": "fourier-analysis"
+   }
+  ],
+  "regenerating-diesel-filter": [
+   {
+    "effect": "burning the accumulated soot clears the filter",
+    "card": "combustion-and-phlogiston-theory-refinement"
+   }
+  ],
+  "speech-to-text-dictation": [
+   {
+    "effect": "competing word sequences are scored by likelihood",
+    "card": "probability"
+   }
+  ],
+  "centrifugal-pump": [
+   {
+    "card": "centrifugal-force",
+    "effect": "the rotating impeller drives liquid outwards"
+   }
+  ],
+  "jet-engine": [
+   {
+    "card": "conservation-momentum",
+    "effect": "accelerating exhaust backwards pushes the engine forwards"
+   }
+  ],
+  "centrifugal-governor": [
+   {
+    "card": "centrifugal-force",
+    "effect": "the spinning weights swing farther out as speed rises"
+   }
+  ],
+  "magnetic-tape": [
+   {
+    "effect": "a magnetised spot stays magnetised",
+    "card": "magnetic-hysteresis"
+   }
+  ],
+  "natural-gas": [
+   {
+    "card": "combustion-and-phlogiston-theory-refinement",
+    "effect": "burns with oxygen from the air"
    }
   ]
  },
@@ -6753,6 +9884,22 @@
    }
   },
   {
+   "card": "antiseptic-surgery",
+   "old": "Antisepsis",
+   "new": {
+    "effect": "a chemical kills germs on contact",
+    "card": "antisepsis"
+   }
+  },
+  {
+   "card": "chloroform",
+   "old": "General anesthesia",
+   "new": {
+    "effect": "an inhaled drug puts the patient beyond pain",
+    "card": "general-anaesthesia"
+   }
+  },
+  {
    "card": "distillation",
    "old": "Boiling points",
    "new": {
@@ -6769,19 +9916,66 @@
    }
   },
   {
+   "card": "nitrous-oxide",
+   "old": "General anesthesia",
+   "new": {
+    "effect": "an inhaled drug puts the patient beyond pain",
+    "card": "general-anaesthesia"
+   }
+  },
+  {
+   "card": "portland-cement",
+   "old": "Hydration",
+   "new": {
+    "effect": "sets hard by reacting with water",
+    "card": "hydration"
+   }
+  },
+  {
    "card": "pressure-cooker",
    "old": "Boiling points",
    "new": {
     "effect": "pressure raises water's boiling point",
     "card": "boiling-points"
    }
+  },
+  {
+   "card": "radioimmune-assay",
+   "old": "Antibody specificity",
+   "new": {
+    "effect": "an antibody binds only its own target",
+    "card": "antibody-specificity"
+   }
+  },
+  {
+   "card": "recombinant-dna",
+   "old": "Restriction enzymes",
+   "new": {
+    "effect": "an enzyme cuts DNA at set places",
+    "card": "restriction-enzymes"
+   }
   }
  ],
- "slot_fills": [
+ "phenomena_remove": [
   {
-   "card": "jet-planes",
-   "gap": "Jet engine",
-   "fill": "jet-engine"
+   "card": "dewar-flask",
+   "gap": "Vacuum insulation"
+  },
+  {
+   "card": "fluoridation",
+   "gap": "Fluoride and teeth"
+  },
+  {
+   "card": "tetraethyl-lead",
+   "gap": "Knock suppression"
+  },
+  {
+   "card": "vertebrate-clones",
+   "gap": "Nuclear transfer"
+  },
+  {
+   "card": "zone-refining",
+   "gap": "Impurity segregation"
   }
  ]
 }

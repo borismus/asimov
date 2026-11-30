@@ -8,7 +8,7 @@ Chronology of Science and Discovery) is missing them.
 Input: a JSON list of {id, name, year, how, note}. `how` is a rough hint at parts/effects; `note`
 is Boris's comment if any. Output: a JSON list, one object per input, in the same order:
 
-    {"id": ..., "title": ..., "year": 1977, "inventor": ..., "location": ..., "type": "object",
+    {"id": ..., "title": ..., "year": 1977, "inventor": ..., "location": ..., "type": "assembly",
      "description": ..., "draw": ..., "flag": ...}
 
 - **id**: keep the input id.
@@ -20,8 +20,8 @@ is Boris's comment if any. Output: a JSON list, one object per input, in the sam
 - **inventor**: the person(s) or organisation usually credited, short ("Martin Cooper, Motorola").
   Empty string if genuinely collective.
 - **location**: the country, as the deck writes it ("United States", "Japan", "England", "Kenya").
-- **type**: "object" (a device or machine), "material" (a substance or fibre), or "practice"
-  (a method, system or service, e.g. container shipping, email, randomized controlled trial).
+- **type**: "assembly" for inventions, including materials, methods, software and services.
+  Use "phenomenon" for a supporting card that describes an effect.
 - **description**: 2-3 sentences, about 35-60 words, in the deck's voice. First what it does for
   people, in plain words; then how it works physically, concretely, with the key mechanism.
   No jargon without a plain gloss, no hype, no "revolutionized". British-neutral spelling is fine

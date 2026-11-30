@@ -38,6 +38,24 @@ Rules 21-28 came from the phenomena calibration (the Phenomena calibration and E
 | 27 | Phenomena | phenomena | An environment counts when the invention works by it, not where it's used. | Radio ← the ionosphere reflects radio: Kennelly-heaviside layer; Sail ✗ Trade winds | Claude |
 | 28 | Phenomena | phenomena | No nameable effect, no link. "None" is a fine answer; a general law with nothing specific to say is left off, and so is a material's property (hard, insulating, clear). | Stagecoach ✗ Laws of motion; Ballpoint pen ✗ gravity; Metal stirrups: none; Bakelite, Carborundum: none | Claude |
 
+## Current board decisions (2026-11-23)
+
+The board has two card types. An assembly can be a device, material, method, or software system. A phenomenon describes an effect an invention uses. Rules 1–3 still determine which parts belong in each assembly. An assembly with no listed parts is a leaf.
+
+Boris retired rule 16’s exception for displaying a key part or effect without a card. Fill the row
+with an existing card, promote a reusable part or effect that matters beyond this invention, or omit
+the row. Three distinct uses still automatically earn a supporting card. Earlier examples of unfilled
+rows above record the original review.
+
+For software, rules 3, 5 and 23 apply one layer at a time. Social media uses the Web. Storing profiles
+and posts does not require a particular kind of database, so omit that link.
+The Web uses hypertext and the internet. The internet uses packet switching and the physical network.
+List software inside devices when it does a job there, and keep hardware in hybrids when it directly
+does the job, such as the GPS receiver in online navigation. Omit the computer and operating system merely hosting an app. A smartphone includes an operating
+system that controls the device. Omit the operating system from a spreadsheet's parts list.
+Describe cellular time slots and codes in the card text. The original shared-cable Ethernet
+had no central packet switch. A ride-hailing app's parts include its map; the driver supplies the car.
+
 ## Parts newer than the card (rule 14, settled)
 
 The Date check tab on the sheet went through the 52 slots whose filler was newer than its card.

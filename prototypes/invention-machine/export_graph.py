@@ -19,7 +19,6 @@ import pilot_data, batches  # the supporting cards (Boiler, Valve...) that aren'
 SUPPORT = {**pilot_data.NEW_CARDS, **batches.NEW_CARDS, **A['new_cards']}
 LINKS = {x['id']: x for f in sorted(glob.glob(f'{HERE}/link_out*.json')) for x in json.load(open(f))}
 
-TYPES = {'kevlar': 'material', 'dna-sequencing': 'practice'}
 # Where a new effect card states a gap invention's effect more directly than the card it was given
 # (rule 9: one card per effect, the one that states it most directly).
 BETTER = {
@@ -32,7 +31,9 @@ FUTURE_YEAR = 2030
 
 effects = {e['id']: e for e in V['effects'] if e['pick'] == 'keep'}
 new_cards, cards, types, add, replace, problems = {}, {}, {}, {}, [], []
-known = lambda i: i in ROWS or i in SUPPORT or i in new_cards or i in effects
+support_cards = json.load(open(f'{HERE}/support_cards.json'))
+support_ids = {c['id'] for c in support_cards}
+known = lambda i: i in ROWS or i in SUPPORT or i in support_ids or i in new_cards or i in effects
 
 # Inventions: the 1960-2020 gap ones, then the Future Technologies, numbered in the order kept.
 fts = sorted(V['future'], key=lambda c: c.get('decidedAt') or 0)
@@ -42,11 +43,11 @@ for n, c in enumerate(V['gap'] + fts):
     num = n - len(V['gap']) + 1
     desc = (f'Future Technology {num}. ' if fut else '') + (c.get('how') or '')
     new_cards[cid] = [c['name'], FUTURE_YEAR if fut else c['year'], desc, '', '']
-    types[cid] = TYPES.get(cid, 'object')
+    types[cid] = 'assembly'
     slots = []
     for p in c.get('parts', []):
         if not known(p['card']): problems.append(f'{cid}: part {p["card"]} not in the deck'); continue
-        slots.append({'part': p.get('t') or p['card'], 'job': p.get('job') or '', 'fill': p['card'], 'gap': None, 'kind': 'inside', 'note': None})
+        slots.append({'part': p.get('t') or p['card'], 'job': p.get('job') or '', 'fill': p['card'], 'gap': None, 'kind': 'inside', 'note': p.get('note')})
     cards[cid] = {'job': c['job'], 'slots': slots}
     fx = c.get('effects') or ([{'effect': c['effect'], 'card': c.get('effectCard')}] if c.get('effect') else [])
     if cid in BETTER: fx = [{'effect': BETTER[cid][0], 'card': BETTER[cid][1]}]
@@ -83,50 +84,125 @@ for cid, links in add.items():
             l['gap'] = effects[l.pop('card')]['title']
 replace = [r for r in replace if r['new']['card'] in new_cards]
 
-# Real inventions Boris kept on the artifact's Missing tab: their card text (cardtext_all.json),
-# parts and effects (parts_all.json), and the supporting cards they earn under rule 16
-# (support_cards.json), which fill the matching gaps wherever they appear.
-MK, MP, MS = (f'{HERE}/{f}' for f in ('cardtext_all.json', 'parts_all.json', 'support_cards.json'))
-n_missing = 0
-if os.path.exists(MK) and os.path.exists(MP):
-    sup = json.load(open(MS)) if os.path.exists(MS) else []
-    gnorm = lambda s: {'phosphor screen': 'phosphor'}.get(s.lower().strip().rstrip('s'), s.lower().strip().rstrip('s'))
-    gapcard = {s['gap']: s['id'] for s in sup}
-    for c in json.load(open(MK)) + sup:
-        new_cards[c['id']] = [c['title'], c['year'], c['description'], c.get('inventor', ''), c.get('location', '')]
-        types[c['id']] = c['type'] if c['type'] in ('object', 'material', 'practice', 'phenomenon') else 'object'
-    for cid, d in json.load(open(MP)).items():
-        n_missing += 1
-        slots = []
-        for s in d.get('slots', []):
-            fill, g = s.get('fill'), s.get('gap')
-            if not fill and g and gnorm(g) in gapcard: fill, g = gapcard[gnorm(g)], None
-            slot = {'part': s.get('part'), 'job': s.get('job') or '', 'fill': fill, 'gap': g, 'kind': 'inside', 'note': s.get('note')}
-            if s.get('later'): slot['later'] = s['later']
+# Card text can be ready while Boris is still reviewing the card. Apply the same
+# decision to root cards, fillers, later alternatives and effects.
+review = json.load(open(f'{HERE}/review/newcards.json'))
+parts = json.load(open(f'{HERE}/parts_all.json'))
+kept = {cid for cid, row in review.items() if row['status'] == 'kept'}
+real_cards = json.load(open(f'{HERE}/cardtext_all.json'))
+pending = {c['id'] for c in real_cards} - kept
+for c in [c for c in real_cards if c['id'] in kept] + support_cards:
+    cid = c['id']
+    new_cards[cid] = [c['title'], c['year'], c['description'], c['inventor'], c['location']]
+    types[cid] = c['type']
+
+def board_slot(slot):
+    return {'part': slot.get('part'), 'job': slot['job'], 'fill': slot['fill'], 'gap': None,
+            'kind': 'inside', 'note': slot.get('note'),
+            **({'later': later} if (later := [i for i in slot.get('later', []) if i not in pending]) else {})}
+
+def add_assembly(cid, assembly):
+    cards[cid] = {'job': assembly['job'], 'slots': [
+        board_slot(s) for s in assembly['slots'] if s['fill'] not in pending
+    ]}
+    links = [p for p in assembly.get('phen', []) if p['card'] not in pending]
+    if links:
+        add.setdefault(cid, []).extend(links)
+
+for cid, assembly in parts.items():
+    if cid in kept:
+        add_assembly(cid, assembly)
+for c in support_cards:
+    if 'assembly' in c:
+        add_assembly(c['id'], c['assembly'])
+
+# The older recorder now has a card for its recording medium. Its magnetism
+# belongs on that medium. Both cards are additions to the canonical deck.
+cards['video-tape-recorder']['slots'].append(board_slot({'job': 'records media', 'fill': 'magnetic-tape'}))
+add['video-tape-recorder'] = [p for p in add['video-tape-recorder'] if p.get('card') != 'magnetic-hysteresis']
+
+# Apply the agreed changes to the reviewed board as an overlay, keeping the
+# original lists available when NO_ADDITIONS=1.
+base_fills = {
+    'Jet engine': 'jet-engine', 'Soft iron core': 'soft-iron-core', 'Fuel injector': 'fuel-injector',
+    'Combustion chamber and nozzle': 'rocket-nozzle', 'Centrifugal governor': 'centrifugal-governor',
+    'Tuning fork': 'tuning-fork', 'Movable type': 'movable-type', 'Saltpeter': 'saltpeter',
+    'Yeast': 'yeast', 'Plant fiber': 'plant-fibre', 'Phosphor screen': 'phosphor',
+}
+retired_parts = {
+    'Receiving vessel', 'Rocking beam', 'Separate condenser', 'Weight-shift control', 'Wing warping',
+    'Floats', 'Tail rotor', 'Metal plate', 'Control grid', 'Contact wires', 'Metal foil', 'Carbon filament',
+    'Coherer', 'Quartz transducer', 'Carbon granules',
+}
+governor_users = {'turbines', 'steam-turbine', 'diesel-engine'}
+for cid, original in A['cards'].items():
+    if not any(s['gap'] for s in original['slots']) and cid not in governor_users:
+        continue
+    slots = []
+    for slot in original['slots']:
+        if not slot['gap']:
             slots.append(slot)
-        cards[cid] = {'job': d['job'], 'slots': slots}
-        links = []
-        for p in d.get('phen', []):
-            if p.get('card'): links.append({'effect': p['effect'], 'card': p['card']})
-            elif p.get('gap') and gnorm(p['gap']) in gapcard: links.append({'effect': p['effect'], 'card': gapcard[gnorm(p['gap'])]})
-            elif p.get('gap'): links.append({'effect': p['effect'], 'gap': p['gap']})
-        if links: add.setdefault(cid, []).extend(links)
-    # Board cards whose effect gap a new supporting card now fills (rule 16).
-    for cid, plist in A.get('phenomena', {}).items():
-        for l in plist:
-            if not l.get('card') and l.get('gap') and gnorm(l['gap']) in gapcard:
-                replace.append({'card': cid, 'old': l['gap'], 'new': {'effect': l['effect'], 'card': gapcard[gnorm(l['gap'])]}})
-print(f'{n_missing} missing inventions, {len(json.load(open(MS))) if os.path.exists(MS) else 0} supporting cards')
+            continue
+        fill = base_fills.get(slot['gap'])
+        if fill:
+            new = dict(slot, fill=fill, gap=None)
+            if fill == 'rocket-nozzle':
+                new.update(part='nozzle', job='provides thrust')
+            slots.append(new)
+        elif slot['gap'] not in retired_parts:
+            slots.append(slot)
+        elif slot.get('later'):
+            # The carbon filament gap goes away. Tungsten wire still belongs to the lamp.
+            first, *later = slot['later']
+            slots.append(dict(slot, fill=first, gap=None, later=later))
+    if cid in governor_users:
+        slots.append(board_slot({'job': 'regulates speed', 'fill': 'centrifugal-governor'}))
+    cards[cid] = dict(original, slots=slots)
 
-# Parts on board cards that a supporting card now fills, by Boris's say-so (he wants Asimov cards' own
-# text left alone; this only names the filler of a part already listed as a gap).
-SLOT_FILLS = [{'card': 'jet-planes', 'gap': 'Jet engine', 'fill': 'jet-engine'}]  # Boris, 2026-11-22
+# These components take current from the containing device. Remove the old
+# source slot after filling gaps so the electromagnet retains its soft iron core.
+for cid in ('electric-motors', 'electromagnets', 'simple-electromagnet'):
+    original = cards.get(cid, A['cards'][cid])
+    cards[cid] = dict(original, slots=[s for s in original['slots'] if s['fill'] != 'electric-battery'])
 
-out = {'new_cards': new_cards, 'cards': cards, 'types': types, 'phenomena_add': add, 'phenomena_replace': replace,
-       'slot_fills': [f for f in SLOT_FILLS if f['fill'] in new_cards]}
-json.dump(out, open(f'{REPO}/prototypes/assembly-cards/additions.json', 'w'), indent=1, ensure_ascii=False)
-print(f"{len(cards)} inventions ({len(V['gap'])} gap, {len(fts)} future), {len(used)} effect cards used of {len(effects)}, "
-      f"{sum(len(v) for v in add.values())} links added, {len(replace)} replaced")
-unused = sorted(set(effects) - used)
-print(f'{len(unused)} effects with no board card that works by them yet (left off the board)')
-for p in problems: print('  !', p)
+# The Braun display tube is a shared subassembly. The oscilloscope's deflection
+# coils sit outside the glass and drive the display, so keep them on the instrument.
+for cid in ('television-in-the-home', 'color-television'):
+    original = A['cards'][cid]
+    cards[cid] = dict(original, slots=[
+        dict(s, fill='cathode-ray-display-tube') if s['fill'] == 'oscilloscope' else s
+        for s in original['slots']
+    ])
+scope = cards.get('oscilloscope', A['cards']['oscilloscope'])
+display_slot = board_slot({'part': 'display', 'job': 'shows the image', 'fill': 'cathode-ray-display-tube'})
+cards['oscilloscope'] = dict(scope, slots=[display_slot] + [
+    s for s in scope['slots'] if s['fill'] not in {'glass', 'phosphor', 'electron-gun'}
+])
+
+gap_effects = {
+    'Antisepsis': 'antisepsis', 'General anesthesia': 'general-anaesthesia', 'Hydration': 'hydration',
+    'Antibody specificity': 'antibody-specificity', 'Restriction enzymes': 'restriction-enzymes',
+    'Boiling points': 'boiling-points', 'Plants need water': 'plants-need-water',
+}
+drop_effects = {'Vacuum insulation', 'Fluoride and teeth', 'Knock suppression', 'Nuclear transfer', 'Impurity segregation'}
+remove = []
+for cid, links in A['phenomena'].items():
+    for link in links:
+        gap = link.get('gap')
+        if gap in gap_effects:
+            replace.append({'card': cid, 'old': gap, 'new': {'effect': link['effect'], 'card': gap_effects[gap]}})
+        elif gap in drop_effects:
+            remove.append({'card': cid, 'gap': gap})
+
+# New material fillers taken directly from Asimov's chronology need their
+# board type in the parts-only view too. Phenomena look up their type at build time.
+types['titanium'] = 'assembly'
+out = {'new_cards': new_cards, 'cards': cards, 'types': types, 'phenomena_add': add,
+       'phenomena_replace': replace, 'phenomena_remove': remove}
+with open(f'{REPO}/prototypes/assembly-cards/additions.json', 'w') as dest:
+    json.dump(out, dest, indent=1, ensure_ascii=False)
+rejected = {cid for cid in pending if review.get(cid, {}).get('status') == 'rejected'}
+print(f'{len(kept & parts.keys())} kept inventions, {len(support_cards)} supporting cards, '
+      f'{len(rejected)} rejected, {len(pending - rejected)} awaiting review')
+for problem in problems:
+    print('  !', problem)

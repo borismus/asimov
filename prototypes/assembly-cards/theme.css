@@ -61,3 +61,23 @@ body { color: #1a1a1a; }
 .dag-axis-label { fill: rgba(var(--ink-rgb), 0.75); }
 .dag-dot { stroke: rgba(var(--ink-rgb), 0.35); }
 #search-input, #jobs-panel, #search-results { color: #1a1a1a; }
+
+/* Keep the art and title together at a readable screen size as the board zooms. */
+.dag-label-bg {
+  y: calc(-4px / var(--zoom));
+  height: calc(24px / var(--zoom));
+}
+.dag-label-art {
+  x: calc((2px - var(--label-css-width) / 2) / var(--zoom));
+  y: calc(-2px / var(--zoom));
+  width: calc(30px / var(--zoom));
+  height: calc(20px / var(--zoom));
+}
+.dag-label-text { transform: translateX(calc(15px / var(--zoom))); }
+.offscreen-indicator .chip-art {
+  width: 30px;
+  height: 20px;
+  object-fit: contain;
+  flex: none;
+  margin-right: 5px;
+}

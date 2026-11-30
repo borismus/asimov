@@ -15,7 +15,7 @@
   "note": "",
   "status": "kept",
   "title": "3D printing",
-  "type": "object",
+  "type": "assembly",
   "year": 1987
  },
  "ace-inhibitors": {
@@ -28,11 +28,13 @@
   "id": "ace-inhibitors",
   "inventor": "Miguel Ondetti and David Cushman, Squibb",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "ACE inhibitors",
-  "type": "material",
-  "year": 1981
+  "type": "assembly",
+  "year": 1981,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "active-matrix-lcd": {
   "batch": 2,
@@ -44,11 +46,13 @@
   "id": "active-matrix-lcd",
   "inventor": "T. Peter Brody; Seiko Epson",
   "location": "United States and Japan",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris chose to cover active-matrix addressing on Liquid crystal display.",
+  "status": "rejected",
   "title": "Active-matrix LCD",
-  "type": "object",
-  "year": 1984
+  "type": "assembly",
+  "year": 1984,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "ai-image-generation": {
   "batch": 2,
@@ -61,10 +65,12 @@
   "inventor": "OpenAI; LMU Munich and Stability AI",
   "location": "United States and Germany",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "AI image generation",
-  "type": "practice",
-  "year": 2022
+  "type": "assembly",
+  "year": 2022,
+  "confirmedBy": "human",
+  "decidedAt": 1795585102960
  },
  "air-conditioning": {
   "changes": [],
@@ -80,7 +86,7 @@
   "note": "",
   "status": "kept",
   "title": "Air conditioning",
-  "type": "object",
+  "type": "assembly",
   "year": 1902
  },
  "airbag": {
@@ -99,7 +105,7 @@
   "note": "",
   "status": "kept",
   "title": "Airbag",
-  "type": "object",
+  "type": "assembly",
   "year": 1973
  },
  "aluminium-drink-can": {
@@ -116,7 +122,7 @@
   "note": "",
   "status": "kept",
   "title": "Aluminium drink can",
-  "type": "object",
+  "type": "assembly",
   "year": 1959
  },
  "anti-lock-brakes": {
@@ -133,7 +139,7 @@
   "note": "",
   "status": "kept",
   "title": "Anti-lock brakes",
-  "type": "object",
+  "type": "assembly",
   "year": 1978
  },
  "anti-rejection-drugs": {
@@ -154,7 +160,7 @@
   "note": "",
   "status": "kept",
   "title": "Cyclosporine",
-  "type": "material",
+  "type": "assembly",
   "year": 1983
  },
  "antidepressants-ssris": {
@@ -171,7 +177,7 @@
   "note": "",
   "status": "kept",
   "title": "Antidepressants (SSRIs)",
-  "type": "material",
+  "type": "assembly",
   "year": 1987
  },
  "antiretroviral-hiv-therapy": {
@@ -188,7 +194,7 @@
   "note": "",
   "status": "kept",
   "title": "Antiretroviral HIV therapy",
-  "type": "practice",
+  "type": "assembly",
   "year": 1996
  },
  "artemisinin-malaria-drug": {
@@ -205,7 +211,7 @@
   "note": "",
   "status": "kept",
   "title": "Artemisinin malaria drug",
-  "type": "material",
+  "type": "assembly",
   "year": 1972
  },
  "artificial-hip-joint-replacement": {
@@ -224,7 +230,7 @@
   "note": "",
   "status": "kept",
   "title": "Hip replacement",
-  "type": "object",
+  "type": "assembly",
   "year": 1962
  },
  "atm-cash-machine": {
@@ -243,7 +249,7 @@
   "note": "",
   "status": "kept",
   "title": "Cash machine",
-  "type": "object",
+  "type": "assembly",
   "year": 1967
  },
  "beta-blockers": {
@@ -260,7 +266,7 @@
   "note": "",
   "status": "kept",
   "title": "Beta blockers",
-  "type": "material",
+  "type": "assembly",
   "year": 1964
  },
  "biometric-digital-id": {
@@ -274,10 +280,12 @@
   "inventor": "Unique Identification Authority of India, Nandan Nilekani",
   "location": "India",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Biometric digital ID",
-  "type": "practice",
-  "year": 2010
+  "type": "assembly",
+  "year": 2010,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "blood-bank": {
   "changes": [],
@@ -293,7 +301,7 @@
   "note": "",
   "status": "kept",
   "title": "Blood bank",
-  "type": "practice",
+  "type": "assembly",
   "year": 1937
  },
  "cancer-immunotherapy": {
@@ -306,11 +314,13 @@
   "id": "cancer-immunotherapy",
   "inventor": "James Allison",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Cancer immunotherapy",
-  "type": "material",
-  "year": 2011
+  "type": "assembly",
+  "year": 2011,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "carbon-fibre-composites": {
   "changes": [],
@@ -326,7 +336,7 @@
   "note": "",
   "status": "kept",
   "title": "Carbon-fibre composites",
-  "type": "material",
+  "type": "assembly",
   "year": 1963
  },
  "cataract-lens-implant": {
@@ -343,7 +353,7 @@
   "note": "",
   "status": "kept",
   "title": "Cataract lens implant",
-  "type": "object",
+  "type": "assembly",
   "year": 1949
  },
  "centre-pivot-irrigation": {
@@ -360,7 +370,7 @@
   "note": "",
   "status": "kept",
   "title": "Centre-pivot irrigation",
-  "type": "object",
+  "type": "assembly",
   "year": 1952
  },
  "cloud-data-centres": {
@@ -379,7 +389,7 @@
   "note": "",
   "status": "kept",
   "title": "Cloud data centre",
-  "type": "practice",
+  "type": "assembly",
   "year": 2006
  },
  "cmos-camera-chip": {
@@ -392,11 +402,13 @@
   "id": "cmos-camera-chip",
   "inventor": "Eric Fossum, NASA Jet Propulsion Laboratory",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept CMOS camera chip as a distinct invention.",
+  "status": "kept",
   "title": "CMOS camera chip",
-  "type": "object",
-  "year": 1998
+  "type": "assembly",
+  "year": 1998,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "compact-disc": {
   "changes": [],
@@ -412,7 +424,7 @@
   "note": "",
   "status": "kept",
   "title": "Compact disc",
-  "type": "object",
+  "type": "assembly",
   "year": 1982
  },
  "compressed-media": {
@@ -429,7 +441,7 @@
   "note": "",
   "status": "kept",
   "title": "Compressed media",
-  "type": "practice",
+  "type": "assembly",
   "year": 1992
  },
  "computer-aided-design": {
@@ -440,29 +452,33 @@
   "draw": "An office desk with a 1980s personal computer: the screen shows a machine part as a clean line drawing in white on black, with thin dimension lines and arrows but no readable numbers; a hand on a mouse beside the keyboard, a crosshair cursor on the screen snapping to a corner of the part.",
   "flag": "Kept 1982 (AutoCAD on personal computers), matching the PC-and-mouse hint, but computer drafting is older: Ivan Sutherland's Sketchpad (MIT, 1963), GM's DAC-1 (1964), and CAD systems sold to industry through the 1970s (Computervision; Dassault's CATIA, 1977). A case for an earlier year if the card means CAD in general.",
   "id": "computer-aided-design",
-  "inventor": "Autodesk",
+  "inventor": "Autodesk (1982 desktop drafting program)",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Computer-aided design",
-  "type": "practice",
-  "year": 1982
+  "type": "assembly",
+  "year": 1982,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "computer-generated-imagery": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "Puts on screen things that were never in front of a camera, from film monsters to whole animated films. Every object is built as a mesh of tiny flat triangles; for each dot of the picture the computer works out how light from the lamps bounces off those surfaces into the camera, giving colour, shine and shadow, 24 pictures for every second of film.",
+  "description": "In 1982, a planet came to life on screen in the Genesis sequence of Star Trek II. Artists at Lucasfilm built the landscape inside a computer. Given the shapes, lighting and viewpoint, a program calculated a series of pictures that could be shown as a moving shot.",
   "draw": "A teapot sitting on a chequered floor under a single lamp, its left half drawn as a bare wire mesh of small triangles and its right half smoothly rendered, glossy, with a bright highlight on its belly and a soft shadow falling on the floor away from the lamp.",
   "flag": "Collective. 1982 is Tron (MAGI, Triple-I and others) and Star Trek II's Genesis sequence (Lucasfilm), the first big feature-film uses. Earlier: flat computer images in Westworld (1973), a 3D hand and face in Futureworld (1976). First all-computer feature film: Toy Story (1995).",
   "id": "computer-generated-imagery",
-  "inventor": "",
+  "inventor": "Lucasfilm Computer Division (1982 Genesis sequence)",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "what happened in 1982?",
+  "status": "kept",
   "title": "Computer-generated imagery",
-  "type": "practice",
-  "year": 1982
+  "type": "assembly",
+  "year": 1982,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "conjugate-vaccines": {
   "batch": 2,
@@ -474,11 +490,13 @@
   "id": "conjugate-vaccines",
   "inventor": "John Robbins and Rachel Schneerson, US National Institutes of Health",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Conjugate vaccines",
-  "type": "material",
-  "year": 1987
+  "type": "assembly",
+  "year": 1987,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "contactless-card": {
   "batch": 2,
@@ -498,7 +516,7 @@
   "note": "",
   "status": "kept",
   "title": "Contactless card",
-  "type": "object",
+  "type": "assembly",
   "year": 1996
  },
  "container-shipping": {
@@ -515,7 +533,7 @@
   "note": "",
   "status": "kept",
   "title": "Container shipping",
-  "type": "practice",
+  "type": "assembly",
   "year": 1956
  },
  "continuous-glucose-monitor-insulin-pump": {
@@ -534,7 +552,7 @@
   "note": "",
   "status": "kept",
   "title": "Continuous glucose monitor",
-  "type": "object",
+  "type": "assembly",
   "year": 1999
  },
  "coronary-stent": {
@@ -548,10 +566,12 @@
   "inventor": "Jacques Puel; Ulrich Sigwart",
   "location": "France and Switzerland",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Coronary stent",
-  "type": "object",
-  "year": 1986
+  "type": "assembly",
+  "year": 1986,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "credit-card": {
   "changes": [],
@@ -567,7 +587,7 @@
   "note": "",
   "status": "kept",
   "title": "Credit card",
-  "type": "practice",
+  "type": "assembly",
   "year": 1950
  },
  "crispr-gene-editing": {
@@ -584,7 +604,7 @@
   "note": "",
   "status": "kept",
   "title": "CRISPR gene editing",
-  "type": "practice",
+  "type": "assembly",
   "year": 2012
  },
  "cruise-missile": {
@@ -603,7 +623,7 @@
   "note": "",
   "status": "kept",
   "title": "Cruise missile",
-  "type": "object",
+  "type": "assembly",
   "year": 1944
  },
  "cyberweapons": {
@@ -617,10 +637,12 @@
   "inventor": "United States and Israel (attributed)",
   "location": "United States and Israel",
   "note": "",
-  "status": "proposed",
+  "status": "rejected",
   "title": "Cyberweapons",
-  "type": "practice",
-  "year": 2010
+  "type": "assembly",
+  "year": 2010,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "deep-learning": {
   "changes": [],
@@ -636,7 +658,7 @@
   "note": "",
   "status": "kept",
   "title": "Deep learning",
-  "type": "practice",
+  "type": "assembly",
   "year": 2012
  },
  "defibrillator": {
@@ -657,7 +679,7 @@
   "note": "",
   "status": "kept",
   "title": "Defibrillator",
-  "type": "object",
+  "type": "assembly",
   "year": 1947
  },
  "dental-implant": {
@@ -674,7 +696,7 @@
   "note": "",
   "status": "kept",
   "title": "Dental implant",
-  "type": "object",
+  "type": "assembly",
   "year": 1965
  },
  "desktop-publishing": {
@@ -688,10 +710,12 @@
   "inventor": "Paul Brainerd, Aldus; Apple; Adobe",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Desktop publishing",
-  "type": "practice",
-  "year": 1985
+  "type": "assembly",
+  "year": 1985,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "digital-camera": {
   "changes": [],
@@ -707,40 +731,44 @@
   "note": "",
   "status": "kept",
   "title": "Digital camera",
-  "type": "object",
+  "type": "assembly",
   "year": 1975
  },
  "digital-cellular-network-2g": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "Made mobile phones cheap enough for billions of people, with clearer calls and text messages. The phone turns speech into compressed numbers and sends them in short bursts; each radio channel is shared by eight calls taking turns, each getting one time slot in eight. A small chip card in the phone, the SIM, proves who is paying.",
+  "description": "A mobile phone turns speech into numbers and sends them by radio to a nearby base station. Finland’s GSM network opened in 1991. Digital networks carried calls and short texts, then connected phones to the internet. In Japan, people could browse on their phones in 1999, and a faster 3G service followed in 2001.",
   "draw": "A small 1990s mobile phone lying face down with its back cover and battery taken off, showing a thumbnail-sized card with gold contacts slotted into a holder inside; a stubby antenna on top and a keypad visible at the edge.",
-  "flag": "First call on the GSM network, Finland, 1 July 1991 (Radiolinja). The standard was written by a pan-European committee (CEPT, then ETSI), so credit is collective. Overlaps Mobile phone (1983).",
+  "flag": "1991 dates the Finnish GSM launch. The later Japanese data services are milestones in the same network story.",
   "id": "digital-cellular-network-2g",
-  "inventor": "European GSM group",
+  "inventor": "European GSM group and Radiolinja (1991 GSM launch)",
   "location": "Finland",
-  "note": "",
-  "status": "proposed",
-  "title": "Digital cellular network (2G)",
-  "type": "practice",
-  "year": 1991
+  "note": "Kept one Digital cellular network card for GSM calls and texts through mobile internet and 3G.",
+  "status": "kept",
+  "title": "Digital cellular network",
+  "type": "assembly",
+  "year": 1991,
+  "confirmedBy": "human",
+  "decidedAt": 1795586989734
  },
  "digital-synthesizer-and-midi": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
   "description": "Lets one keyboard or computer play and record a whole band of electronic instruments. A digital synthesizer builds sounds by arithmetic: in the common FM method, one fast wave wobbles the pitch of another, making rich bell- and brass-like tones. A standard cable sends notes as short numbered messages, which key and how hard, so any instrument can play any other.",
-  "draw": "A slim electronic keyboard with a small digital display and rows of flat buttons, a hand pressing a chord on it, and a single cable with round plugs running from a socket on its back to a second keyboard behind it.",
+  "draw": "Object study: a complete 1983 digital synthesizer on an empty studio desk, viewed three-quarters from above. Rectangular graphite chassis, single continuous piano keybed with correctly grouped black keys, small LCD and a neat panel of membrane buttons. A coiled MIDI cable rests beside the instrument. No people, hands, fingers or body parts anywhere. No logos or readable text.",
   "flag": "1983 is both the MIDI standard (Dave Smith of Sequential Circuits and Ikutaro Kakehashi of Roland) and Yamaha's DX7, the first mass-market digital synthesizer, using FM synthesis that Chowning invented at Stanford (1967-73). Two inventions in one card; could be split.",
   "id": "digital-synthesizer-and-midi",
   "inventor": "John Chowning, Yamaha; Dave Smith and Ikutaro Kakehashi",
   "location": "United States and Japan",
-  "note": "",
-  "status": "proposed",
+  "note": "Picture is fucked there's a disembodied finger",
+  "status": "kept",
   "title": "Digital synthesizer and MIDI",
-  "type": "object",
-  "year": 1983
+  "type": "assembly",
+  "year": 1983,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "direct-oral-anticoagulants": {
   "batch": 2,
@@ -752,11 +780,13 @@
   "id": "direct-oral-anticoagulants",
   "inventor": "Boehringer Ingelheim; Bayer",
   "location": "Germany",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Direct oral anticoagulants",
-  "type": "material",
-  "year": 2008
+  "type": "assembly",
+  "year": 2008,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "direct-to-home-satellite-tv": {
   "batch": 2,
@@ -768,11 +798,13 @@
   "id": "direct-to-home-satellite-tv",
   "inventor": "SES (Astra satellite) and Sky Television",
   "location": "Luxembourg and England",
-  "note": "",
-  "status": "proposed",
+  "note": "Dont think its significant enough",
+  "status": "rejected",
   "title": "Direct-to-home satellite TV",
-  "type": "practice",
-  "year": 1989
+  "type": "assembly",
+  "year": 1989,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "dishwasher": {
   "changes": [],
@@ -788,7 +820,7 @@
   "note": "",
   "status": "kept",
   "title": "Dishwasher",
-  "type": "object",
+  "type": "assembly",
   "year": 1886
  },
  "disposable-diaper": {
@@ -807,7 +839,7 @@
   "note": "",
   "status": "kept",
   "title": "Disposable diaper",
-  "type": "object",
+  "type": "assembly",
   "year": 1949
  },
  "disposable-syringe": {
@@ -824,7 +856,7 @@
   "note": "",
   "status": "kept",
   "title": "Disposable syringe",
-  "type": "object",
+  "type": "assembly",
   "year": 1956
  },
  "distributed-version-control": {
@@ -835,13 +867,15 @@
   "draw": "A programmer's monitor showing a dark screen with a branching chart: a vertical line of coloured dots, side lines splitting off from it and later merging back in, each dot a saved version.",
   "flag": "Git, written by Torvalds in April 2005 for Linux, after the free licence for BitKeeper (2000) was withdrawn; Mercurial appeared the same month. Torvalds was living in the US by then; location could be Finland.",
   "id": "distributed-version-control",
-  "inventor": "Linus Torvalds",
+  "inventor": "Linus Torvalds (2005 Git implementation)",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Dont think its significant enough. Probably derivative of version control",
+  "status": "rejected",
   "title": "Distributed version control",
-  "type": "practice",
-  "year": 2005
+  "type": "assembly",
+  "year": 2005,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "dna-fingerprinting": {
   "batch": 2,
@@ -861,7 +895,7 @@
   "note": "",
   "status": "kept",
   "title": "DNA fingerprinting",
-  "type": "practice",
+  "type": "assembly",
   "year": 1985
  },
  "drip-irrigation": {
@@ -878,7 +912,7 @@
   "note": "",
   "status": "kept",
   "title": "Drip irrigation",
-  "type": "practice",
+  "type": "assembly",
   "year": 1965
  },
  "drywall": {
@@ -895,7 +929,7 @@
   "note": "",
   "status": "kept",
   "title": "Drywall",
-  "type": "material",
+  "type": "assembly",
   "year": 1916
  },
  "electric-bicycle-2000s": {
@@ -916,7 +950,7 @@
   "note": "",
   "status": "kept",
   "title": "Electric bicycle",
-  "type": "object",
+  "type": "assembly",
   "year": 1993
  },
  "electric-car": {
@@ -935,7 +969,7 @@
   "note": "",
   "status": "kept",
   "title": "Electric car",
-  "type": "object",
+  "type": "assembly",
   "year": 1888
  },
  "electronic-cigarette": {
@@ -949,10 +983,12 @@
   "inventor": "Hon Lik",
   "location": "China",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Electronic cigarette",
-  "type": "object",
-  "year": 2004
+  "type": "assembly",
+  "year": 2004,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "electronic-stability-control": {
   "batch": 2,
@@ -964,11 +1000,13 @@
   "id": "electronic-stability-control",
   "inventor": "Anton van Zanten, Bosch; Mercedes-Benz",
   "location": "Germany",
-  "note": "",
-  "status": "proposed",
+  "note": "Important?",
+  "status": "kept",
   "title": "Electronic stability control",
-  "type": "object",
-  "year": 1995
+  "type": "assembly",
+  "year": 1995,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "electronic-voting-machine": {
   "batch": 2,
@@ -988,7 +1026,7 @@
   "note": "",
   "status": "kept",
   "title": "Electronic voting machine",
-  "type": "object",
+  "type": "assembly",
   "year": 1996
  },
  "email": {
@@ -1005,7 +1043,7 @@
   "note": "",
   "status": "kept",
   "title": "Email",
-  "type": "practice",
+  "type": "assembly",
   "year": 1971
  },
  "emoji": {
@@ -1026,24 +1064,26 @@
   "note": "",
   "status": "kept",
   "title": "Emoji",
-  "type": "practice",
+  "type": "assembly",
   "year": 1999
  },
  "end-to-end-encrypted-messaging": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "Lets people text and call so that nobody in between, not even the company running the service, can read the messages. Each phone keeps its own secret keys and uses public-key encryption to agree a shared key with the other phone; the key changes with every message, so a key stolen today cannot unlock older messages.",
+  "description": "Encrypted chat existed before smartphones. In 2016, a major messaging service switched it on by default for all its users. A message is encrypted on the sender’s device and decrypted on the recipient’s, so even the service carrying it cannot read it.",
   "draw": "Two smartphones lying face up some distance apart on a table, each showing a chat of message bubbles as grey lines, linked by a dotted arc of tiny jumbled coloured blocks with a small closed padlock at the middle of the arc.",
   "flag": "WhatsApp finished switching on end-to-end encryption for its billion users in April 2016, using the Signal protocol that Marlinspike and Perrin designed in 2013-14. Encrypted messaging existed before (PGP email 1991, Off-the-Record chat 2004) but took effort to use.",
   "id": "end-to-end-encrypted-messaging",
-  "inventor": "Moxie Marlinspike and Trevor Perrin",
+  "inventor": "Signal and WhatsApp teams (2016 rollout)",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
-  "title": "End-to-end encrypted messaging",
-  "type": "practice",
-  "year": 2016
+  "note": "Is it really so recent?",
+  "status": "rejected",
+  "title": "End-to-end encryption by default in messaging",
+  "type": "assembly",
+  "year": 2016,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "escalator": {
   "changes": [],
@@ -1059,7 +1099,7 @@
   "note": "",
   "status": "kept",
   "title": "Escalator",
-  "type": "object",
+  "type": "assembly",
   "year": 1896
  },
  "facial-recognition": {
@@ -1073,10 +1113,12 @@
   "inventor": "",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Facial recognition",
-  "type": "practice",
-  "year": 2017
+  "type": "assembly",
+  "year": 2017,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "fax-machine": {
   "changes": [
@@ -1094,7 +1136,7 @@
   "note": "",
   "status": "kept",
   "title": "Fax machine",
-  "type": "object",
+  "type": "assembly",
   "year": 1966
  },
  "fibreglass": {
@@ -1111,7 +1153,7 @@
   "note": "",
   "status": "kept",
   "title": "Fibreglass",
-  "type": "material",
+  "type": "assembly",
   "year": 1932
  },
  "flash-memory": {
@@ -1128,7 +1170,7 @@
   "note": "",
   "status": "kept",
   "title": "Flash memory",
-  "type": "object",
+  "type": "assembly",
   "year": 1987
  },
  "flexible-endoscope": {
@@ -1145,7 +1187,7 @@
   "note": "",
   "status": "kept",
   "title": "Flexible endoscope",
-  "type": "object",
+  "type": "assembly",
   "year": 1957
  },
  "flush-toilet": {
@@ -1162,7 +1204,7 @@
   "note": "",
   "status": "kept",
   "title": "Flush toilet",
-  "type": "object",
+  "type": "assembly",
   "year": 1775
  },
  "fly-by-wire-airliner": {
@@ -1176,26 +1218,30 @@
   "inventor": "Airbus",
   "location": "France",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Fly-by-wire airliner",
-  "type": "object",
-  "year": 1988
+  "type": "assembly",
+  "year": 1988,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "fpv-attack-drone": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "A cheap racing drone turned into a guided bomb. The pilot wears video goggles showing the live view from a small camera in the drone's nose, as if sitting aboard, and steers it by radio straight into a tank, trench or vehicle, where an explosive charge strapped under it goes off. Each costs a few hundred dollars.",
+  "description": "FPV stands for first-person view. In drone racing, video goggles show the real landscape from the aircraft’s point of view. This experience carried over from the civilian sport to the small drones that became prominent in the war in Ukraine after the 2022 invasion.",
   "draw": "A soldier crouching in a trench wearing boxy video goggles and holding a two-stick radio controller, while just above him a small four-propeller drone flies off with a cylindrical explosive charge strapped beneath its frame and a tiny camera pointing forward from its front.",
   "flag": "Ukrainian volunteers first adapted hobby racing drones for attack in spring 2022; mass use came in 2023. 'FPV' (first-person view) is a hobbyists' acronym; 'Drone bomb' or 'Kamikaze racing drone' would be plainer titles. Inventor left blank as collective. Overlaps Quadcopter drone (2010) and Military drone (1995).",
   "id": "fpv-attack-drone",
   "inventor": "",
   "location": "Ukraine",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "FPV attack drone",
-  "type": "object",
-  "year": 2022
+  "type": "assembly",
+  "year": 2022,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "fracking": {
   "changes": [
@@ -1213,7 +1259,7 @@
   "note": "",
   "status": "kept",
   "title": "Fracking",
-  "type": "practice",
+  "type": "assembly",
   "year": 1998
  },
  "frozen-food": {
@@ -1230,7 +1276,7 @@
   "note": "",
   "status": "kept",
   "title": "Frozen food",
-  "type": "practice",
+  "type": "assembly",
   "year": 1924
  },
  "gas-turbine-power-station": {
@@ -1250,7 +1296,7 @@
   "note": "",
   "status": "kept",
   "title": "Gas-turbine power station",
-  "type": "object",
+  "type": "assembly",
   "year": 1939
  },
  "genetically-modified-crops": {
@@ -1269,7 +1315,7 @@
   "note": "",
   "status": "kept",
   "title": "Genetically modified crops",
-  "type": "material",
+  "type": "assembly",
   "year": 1994
  },
  "geographic-information-system": {
@@ -1290,7 +1336,7 @@
   "note": "",
   "status": "kept",
   "title": "Geographic information system",
-  "type": "practice",
+  "type": "assembly",
   "year": 1968
  },
  "geothermal-power": {
@@ -1307,7 +1353,7 @@
   "note": "",
   "status": "kept",
   "title": "Geothermal power",
-  "type": "object",
+  "type": "assembly",
   "year": 1904
  },
  "glp-1-drugs": {
@@ -1326,7 +1372,7 @@
   "note": "",
   "status": "kept",
   "title": "GLP-1 drugs",
-  "type": "material",
+  "type": "assembly",
   "year": 2005
  },
  "graphical-user-interface": {
@@ -1343,7 +1389,7 @@
   "note": "",
   "status": "kept",
   "title": "Graphical user interface",
-  "type": "practice",
+  "type": "assembly",
   "year": 1973
  },
  "graphics-processor-gpu": {
@@ -1357,10 +1403,12 @@
   "inventor": "Nvidia",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Graphics processor (GPU)",
-  "type": "object",
-  "year": 1999
+  "type": "assembly",
+  "year": 1999,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "grid-battery-storage": {
   "batch": 2,
@@ -1380,7 +1428,7 @@
   "note": "",
   "status": "kept",
   "title": "Grid battery storage",
-  "type": "object",
+  "type": "assembly",
   "year": 2009
  },
  "hearing-aid": {
@@ -1399,7 +1447,7 @@
   "note": "",
   "status": "kept",
   "title": "Transistor hearing aid",
-  "type": "object",
+  "type": "assembly",
   "year": 1952
  },
  "heat-pump": {
@@ -1419,7 +1467,7 @@
   "note": "",
   "status": "kept",
   "title": "Heat pump",
-  "type": "object",
+  "type": "assembly",
   "year": 1938
  },
  "hepatitis-b-vaccine": {
@@ -1436,7 +1484,7 @@
   "note": "",
   "status": "kept",
   "title": "Hepatitis B vaccine",
-  "type": "material",
+  "type": "assembly",
   "year": 1981
  },
  "hepatitis-c-cure": {
@@ -1450,10 +1498,12 @@
   "inventor": "Michael Sofia, Pharmasset; Gilead",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Hepatitis C cure",
-  "type": "material",
-  "year": 2013
+  "type": "assembly",
+  "year": 2013,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "high-speed-rail": {
   "changes": [],
@@ -1469,7 +1519,7 @@
   "note": "",
   "status": "kept",
   "title": "High-speed rail",
-  "type": "practice",
+  "type": "assembly",
   "year": 1964
  },
  "high-yield-dwarf-wheat-and-rice": {
@@ -1488,7 +1538,7 @@
   "note": "",
   "status": "kept",
   "title": "High-yield dwarf wheat and rice",
-  "type": "material",
+  "type": "assembly",
   "year": 1962
  },
  "home-blood-glucose-meter": {
@@ -1502,10 +1552,12 @@
   "inventor": "Ames, Miles Laboratories",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Home blood-glucose meter",
-  "type": "object",
-  "year": 1981
+  "type": "assembly",
+  "year": 1981,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "home-broadband-dsl-and-cable-modem": {
   "batch": 2,
@@ -1526,7 +1578,7 @@
   "note": "",
   "status": "kept",
   "title": "Home broadband",
-  "type": "practice",
+  "type": "assembly",
   "year": 1995
  },
  "hpv-vaccine": {
@@ -1540,10 +1592,12 @@
   "inventor": "Ian Frazer and Jian Zhou",
   "location": "Australia",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "HPV vaccine",
-  "type": "material",
-  "year": 2006
+  "type": "assembly",
+  "year": 2006,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "hvdc-power-lines": {
   "changes": [
@@ -1561,7 +1615,7 @@
   "note": "",
   "status": "kept",
   "title": "High-voltage DC power line",
-  "type": "object",
+  "type": "assembly",
   "year": 1954
  },
  "hybrid-car": {
@@ -1578,7 +1632,7 @@
   "note": "",
   "status": "kept",
   "title": "Hybrid car",
-  "type": "object",
+  "type": "assembly",
   "year": 1997
  },
  "hybrid-corn": {
@@ -1598,7 +1652,7 @@
   "note": "",
   "status": "kept",
   "title": "Hybrid corn",
-  "type": "material",
+  "type": "assembly",
   "year": 1924
  },
  "hydroelectric-power-station": {
@@ -1615,7 +1669,7 @@
   "note": "",
   "status": "kept",
   "title": "Hydroelectric power station",
-  "type": "object",
+  "type": "assembly",
   "year": 1882
  },
  "insecticide-treated-bed-nets": {
@@ -1632,7 +1686,7 @@
   "note": "",
   "status": "kept",
   "title": "Insecticide-treated bed nets",
-  "type": "object",
+  "type": "assembly",
   "year": 1983
  },
  "intercontinental-ballistic-missile": {
@@ -1649,7 +1703,7 @@
   "note": "",
   "status": "kept",
   "title": "Intercontinental ballistic missile",
-  "type": "object",
+  "type": "assembly",
   "year": 1957
  },
  "internet": {
@@ -1666,7 +1720,7 @@
   "note": "",
   "status": "kept",
   "title": "Internet",
-  "type": "practice",
+  "type": "assembly",
   "year": 1983
  },
  "ion-thruster": {
@@ -1683,7 +1737,7 @@
   "note": "",
   "status": "kept",
   "title": "Ion thruster",
-  "type": "object",
+  "type": "assembly",
   "year": 1998
  },
  "ivermectin": {
@@ -1697,10 +1751,12 @@
   "inventor": "Satoshi Ōmura; William Campbell, Merck",
   "location": "Japan and United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Ivermectin",
-  "type": "material",
-  "year": 1981
+  "type": "assembly",
+  "year": 1981,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "keyhole-surgery": {
   "changes": [],
@@ -1716,7 +1772,7 @@
   "note": "",
   "status": "kept",
   "title": "Keyhole surgery",
-  "type": "practice",
+  "type": "assembly",
   "year": 1987
  },
  "kinase-inhibitor-cancer-drugs": {
@@ -1729,27 +1785,29 @@
   "id": "kinase-inhibitor-cancer-drugs",
   "inventor": "Brian Druker; Nicholas Lydon, Ciba-Geigy (Novartis)",
   "location": "United States and Switzerland",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Kinase-inhibitor cancer drugs",
-  "type": "material",
-  "year": 2001
+  "type": "assembly",
+  "year": 2001,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "large-language-models": {
   "changes": [],
   "confirmedBy": "human",
   "createdAt": 1795324601062,
-  "decidedAt": 1795326000000,
+  "decidedAt": 1795584704662,
   "description": "Answers questions, writes and translates in everyday language. A huge neural network is trained on a vast library of text to predict the next word, adjusting billions of internal settings until it gets good at it; to reply, it predicts one word after another, each time feeding everything so far back in.",
   "draw": "A person typing at a laptop in a dim room, the screen showing a chat of alternating message bubbles with a long reply streaming in as unreadable grey lines, the screen's glow lighting their face.",
   "flag": "2022 is ChatGPT's public release, when people began using them widely. The transformer design came from Google in 2017; GPT-3 in 2020.",
   "id": "large-language-models",
   "inventor": "OpenAI",
   "location": "United States",
-  "note": "",
-  "status": "kept",
+  "note": "Boris chose the 2017 Transformer card. Its text includes large language models as an application.",
+  "status": "rejected",
   "title": "Large language models",
-  "type": "practice",
+  "type": "assembly",
   "year": 2022
  },
  "laser-eye-surgery": {
@@ -1768,7 +1826,7 @@
   "note": "",
   "status": "kept",
   "title": "Laser eye surgery",
-  "type": "practice",
+  "type": "assembly",
   "year": 1989
  },
  "liquefied-natural-gas-tanker": {
@@ -1785,7 +1843,7 @@
   "note": "",
   "status": "kept",
   "title": "Liquefied natural gas tanker",
-  "type": "object",
+  "type": "assembly",
   "year": 1959
  },
  "lithium-ion-battery": {
@@ -1802,7 +1860,7 @@
   "note": "",
   "status": "kept",
   "title": "Lithium-ion battery",
-  "type": "object",
+  "type": "assembly",
   "year": 1991
  },
  "local-area-network-ethernet": {
@@ -1824,7 +1882,7 @@
   "note": "",
   "status": "kept",
   "title": "Local area network",
-  "type": "practice",
+  "type": "assembly",
   "year": 1973
  },
  "machine-translation": {
@@ -1838,10 +1896,12 @@
   "inventor": "Franz Och, Google",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Machine translation",
-  "type": "practice",
-  "year": 2006
+  "type": "assembly",
+  "year": 2006,
+  "confirmedBy": "human",
+  "decidedAt": 1795584865451
  },
  "mammography": {
   "changes": [],
@@ -1857,7 +1917,7 @@
   "note": "",
   "status": "kept",
   "title": "Mammography",
-  "type": "practice",
+  "type": "assembly",
   "year": 1966
  },
  "mars-rovers": {
@@ -1876,7 +1936,7 @@
   "note": "",
   "status": "kept",
   "title": "Mars rover",
-  "type": "object",
+  "type": "assembly",
   "year": 1997
  },
  "medical-abortion-pill": {
@@ -1887,13 +1947,15 @@
   "draw": "A clinic table with a glass of water and a blister pack holding one pale yellow tablet, and beside it four smaller white tablets in a separate strip; a hand rests on the table next to them.",
   "flag": "Mifepristone (RU-486) was made at Roussel Uclaf in 1980 and approved in France in September 1988 (China approved it the same year). Pairing it with misoprostol became standard in the 1990s.",
   "id": "medical-abortion-pill",
-  "inventor": "Étienne-Émile Baulieu, Roussel Uclaf",
+  "inventor": "Étienne-Émile Baulieu and the Roussel Uclaf team (French authorisation, 1988)",
   "location": "France",
-  "note": "",
-  "status": "proposed",
+  "note": "really? 1988?!",
+  "status": "kept",
   "title": "Medical abortion pill",
-  "type": "material",
-  "year": 1988
+  "type": "assembly",
+  "year": 1988,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "mems-motion-sensors": {
   "batch": 2,
@@ -1913,7 +1975,7 @@
   "note": "",
   "status": "kept",
   "title": "Motion-sensor chip (MEMS)",
-  "type": "object",
+  "type": "assembly",
   "year": 1993
  },
  "military-drones": {
@@ -1932,7 +1994,7 @@
   "note": "",
   "status": "kept",
   "title": "Military drone",
-  "type": "object",
+  "type": "assembly",
   "year": 1995
  },
  "mobile-broadband-3g-data": {
@@ -1945,11 +2007,13 @@
   "id": "mobile-broadband-3g-data",
   "inventor": "NTT Docomo",
   "location": "Japan",
-  "note": "",
-  "status": "proposed",
+  "note": "Folded the 2001 Japanese 3G milestone into Digital cellular network.",
+  "status": "rejected",
   "title": "Mobile broadband (3G data)",
-  "type": "practice",
-  "year": 2001
+  "type": "assembly",
+  "year": 2001,
+  "confirmedBy": "human",
+  "decidedAt": 1795586989734
  },
  "mobile-money": {
   "changes": [],
@@ -1965,7 +2029,7 @@
   "note": "",
   "status": "kept",
   "title": "Mobile payments",
-  "type": "practice",
+  "type": "assembly",
   "year": 2007
  },
  "mobile-phone": {
@@ -1982,7 +2046,7 @@
   "note": "",
   "status": "kept",
   "title": "Mobile phone",
-  "type": "object",
+  "type": "assembly",
   "year": 1983
  },
  "monoclonal-antibodies": {
@@ -1995,11 +2059,13 @@
   "id": "monoclonal-antibodies",
   "inventor": "Georges Köhler and César Milstein",
   "location": "England",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Monoclonal antibodies",
-  "type": "material",
-  "year": 1975
+  "type": "assembly",
+  "year": 1975,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "mrna-vaccines": {
   "changes": [],
@@ -2015,7 +2081,7 @@
   "note": "",
   "status": "kept",
   "title": "mRNA vaccines",
-  "type": "material",
+  "type": "assembly",
   "year": 2020
  },
  "neodymium-magnet": {
@@ -2029,10 +2095,12 @@
   "inventor": "Masato Sagawa, Sumitomo Special Metals; John Croat, General Motors",
   "location": "Japan and United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Neodymium magnet",
-  "type": "material",
-  "year": 1984
+  "type": "assembly",
+  "year": 1984,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "night-vision-goggles": {
   "changes": [
@@ -2050,7 +2118,7 @@
   "note": "",
   "status": "kept",
   "title": "Night vision",
-  "type": "object",
+  "type": "assembly",
   "year": 1965
  },
  "nuclear-submarine": {
@@ -2067,7 +2135,7 @@
   "note": "",
   "status": "kept",
   "title": "Nuclear submarine",
-  "type": "object",
+  "type": "assembly",
   "year": 1954
  },
  "off-grid-solar-lighting": {
@@ -2080,11 +2148,13 @@
   "id": "off-grid-solar-lighting",
   "inventor": "Sam Goldman and Ned Tozun, d.light",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Is this significant enough? Seems very derivative of PV",
+  "status": "rejected",
   "title": "Off-grid solar lighting",
-  "type": "object",
-  "year": 2008
+  "type": "assembly",
+  "year": 2008,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "offshore-oil-platform": {
   "changes": [],
@@ -2100,7 +2170,7 @@
   "note": "",
   "status": "kept",
   "title": "Offshore oil platform",
-  "type": "object",
+  "type": "assembly",
   "year": 1947
  },
  "oled-display-2000s": {
@@ -2113,11 +2183,13 @@
   "id": "oled-display-2000s",
   "inventor": "Ching Tang and Steven Van Slyke, Kodak",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Again isnt this just a LED improvement?",
+  "status": "rejected",
   "title": "OLED display",
-  "type": "object",
-  "year": 2007
+  "type": "assembly",
+  "year": 2007,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "online-banking": {
   "batch": 2,
@@ -2137,7 +2209,7 @@
   "note": "",
   "status": "kept",
   "title": "Online banking",
-  "type": "practice",
+  "type": "assembly",
   "year": 1994
  },
  "online-encyclopedia-wiki": {
@@ -2150,11 +2222,13 @@
   "id": "online-encyclopedia-wiki",
   "inventor": "Jimmy Wales and Larry Sanger",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "How is this an 'invention' exactly? Just a website? More of a social invention?",
+  "status": "rejected",
   "title": "Online encyclopedia (wiki)",
-  "type": "practice",
-  "year": 2001
+  "type": "assembly",
+  "year": 2001,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "online-maps-and-navigation": {
   "batch": 2,
@@ -2167,10 +2241,12 @@
   "inventor": "Lars and Jens Rasmussen, Google",
   "location": "Australia and United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Online maps and navigation",
-  "type": "practice",
-  "year": 2005
+  "type": "assembly",
+  "year": 2005,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "online-shopping": {
   "changes": [
@@ -2188,7 +2264,7 @@
   "note": "",
   "status": "kept",
   "title": "Online shopping",
-  "type": "practice",
+  "type": "assembly",
   "year": 1994
  },
  "open-source-operating-system": {
@@ -2201,11 +2277,13 @@
   "id": "open-source-operating-system",
   "inventor": "Linus Torvalds; Richard Stallman",
   "location": "Finland",
-  "note": "",
-  "status": "proposed",
+  "note": "Also not an invention exactly",
+  "status": "rejected",
   "title": "Open-source operating system",
-  "type": "practice",
-  "year": 1991
+  "type": "assembly",
+  "year": 1991,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "oral-rehydration-therapy": {
   "changes": [],
@@ -2221,7 +2299,7 @@
   "note": "",
   "status": "kept",
   "title": "Oral rehydration therapy",
-  "type": "practice",
+  "type": "assembly",
   "year": 1968
  },
  "pcr-dna-copying": {
@@ -2238,7 +2316,7 @@
   "note": "",
   "status": "kept",
   "title": "PCR (DNA copying)",
-  "type": "practice",
+  "type": "assembly",
   "year": 1983
  },
  "personal-computer": {
@@ -2255,7 +2333,7 @@
   "note": "",
   "status": "kept",
   "title": "Personal computer",
-  "type": "object",
+  "type": "assembly",
   "year": 1977
  },
  "pet-scanner": {
@@ -2272,7 +2350,7 @@
   "note": "",
   "status": "kept",
   "title": "PET scanner",
-  "type": "object",
+  "type": "assembly",
   "year": 1975
  },
  "planetary-space-probes": {
@@ -2291,7 +2369,7 @@
   "note": "",
   "status": "kept",
   "title": "Planetary space probe",
-  "type": "object",
+  "type": "assembly",
   "year": 1962
  },
  "plastic-bottle": {
@@ -2310,7 +2388,7 @@
   "note": "",
   "status": "kept",
   "title": "Plastic drinks bottle",
-  "type": "object",
+  "type": "assembly",
   "year": 1973
  },
  "plastics-polyethylene": {
@@ -2330,7 +2408,7 @@
   "note": "",
   "status": "kept",
   "title": "Polyethylene",
-  "type": "material",
+  "type": "assembly",
   "year": 1933
  },
  "podcasting": {
@@ -2343,11 +2421,13 @@
   "id": "podcasting",
   "inventor": "Dave Winer and Adam Curry",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Mayybe",
+  "status": "kept",
   "title": "Podcasting",
-  "type": "practice",
-  "year": 2004
+  "type": "assembly",
+  "year": 2004,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "polar-fleece": {
   "batch": 2,
@@ -2367,7 +2447,7 @@
   "note": "",
   "status": "kept",
   "title": "Polyester fleece",
-  "type": "material",
+  "type": "assembly",
   "year": 1981
  },
  "portable-music-player": {
@@ -2384,7 +2464,7 @@
   "note": "",
   "status": "kept",
   "title": "Portable music player",
-  "type": "object",
+  "type": "assembly",
   "year": 1979
  },
  "precision-guided-bombs": {
@@ -2404,7 +2484,7 @@
   "note": "",
   "status": "kept",
   "title": "Precision-guided bomb",
-  "type": "object",
+  "type": "assembly",
   "year": 1968
  },
  "prenatal-dna-blood-test": {
@@ -2413,15 +2493,17 @@
   "createdAt": 1795371756283,
   "description": "Checks an unborn baby for Down syndrome and some other conditions from a sample of the mother's blood, with no needle into the womb. Tiny fragments of the baby's DNA, shed by the placenta, float in her blood; the test reads millions of fragments and counts which chromosome each came from, so an extra copy of one shows up as a small surplus.",
   "draw": "A nurse drawing blood from the arm of a visibly pregnant woman seated in a clinic chair, dark red blood filling a small glass tube.",
-  "flag": "Lo found the baby's DNA in the mother's blood in 1997 (at Oxford), and his team in Hong Kong showed the counting method in 2008; the first test went on sale in the US in October 2011 (Sequenom). Location could be United States.",
+  "flag": "Dennis Lo and colleagues discovered fetal DNA in maternal blood in 1997. In 2008 teams in Hong Kong and at Stanford independently demonstrated sequencing-based screening. The 2011 date marks the commercial launch.",
   "id": "prenatal-dna-blood-test",
-  "inventor": "Dennis Lo",
+  "inventor": "Dennis Lo and Stephen Quake",
   "location": "Hong Kong",
-  "note": "",
-  "status": "proposed",
+  "note": "Check inventor and date",
+  "status": "kept",
   "title": "Prenatal DNA blood test",
-  "type": "practice",
-  "year": 2011
+  "type": "assembly",
+  "year": 2011,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "prestressed-concrete": {
   "changes": [],
@@ -2437,7 +2519,7 @@
   "note": "",
   "status": "kept",
   "title": "Prestressed concrete",
-  "type": "material",
+  "type": "assembly",
   "year": 1928
  },
  "proton-pump-inhibitors": {
@@ -2451,10 +2533,12 @@
   "inventor": "Astra Hässle",
   "location": "Sweden",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Proton-pump inhibitors",
-  "type": "material",
-  "year": 1988
+  "type": "assembly",
+  "year": 1988,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "public-key-encryption": {
   "changes": [],
@@ -2470,7 +2554,7 @@
   "note": "",
   "status": "kept",
   "title": "Public-key encryption",
-  "type": "practice",
+  "type": "assembly",
   "year": 1977
  },
  "pulse-oximeter": {
@@ -2489,7 +2573,7 @@
   "note": "",
   "status": "kept",
   "title": "Pulse oximeter",
-  "type": "object",
+  "type": "assembly",
   "year": 1975
  },
  "qr-code": {
@@ -2510,7 +2594,7 @@
   "note": "",
   "status": "kept",
   "title": "Matrix barcode (QR code)",
-  "type": "practice",
+  "type": "assembly",
   "year": 1994
  },
  "quadcopter-drone": {
@@ -2518,17 +2602,17 @@
   "confirmedBy": "human",
   "createdAt": 1795324601062,
   "decidedAt": 1795326000000,
-  "description": "A small flying camera that anyone can steer. Four propellers on electric motors lift it, two spinning clockwise and two anticlockwise so the craft doesn't twirl; a computer reads tiny gyroscopes hundreds of times a second and speeds up or slows each motor to keep it level, tilt it and steer.",
+  "description": "A small uncrewed aircraft that flies on four rotors. Keyence sold a model called the Gyrosaucer in Japan in 1989. Later versions carried cameras for aerial photography. In 2010 the French company Parrot released a model people could fly with a phone.",
   "draw": "A small quadcopter hovering, seen from slightly above: an X-shaped frame with a motor and two-bladed propeller at the tip of each of its four arms, diagonally opposite propellers turning the same way and neighbouring ones the opposite way, and a camera hanging below the central body.",
-  "flag": "Parrot AR.Drone, shown January 2010, the first mass-market quadcopter. Earlier hobby quadcopters existed (Draganflyer, Canada, late 1990s); DJI's Phantom (2013) made camera drones common.",
+  "flag": "1989 marks a documented commercial model, the Keyence Gyrosaucer, released in July. The piloted Breguet–Richet machine had already demonstrated the four-rotor layout in France in 1907. Parrot’s 2010 launch marks smartphone control.",
   "id": "quadcopter-drone",
-  "inventor": "Parrot",
-  "location": "France",
+  "inventor": "Keyence (Gyrosaucer)",
+  "location": "Japan",
   "note": "",
   "status": "kept",
   "title": "Quadcopter drone",
-  "type": "object",
-  "year": 2010
+  "type": "assembly",
+  "year": 1989
  },
  "quartz-watch": {
   "changes": [],
@@ -2544,7 +2628,7 @@
   "note": "",
   "status": "kept",
   "title": "Quartz watch",
-  "type": "object",
+  "type": "assembly",
   "year": 1969
  },
  "radiotherapy": {
@@ -2561,7 +2645,7 @@
   "note": "",
   "status": "kept",
   "title": "Radiotherapy",
-  "type": "practice",
+  "type": "assembly",
   "year": 1953
  },
  "randomized-controlled-trial": {
@@ -2578,7 +2662,7 @@
   "note": "",
   "status": "kept",
   "title": "Randomized controlled trial",
-  "type": "practice",
+  "type": "assembly",
   "year": 1948
  },
  "rapid-test-strip": {
@@ -2595,7 +2679,7 @@
   "note": "",
   "status": "kept",
   "title": "Rapid test strip",
-  "type": "object",
+  "type": "assembly",
   "year": 1988
  },
  "ready-to-use-therapeutic-food": {
@@ -2606,17 +2690,17 @@
   "confirmedBy": "human",
   "confirmedById": "u_oZ6GircIgGvf05OxGgyWjQ",
   "createdAt": 1795371756283,
-  "decidedAt": 1795372207762,
+  "decidedAt": 1795586569175,
   "description": "Lets starving children recover at home instead of in a hospital ward. It is a thick paste of peanuts, milk powder, sugar, oil, vitamins and minerals in a sealed foil packet; because it holds almost no water, germs cannot grow in it, so it keeps for two years without a fridge and a child can eat it straight from the packet.",
   "draw": "A mother holding a small child on her lap, the child squeezing and sucking thick brown paste from a torn-open foil sachet.",
   "flag": "Year changed from 2007 (WHO and UNICEF's endorsement): Briend and Lescanne (Nutriset) devised the paste in 1996-97, it was tried in hospitals in the late 1990s, and treatment at home began around 2000 (Steve Collins's Valid and Concern; Mark Manary in Malawi). The first-use date is soft.",
   "id": "ready-to-use-therapeutic-food",
   "inventor": "André Briend and Michel Lescanne",
   "location": "France",
-  "note": "what sthis?",
-  "status": "needs-work",
+  "note": "dont think sigifnicant enough",
+  "status": "rejected",
   "title": "Ready-to-use therapeutic food",
-  "type": "material",
+  "type": "assembly",
   "year": 2000
  },
  "recombinant-protein-drugs": {
@@ -2629,11 +2713,13 @@
   "id": "recombinant-protein-drugs",
   "inventor": "Genentech; Eli Lilly",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Recombinant protein drugs",
-  "type": "material",
-  "year": 1982
+  "type": "assembly",
+  "year": 1982,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "refrigerated-transport": {
   "changes": [],
@@ -2649,7 +2735,7 @@
   "note": "",
   "status": "kept",
   "title": "Refrigerated transport",
-  "type": "practice",
+  "type": "assembly",
   "year": 1880
  },
  "relational-database": {
@@ -2670,7 +2756,7 @@
   "note": "",
   "status": "kept",
   "title": "Relational database",
-  "type": "practice",
+  "type": "assembly",
   "year": 1979
  },
  "reusable-rocket-booster": {
@@ -2687,7 +2773,7 @@
   "note": "",
   "status": "kept",
   "title": "Reusable rocket booster",
-  "type": "object",
+  "type": "assembly",
   "year": 2015
  },
  "ride-hailing-apps": {
@@ -2708,7 +2794,7 @@
   "note": "",
   "status": "kept",
   "title": "Ride-hailing apps",
-  "type": "practice",
+  "type": "assembly",
   "year": 2010
  },
  "robotic-surgery": {
@@ -2725,24 +2811,26 @@
   "note": "",
   "status": "kept",
   "title": "Robotic surgery",
-  "type": "practice",
+  "type": "assembly",
   "year": 2000
  },
  "rocket-interceptor-system": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "Shoots down rockets fired at towns, while ignoring those headed for empty ground. A radar tracks each rocket moments after launch and a computer predicts where it will land; only if that is a populated area does it fire an interceptor missile, steered by radio updates and then its own radar to explode beside the rocket in mid-air.",
+  "description": "Protects communities from short-range rockets. Israel’s Iron Dome recorded its first operational interception in 2011. Earlier missile-defence systems served other roles.",
   "draw": "A ground launcher, a box of twenty tubes tilted steeply upward, with one interceptor missile just leaving a tube on a white smoke trail; high in the sky its trail curves to meet a small incoming rocket at a bright burst.",
   "flag": "Iron Dome; first interception 7 April 2011, near Ashkelon. Older missile defence (Patriot, from the 1980s) was built against larger missiles and is far too costly per shot for cheap rockets.",
   "id": "rocket-interceptor-system",
   "inventor": "Rafael Advanced Defense Systems",
   "location": "Israel",
-  "note": "",
-  "status": "proposed",
-  "title": "Rocket interceptor system",
-  "type": "object",
-  "year": 2011
+  "note": "Is this like Iron Dome? Israel's is really the first?",
+  "status": "kept",
+  "title": "Short-range rocket defence",
+  "type": "assembly",
+  "year": 2011,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "rolling-suitcase": {
   "batch": 2,
@@ -2755,10 +2843,12 @@
   "inventor": "Robert Plath",
   "location": "United States",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Rolling suitcase",
-  "type": "object",
-  "year": 1987
+  "type": "assembly",
+  "year": 1987,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "rotavirus-vaccine": {
   "batch": 2,
@@ -2778,7 +2868,7 @@
   "note": "",
   "status": "kept",
   "title": "Rotavirus vaccine",
-  "type": "material",
+  "type": "assembly",
   "year": 2004
  },
  "satellite-internet-constellations": {
@@ -2798,7 +2888,7 @@
   "note": "",
   "status": "kept",
   "title": "Low-orbit satellite internet",
-  "type": "practice",
+  "type": "assembly",
   "year": 2020
  },
  "search-engine": {
@@ -2815,7 +2905,7 @@
   "note": "",
   "status": "kept",
   "title": "Search engine",
-  "type": "practice",
+  "type": "assembly",
   "year": 1998
  },
  "secure-web-connection-ssl-tls": {
@@ -2828,11 +2918,13 @@
   "id": "secure-web-connection-ssl-tls",
   "inventor": "Taher Elgamal, Netscape",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Isnt this just an extension of PKE?",
+  "status": "rejected",
   "title": "Secure web connection (SSL/TLS)",
-  "type": "practice",
-  "year": 1995
+  "type": "assembly",
+  "year": 1995,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "self-driving-cars": {
   "changes": [
@@ -2850,7 +2942,7 @@
   "note": "",
   "status": "kept",
   "title": "Self-driving car",
-  "type": "object",
+  "type": "assembly",
   "year": 2020
  },
  "semiconductor-laser": {
@@ -2864,10 +2956,12 @@
   "inventor": "Robert N. Hall; Zhores Alferov; Izuo Hayashi and Morton Panish",
   "location": "United States and Soviet Union",
   "note": "",
-  "status": "proposed",
+  "status": "kept",
   "title": "Semiconductor laser",
-  "type": "object",
-  "year": 1982
+  "type": "assembly",
+  "year": 1982,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "sewage-treatment": {
   "changes": [],
@@ -2883,7 +2977,7 @@
   "note": "",
   "status": "kept",
   "title": "Sewage treatment",
-  "type": "practice",
+  "type": "assembly",
   "year": 1914
  },
  "sglt2-inhibitors": {
@@ -2904,7 +2998,7 @@
   "note": "",
   "status": "kept",
   "title": "SGLT2 inhibitors",
-  "type": "material",
+  "type": "assembly",
   "year": 2012
  },
  "short-range-wireless-link": {
@@ -2921,7 +3015,7 @@
   "note": "",
   "status": "kept",
   "title": "Short-range wireless link",
-  "type": "practice",
+  "type": "assembly",
   "year": 1999
  },
  "short-video-feed-apps": {
@@ -2942,7 +3036,7 @@
   "note": "",
   "status": "kept",
   "title": "Short-video feed",
-  "type": "practice",
+  "type": "assembly",
   "year": 2016
  },
  "smart-electricity-meter": {
@@ -2955,11 +3049,13 @@
   "id": "smart-electricity-meter",
   "inventor": "Enel",
   "location": "Italy",
-  "note": "",
-  "status": "proposed",
+  "note": "Dont think significant enough",
+  "status": "rejected",
   "title": "Smart electricity meter",
-  "type": "object",
-  "year": 2001
+  "type": "assembly",
+  "year": 2001,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "smartphone": {
   "changes": [],
@@ -2975,7 +3071,7 @@
   "note": "",
   "status": "kept",
   "title": "Smartphone",
-  "type": "object",
+  "type": "assembly",
   "year": 2007
  },
  "smartwatch-and-fitness-tracker": {
@@ -2996,7 +3092,7 @@
   "note": "",
   "status": "kept",
   "title": "Smartwatch",
-  "type": "object",
+  "type": "assembly",
   "year": 2015
  },
  "social-media": {
@@ -3015,7 +3111,7 @@
   "note": "",
   "status": "kept",
   "title": "Social media",
-  "type": "practice",
+  "type": "assembly",
   "year": 1997
  },
  "software-containers": {
@@ -3028,11 +3124,13 @@
   "id": "software-containers",
   "inventor": "Solomon Hykes, dotCloud",
   "location": "United States",
-  "note": "",
-  "status": "proposed",
+  "note": "Dont tink significant enough",
+  "status": "rejected",
   "title": "Software containers",
-  "type": "practice",
-  "year": 2013
+  "type": "assembly",
+  "year": 2013,
+  "confirmedBy": "human",
+  "decidedAt": 1795586569175
  },
  "solar-farm": {
   "batch": 2,
@@ -3052,7 +3150,7 @@
   "note": "",
   "status": "kept",
   "title": "Solar farm",
-  "type": "object",
+  "type": "assembly",
   "year": 1982
  },
  "spandex": {
@@ -3069,7 +3167,7 @@
   "note": "",
   "status": "kept",
   "title": "Spandex",
-  "type": "material",
+  "type": "assembly",
   "year": 1958
  },
  "spreadsheet": {
@@ -3086,7 +3184,7 @@
   "note": "",
   "status": "kept",
   "title": "Spreadsheet",
-  "type": "practice",
+  "type": "assembly",
   "year": 1979
  },
  "stainless-steel": {
@@ -3103,7 +3201,7 @@
   "note": "",
   "status": "kept",
   "title": "Stainless steel",
-  "type": "material",
+  "type": "assembly",
   "year": 1913
  },
  "statins": {
@@ -3120,7 +3218,7 @@
   "note": "",
   "status": "kept",
   "title": "Statins",
-  "type": "material",
+  "type": "assembly",
   "year": 1987
  },
  "stealth-aircraft": {
@@ -3137,7 +3235,7 @@
   "note": "",
   "status": "kept",
   "title": "Stealth aircraft",
-  "type": "object",
+  "type": "assembly",
   "year": 1983
  },
  "streaming-video": {
@@ -3156,7 +3254,7 @@
   "note": "",
   "status": "kept",
   "title": "Streaming video",
-  "type": "practice",
+  "type": "assembly",
   "year": 1997
  },
  "stroke-clot-retrieval": {
@@ -3169,27 +3267,31 @@
   "id": "stroke-clot-retrieval",
   "inventor": "",
   "location": "Netherlands",
-  "note": "",
-  "status": "proposed",
+  "note": "Boris kept all eight clinical advances under the standard-practice rule.",
+  "status": "kept",
   "title": "Stroke clot retrieval",
-  "type": "practice",
-  "year": 2015
+  "type": "assembly",
+  "year": 2015,
+  "confirmedBy": "human",
+  "decidedAt": 1795586870433
  },
  "text-messaging-sms": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "Sends a short typed message from one mobile phone to another, delivered even if the other phone is switched off. The message, up to 160 characters, rides on the radio channel the network already uses to set up calls; a message centre holds it and keeps trying until the phone reappears, then passes it on.",
+  "description": "Someone can send a few words to another person and get a reply without making a call. With phone-to-phone SMS in 1993, the mobile network held a message until the recipient’s phone could receive it. People were already chatting online from computers. Later, phone apps carried those conversations over the internet too.",
   "draw": "A hand holding a 1990s mobile phone with a small grey screen and a numeric keypad, the thumb pressing a key, the screen showing a few lines of tiny indistinct block characters.",
-  "flag": "The idea came from the European GSM digital-phone standards work (Hillebrand, Germany; Ghillebaert, France) in 1984-85. Neil Papworth sent the first text, from a computer to a phone, in England on 3 December 1992; the first phone-to-phone texts were in Finland in 1993. Overlaps 'Digital cellular network (2G)' in the parallel batch.",
+  "flag": "1993 marks phone-to-phone SMS. The byline credits the SMS proposal. Computer chat has a separate history.",
   "id": "text-messaging-sms",
-  "inventor": "Friedhelm Hillebrand and Bernard Ghillebaert",
+  "inventor": "Friedhelm Hillebrand and Bernard Ghillebaert (SMS proposal)",
   "location": "Germany and France",
-  "note": "",
-  "status": "proposed",
-  "title": "Text messaging (SMS)",
-  "type": "practice",
-  "year": 1993
+  "note": "Kept Personal text messaging. The 1993 date marks phone-to-phone SMS, and the card also covers internet chat and phone apps.",
+  "status": "kept",
+  "title": "Personal text messaging",
+  "type": "assembly",
+  "year": 1993,
+  "confirmedBy": "human",
+  "decidedAt": 1795586989734
  },
  "three-point-seat-belt": {
   "changes": [],
@@ -3205,7 +3307,7 @@
   "note": "",
   "status": "kept",
   "title": "Three-point seat belt",
-  "type": "object",
+  "type": "assembly",
   "year": 1959
  },
  "tower-crane": {
@@ -3225,7 +3327,7 @@
   "note": "",
   "status": "kept",
   "title": "Tower crane",
-  "type": "object",
+  "type": "assembly",
   "year": 1913
  },
  "tractor": {
@@ -3242,7 +3344,7 @@
   "note": "",
   "status": "kept",
   "title": "Tractor",
-  "type": "object",
+  "type": "assembly",
   "year": 1892
  },
  "traffic-light": {
@@ -3262,8 +3364,25 @@
   "note": "",
   "status": "kept",
   "title": "Traffic light",
-  "type": "object",
+  "type": "assembly",
   "year": 1914
+ },
+ "transformer-neural-network": {
+  "id": "transformer-neural-network",
+  "title": "Transformer neural network",
+  "year": 2017,
+  "inventor": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser and Illia Polosukhin",
+  "location": "United States",
+  "type": "assembly",
+  "description": "In the sentence “the bat flew,” the word “flew” helps tell you what kind of bat it was. A Transformer learns how much weight to give each word when interpreting another. Layer by layer, it combines those clues. First used to translate sentences, the same design lets large language models predict the next piece of text.",
+  "draw": "Three pale word tiles in a line on a navy background, carrying simple pictograms of a bat with outstretched wings, a baseball bat, and a pair of wings in flight. Above them, a single attention tile connects with broad coral ribbons to the flying bat and the wings, and by a hairline to the baseball bat. Flat editorial cut-paper geometry, landscape 3:2, no lettering, numbers, arrows, screens or electrical equipment.",
+  "flag": "The 2017 paper introduced the architecture for translation. The title distinguishes it from the 1885 electrical Transformer.",
+  "createdAt": 1795584704662,
+  "decidedAt": 1795584704662,
+  "confirmedBy": "human",
+  "changes": [],
+  "note": "Approved as the replacement for Large language models.",
+  "status": "kept"
  },
  "transistor-radio": {
   "changes": [],
@@ -3279,7 +3398,7 @@
   "note": "",
   "status": "kept",
   "title": "Transistor radio",
-  "type": "object",
+  "type": "assembly",
   "year": 1954
  },
  "tunnel-boring-machine": {
@@ -3296,7 +3415,7 @@
   "note": "",
   "status": "kept",
   "title": "Tunnel boring machine",
-  "type": "object",
+  "type": "assembly",
   "year": 1952
  },
  "turbofan-jet-engine": {
@@ -3313,24 +3432,26 @@
   "note": "",
   "status": "kept",
   "title": "Turbofan jet engine",
-  "type": "object",
+  "type": "assembly",
   "year": 1960
  },
  "unicode-text-encoding": {
   "batch": 2,
   "changes": [],
   "createdAt": 1795371756283,
-  "description": "Lets computers store and show text in every writing system, from English and Arabic to Chinese and emoji, without garbling it. Each character in the world's scripts gets its own number, over 150,000 so far, and every computer agrees on them; a compact scheme stores common letters in one byte and rarer ones in up to four.",
+  "description": "Early codes such as ASCII let computers exchange English letters, digits and punctuation. In 1991 Unicode began assigning numbers to characters across many writing systems, so a single document could contain Arabic, Chinese and English. Computers that share the numbering can exchange the text.",
   "draw": "A smartphone screen showing a message thread whose bubbles hold short lines in several clearly different scripts, Latin, Arabic, Chinese and Devanagari, drawn as recognisable script shapes but not real words, with one small round smiley emoji.",
   "flag": "Unicode 1.0 published October 1991 (Becker at Xerox, Collins and Davis at Apple); UTF-8, the storage scheme the web uses, came from Ken Thompson and Rob Pike in 1992. Touches the Emoji card in the parallel batch.",
   "id": "unicode-text-encoding",
   "inventor": "Joe Becker, Lee Collins and Mark Davis",
   "location": "United States",
   "note": "",
-  "status": "proposed",
-  "title": "Unicode text encoding",
-  "type": "practice",
-  "year": 1991
+  "status": "kept",
+  "title": "Multilingual character encoding",
+  "type": "assembly",
+  "year": 1991,
+  "confirmedBy": "human",
+  "decidedAt": 1795588141662
  },
  "universal-serial-port-usb": {
   "batch": 2,
@@ -3340,17 +3461,17 @@
   "confirmedBy": "human",
   "confirmedById": "u_oZ6GircIgGvf05OxGgyWjQ",
   "createdAt": 1795371756283,
-  "decidedAt": 1795372209048,
+  "decidedAt": 1795586569175,
   "description": "One plug that connects keyboards, mice, drives and chargers to any computer. When a device is plugged in, the computer asks what it is; the device answers with a description of itself, and the computer loads the right software, no restart needed. Data then travels one bit after another down a pair of twisted wires, while two more wires carry power.",
   "draw": "A close-up of a flat rectangular plug being pushed into a matching socket on the side of a laptop, the plug's metal shell cut away to show four flat gold contacts on a plastic tongue inside, the two outer contacts slightly longer than the two inner ones.",
   "flag": "USB 1.0, January 1996, from Intel with Compaq, DEC, IBM, Microsoft, NEC and Nortel; it caught on from 1998. Title kept, though the real name is Universal Serial Bus.",
   "id": "universal-serial-port-usb",
   "inventor": "Ajay Bhatt, Intel",
   "location": "United States",
-  "note": "not sure this is that important tbh.",
-  "status": "needs-work",
+  "note": "Its a standard",
+  "status": "rejected",
   "title": "Universal serial bus (USB)",
-  "type": "object",
+  "type": "assembly",
   "year": 1996
  },
  "vacuum-cleaner": {
@@ -3367,7 +3488,7 @@
   "note": "",
   "status": "kept",
   "title": "Vacuum cleaner",
-  "type": "object",
+  "type": "assembly",
   "year": 1901
  },
  "video-calling": {
@@ -3384,7 +3505,7 @@
   "note": "",
   "status": "kept",
   "title": "Video calling",
-  "type": "practice",
+  "type": "assembly",
   "year": 2003
  },
  "video-game-console": {
@@ -3401,7 +3522,7 @@
   "note": "",
   "status": "kept",
   "title": "Video game console",
-  "type": "object",
+  "type": "assembly",
   "year": 1972
  },
  "viral-vector-vaccines": {
@@ -3422,7 +3543,7 @@
   "note": "",
   "status": "kept",
   "title": "Viral-vector vaccines",
-  "type": "material",
+  "type": "assembly",
   "year": 2019
  },
  "voice-assistants": {
@@ -3441,7 +3562,7 @@
   "note": "",
   "status": "kept",
   "title": "Voice assistant",
-  "type": "practice",
+  "type": "assembly",
   "year": 2011
  },
  "washing-machine": {
@@ -3458,7 +3579,7 @@
   "note": "",
   "status": "kept",
   "title": "Washing machine",
-  "type": "object",
+  "type": "assembly",
   "year": 1908
  },
  "water-chlorination": {
@@ -3478,7 +3599,7 @@
   "note": "",
   "status": "kept",
   "title": "Water chlorination",
-  "type": "practice",
+  "type": "assembly",
   "year": 1905
  },
  "waterproof-breathable-fabric": {
@@ -3497,7 +3618,7 @@
   "note": "",
   "status": "kept",
   "title": "Waterproof breathable fabric",
-  "type": "material",
+  "type": "assembly",
   "year": 1976
  },
  "white-led-lighting": {
@@ -3514,7 +3635,7 @@
   "note": "",
   "status": "kept",
   "title": "White LED lighting",
-  "type": "object",
+  "type": "assembly",
   "year": 1996
  },
  "wi-fi": {
@@ -3533,7 +3654,7 @@
   "note": "",
   "status": "kept",
   "title": "Wireless network",
-  "type": "practice",
+  "type": "assembly",
   "year": 1997
  },
  "wind-turbine": {
@@ -3552,7 +3673,7 @@
   "note": "",
   "status": "kept",
   "title": "Wind turbine",
-  "type": "object",
+  "type": "assembly",
   "year": 1957
  },
  "word-processor-software": {
@@ -3564,17 +3685,17 @@
   "confirmedBy": "human",
   "confirmedById": "u_oZ6GircIgGvf05OxGgyWjQ",
   "createdAt": 1795371756283,
-  "decidedAt": 1795372100306,
+  "decidedAt": 1795586569175,
   "description": "Lets people type, correct and rearrange writing on a screen before anything is printed. The words sit in the computer's memory as a long string of character codes; inserting or deleting a letter just shifts the rest along, and the program re-flows the lines to fit the page, so a document can be revised endlessly and printed clean.",
   "draw": "A late-1970s personal computer with a boxy monitor showing lines of glowing green text with a blinking block cursor in the middle of a line, and beside it a printer with a sheet of neatly typed paper feeding out.",
   "flag": "Year changed from 1983 and title shortened from 'Word processor software'. Shrayer's Electric Pencil (December 1976) was the first for personal computers; Wang's screen-based office word processors also arrived in 1976; WordStar (1978) was the first big seller. IBM's magnetic-tape typewriter (1964) was an earlier word processor with no screen.",
   "id": "word-processor-software",
   "inventor": "Michael Shrayer",
   "location": "United States",
-  "note": "",
-  "status": "kept",
+  "note": "Isnt this same as desktop publishing?",
+  "status": "rejected",
   "title": "Word processor",
-  "type": "practice",
+  "type": "assembly",
   "year": 1976
  },
  "world-wide-web": {
@@ -3591,7 +3712,7 @@
   "note": "",
   "status": "kept",
   "title": "World Wide Web",
-  "type": "practice",
+  "type": "assembly",
   "year": 1991
  },
  "zipper": {
@@ -3608,7 +3729,1461 @@
   "note": "",
   "status": "kept",
   "title": "Zipper",
-  "type": "object",
+  "type": "assembly",
   "year": 1913
+ },
+ "sleep-apnoea-mask": {
+  "id": "sleep-apnoea-mask",
+  "title": "Sleep apnoea machine",
+  "year": 1980,
+  "inventor": "Colin Sullivan",
+  "location": "Australia",
+  "type": "assembly",
+  "description": "Keeps a sleeper’s airway open when the soft walls of the throat would otherwise fall together. A blower sends air under slight pressure through a hose to a mask. A 2019 study estimated that 425 million adults aged 30–69 worldwide had moderate or severe obstructive sleep apnoea.",
+  "draw": "A sleeper in profile wearing a small nasal mask, a loose ribbed hose leading from the mask to a blower on the bedside table.",
+  "flag": "",
+  "source": "https://slhd.health.nsw.gov.au/rpa-museum/collections/medical-instruments",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Made obstructive sleep apnoea treatable at home each night. The year marks Sullivan’s first use on a patient in Sydney.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "satellite-distress-location": {
+  "id": "satellite-distress-location",
+  "title": "Satellite distress location",
+  "year": 1982,
+  "inventor": "Cospas-Sarsat",
+  "location": "International",
+  "type": "assembly",
+  "description": "Lets rescuers find a downed aircraft, a boat or a walker beyond radio range of shore. A distress beacon sends an alert through the international Cospas-Sarsat satellite system. Early ground stations found the beacon by measuring the shift in its radio frequency as a satellite passed overhead.",
+  "draw": "An orange distress beacon beside a stranded bush plane in forest, with a small polar-orbiting satellite high above the horizon.",
+  "flag": "",
+  "source": "https://www.sarsat.noaa.gov/history-of-the-sarsat-program/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "A satellite picked up a distress call that led rescuers to three people in Canada in 1982. The system also serves mariners and people on foot.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "domain-name-system": {
+  "id": "domain-name-system",
+  "title": "Domain name system",
+  "year": 1983,
+  "inventor": "Paul Mockapetris",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Finds the numbered internet address behind a name. A resolver asks a series of name servers, each responsible for a smaller branch of the naming tree, until one supplies the requested record. The resolver saves the answer for a limited time.",
+  "draw": "A branching directory drawn on a systems operator’s terminal beside a paper notebook, with one path from the root to a single machine picked out in colour.",
+  "flag": "",
+  "source": "https://www.isi.edu/news/43031/isi-names-dr-paul-mockapetris-visiting-scholar/",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Gave the growing internet a shared directory that no single operator had to keep up to date. It looks up names for mail as well as for the Web.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "electronic-toll-collection": {
+  "id": "electronic-toll-collection",
+  "title": "Electronic toll collection",
+  "year": 1987,
+  "inventor": "Norwegian road authorities",
+  "location": "Norway",
+  "type": "assembly",
+  "description": "Charges a vehicle for using a road as it passes a reader. A roadside antenna exchanges a short radio message with a tag attached to the vehicle. The toll operator matches the tag to an account and records the crossing.",
+  "draw": "A single car passing a toll reader suspended over its lane, with a small tag on the inside of the windscreen facing the reader.",
+  "flag": "",
+  "source": "https://www.piarc.org/ressources/documents/285%2C2.1s-Waersted-0405C11.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Ålesund put electronic fee collection into service in 1987. It removed the cash transaction that held up each lane.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "bone-density-scanner": {
+  "id": "bone-density-scanner",
+  "title": "Bone density scanner",
+  "year": 1987,
+  "inventor": "Hologic",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Measures how much mineral a bone contains. The scanner passes X-rays of two different energies through the hip or spine. Bone and soft tissue absorb the two beams in different proportions, so the machine can separate their contributions to the shadow.",
+  "draw": "An adult lying on a flat scanning table beneath a low open arm positioned above the hip, no enclosed tunnel.",
+  "flag": "",
+  "source": "https://www.hologic.com/about/hologic-timeline",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dual-energy X-ray absorptiometry became a standard examination for osteoporosis. The date is the commercial introduction of the X-ray instrument.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "newborn-hearing-screen": {
+  "id": "newborn-hearing-screen",
+  "title": "Newborn hearing screen",
+  "year": 1988,
+  "inventor": "David Kemp and Peter Bray",
+  "location": "England",
+  "type": "assembly",
+  "description": "Checks a baby’s hearing before the baby can answer a question. A soft probe plays clicks into the ear. A tiny microphone listens for the much fainter sounds made by a working inner ear in response. An absent response calls for a further hearing test.",
+  "draw": "A sleeping swaddled newborn held by a parent while a clinician rests a small soft-tipped probe at the entrance to one ear.",
+  "flag": "",
+  "source": "https://oaes.com/AAA-OAE-Audiology.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Made hearing checks practical on maternity wards. This card dates the commercial ear-emission instrument, which preceded universal screening programmes.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "aortic-stent-graft": {
+  "id": "aortic-stent-graft",
+  "title": "Aortic stent graft",
+  "year": 1990,
+  "inventor": "Juan Parodi and Julio Palmaz",
+  "location": "Argentina",
+  "type": "assembly",
+  "description": "Gives blood a new path through a weakened stretch of the aorta. A fabric tube arrives folded inside a catheter. A metal support opens against healthy artery on either side, so blood flows through the lining and takes pressure off the bulge.",
+  "draw": "A clean tabletop model with a fabric-lined metal mesh tube spanning a bulge inside a transparent Y-shaped demonstration pipe, no human tissue.",
+  "flag": "",
+  "source": "https://consultqd.clevelandclinic.org/30-years-of-evar-roots-of-the-pivotal-endovascular-procedure-reach-back-to-cleveland-clinic",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Let surgeons repair an abdominal aortic aneurysm from inside the blood vessel. A coronary stent props open a narrowed vessel and has no fabric bypass.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "high-pressure-food-preservation": {
+  "id": "high-pressure-food-preservation",
+  "title": "High-pressure food processing",
+  "year": 1990,
+  "inventor": "Meidi-ya",
+  "location": "Japan",
+  "type": "assembly",
+  "description": "Preserves juice, fruit and other foods after packaging. Sealed packs go into a strong vessel filled with water. A pump raises the pressure throughout the vessel, disabling many spoilage microbes while leaving much of the food’s fresh flavour intact.",
+  "draw": "Cutaway of a thick industrial cylinder holding closed juice bottles in a water bath, with the round locking door open at one end.",
+  "flag": "",
+  "source": "https://www.jstage.jst.go.jp/article/nogeikagaku1924/65/10/65_10_1469/_pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "borderline",
+  "selectionRule": "m1",
+  "note": "First sold in Japan as pressure-treated fruit products. This is an alternative to heating the food during processing.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "automatic-milking": {
+  "id": "automatic-milking",
+  "title": "Robotic milking",
+  "year": 1992,
+  "inventor": "Lely",
+  "location": "Netherlands",
+  "type": "assembly",
+  "description": "A cow enters the milking stall on her own. Sensors locate each teat and a robot arm attaches the cups, a job a farmer used to do by hand. The cups then draw milk by vacuum, just as they do in a conventional milking parlour.",
+  "draw": "A cow standing calmly in a single open-sided stall, a low jointed arm guiding a cluster of four teat cups up from below.",
+  "flag": "",
+  "source": "https://communications.lely.com/media/filer_public/72/d4/72d4ae24-7f7b-440c-84af-01d2d7a80715/fms_melkwinning_brochure_en.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "borderline",
+  "selectionRule": "m1",
+  "note": "The 1992 Dutch installation automated finding the teats and fitting the cups. Vacuum milking was already standard.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "friction-stir-welding": {
+  "id": "friction-stir-welding",
+  "title": "Friction stir welding",
+  "year": 1995,
+  "inventor": "TWI and Hydro Aluminium",
+  "location": "England and Norway",
+  "type": "assembly",
+  "description": "Joins metal plates without melting their edges. A spinning tool presses into the seam and travels along it. The metal softens under the tool, which stirs material from both sides together and leaves a solid joint as it moves on.",
+  "draw": "Two aluminium plates clamped edge to edge under a short rotating pin, with a smooth welded seam behind the tool and a visible join ahead.",
+  "flag": "",
+  "source": "https://www.belspo.be/belspo/organisation/publ/pub_ostc/P2/rappP2-02_en.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "rejected",
+  "recommendation": "borderline",
+  "selectionRule": "m1",
+  "note": "Industrial production followed TWI’s 1991 invention. Hydro used it commercially for aluminium panels in 1995.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "suction-wound-dressing": {
+  "id": "suction-wound-dressing",
+  "title": "Suction wound dressing",
+  "year": 1995,
+  "inventor": "L. Argenta and M. Morykwas",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Draws fluid away from a wound under a sealed dressing. A porous pad sits beneath an airtight film. A small pump lowers the pressure through a tube, drawing fluid into a collection container and pulling the dressing gently against the wound.",
+  "draw": "An intact bandaged lower leg with a clear film over a foam pad and a thin tube leading to a portable canister, no exposed wound.",
+  "flag": "",
+  "source": "https://www.sec.gov/Archives/edgar/data/1558281/000144530512003441/kci09142012s-4a.htm",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Turned controlled suction into a portable dressing used in wound care. The year marks commercial availability.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "retinal-optical-tomography": {
+  "id": "retinal-optical-tomography",
+  "title": "Optical coherence tomography",
+  "year": 1996,
+  "inventor": "MIT and Zeiss",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Shows the layers at the back of a living eye. The instrument splits a beam of light, sending one part into the eye and the other along a known path. Comparing the returning waves at successive points builds a cross-section of the retina.",
+  "draw": "A seated patient at a chin rest facing an eye scanner, its adjacent monitor showing a shallow curved stack of retinal layers.",
+  "flag": "",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968928/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Became a routine way to examine the retina. The research images appeared in 1991 and the first commercial eye scanner followed in 1996.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "optical-recycling-sorter": {
+  "id": "optical-recycling-sorter",
+  "title": "Optical recycling sorter",
+  "year": 1996,
+  "inventor": "Titech",
+  "location": "Norway",
+  "type": "assembly",
+  "description": "Separates different kinds of discarded packaging on a moving belt. A sensor reads the infrared light reflected by each piece. When the piece reaches the end of the belt, a timed puff of air sends the selected material into a separate chute.",
+  "draw": "Three plastic containers at the end of a conveyor, an optical head scanning from above and a single air jet diverting one container sideways.",
+  "flag": "",
+  "source": "https://www.tomra.com/waste-metal-recycling/media-center/news/2026/history-of-autosort",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Made it practical for sorting plants to recover different plastics from the same moving stream of waste.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "micromirror-projector": {
+  "id": "micromirror-projector",
+  "title": "Micromirror projector",
+  "year": 1996,
+  "inventor": "Larry Hornbeck, TI",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Projects a picture with an array of tilting mirrors so small that each represents one pixel. Each mirror tips light towards the projection lens or away from it. The fraction of time it spends facing the lens sets the brightness of that spot.",
+  "draw": "A projector with a cutaway optical path from a lamp onto a tilted chip and out through a lens, with a magnified patch showing tiny square hinged mirrors.",
+  "flag": "",
+  "source": "https://www.ti.com/content/dam/videos/external-videos/en-us/1/3816841626001/5195311947001.mp4/subassets/DLP_Optical_Sensing_Webinar.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The first commercial systems shipped in 1996. The same light-steering mechanism went into classroom projectors and digital cinemas.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "deep-ocean-tsunami-buoy": {
+  "id": "deep-ocean-tsunami-buoy",
+  "title": "Deep-ocean tsunami buoy",
+  "year": 1999,
+  "inventor": "NOAA",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Detects a tsunami while it is still far from land. A recorder on the seabed senses the tiny pressure change as the wave passes overhead and sends a sound signal up to a buoy. The buoy relays the measurements to a warning centre by satellite.",
+  "draw": "A seabed pressure recorder directly below a tethered yellow surface buoy, with the anchor line separate from the acoustic path to the recorder.",
+  "flag": "",
+  "source": "https://www.pmel.noaa.gov/pubs/docs/ITS2001/R-24_Meinig.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Warning centres could check an earthquake against an actual wave. NOAA dates its operational prototype to 1999, after earlier experimental deployments.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "content-delivery-network": {
+  "id": "content-delivery-network",
+  "title": "Content delivery network",
+  "year": 1999,
+  "inventor": "Akamai",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Delivers a website’s files from servers near its readers. The network directs each request to a suitable server. If that server has a fresh copy it sends it at once, and if it lacks one it fetches the file from the publisher.",
+  "draw": "A map on an operator’s screen showing the same photograph held in three cities, with a reader receiving a copy from the nearest city.",
+  "flag": "",
+  "source": "https://www.akamai.com/company/company-history",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "An ordinary publisher could serve the same files worldwide without handling every request at its own site. Akamai opened its commercial network in April 1999.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "clear-aligner-treatment": {
+  "id": "clear-aligner-treatment",
+  "title": "Clear aligner treatment",
+  "year": 1999,
+  "inventor": "Align Technology",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Straightens teeth with a succession of removable clear trays. Software plans a series of small movements. Trays formed over models of those intermediate positions press on selected teeth, and the patient changes to the next tray as the teeth move.",
+  "draw": "A row of three translucent dental trays next to three corresponding tooth models, aligned to show one front tooth shifting a little between stages.",
+  "flag": "",
+  "source": "https://www.aligntech.com/about",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 1999 commercial system made a whole course of individually shaped trays practical. The card covers the treatment, including the design and fabrication of its trays.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "aircraft-position-broadcast": {
+  "id": "aircraft-position-broadcast",
+  "title": "Aircraft position broadcast",
+  "year": 2001,
+  "inventor": "FAA Capstone programme",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets controllers see aircraft flying beyond the reach of ground radar. Each aircraft determines its own position by satellite and broadcasts it along with its identity and motion. Ground receivers can plot the reports on an air traffic display.",
+  "draw": "A small civilian plane over an Alaskan valley, a ground antenna below and a controller’s screen showing positions along the valley.",
+  "flag": "",
+  "source": "https://www.faa.gov/sites/faa.gov/files/2022-01/1997_2012_chronology.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Air traffic controllers began using ADS-B around Bethel, Alaska in 2001. The aircraft reports its own position where a radar station might never see it.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "ship-identification-broadcast": {
+  "id": "ship-identification-broadcast",
+  "title": "Ship identification broadcast",
+  "year": 2002,
+  "inventor": "IMO",
+  "location": "International",
+  "type": "assembly",
+  "description": "Lets a ship see who else is nearby and where they are heading. Each vessel broadcasts its identity, position, speed and course over marine radio. A receiver aboard another ship or on shore can follow the traffic even when the vessels are out of sight.",
+  "draw": "A harbour pilot on a ship’s bridge viewing named vessel symbols on an electronic chart while a ferry crosses outside, no military vessels.",
+  "flag": "",
+  "source": "https://www.imo.org/en/ourwork/safety/navigation/ais.aspx",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates the start of compulsory AIS carriage for new ships under the international convention. Equipment and coastal trials preceded the rollout.",
+  "changes": []
+ },
+ "song-fingerprinting": {
+  "id": "song-fingerprinting",
+  "title": "Song identification by sound",
+  "year": 2002,
+  "inventor": "Avery Wang and Shazam",
+  "location": "England",
+  "type": "assembly",
+  "description": "Identifies a recorded song from a few seconds heard in a shop or on the radio. Software picks out prominent frequencies and the times between them. It looks for the same pattern at a consistent time offset in an index of recordings.",
+  "draw": "A person holding a plain early mobile phone toward a café loudspeaker while a jukebox plays, with a small inset of a time-frequency plot.",
+  "flag": "",
+  "source": "https://www.apple.com/newsroom/2022/08/shazam-turns-20/",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 2002 service worked with a telephone call, years before smartphone apps. By 2022 the service had identified songs more than 70 billion times.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "parcel-collection-locker": {
+  "id": "parcel-collection-locker",
+  "title": "Automated parcel locker",
+  "year": 2003,
+  "inventor": "Deutsche Post and DHL",
+  "location": "Germany",
+  "type": "assembly",
+  "description": "Lets a courier deliver parcels even when nobody is home. The courier places each parcel in a separate compartment. The service sends the recipient a collection credential, and presenting it at the machine releases the door of that compartment.",
+  "draw": "A courier loading a medium box into one open door of a bank of lockers, the other doors closed and a single terminal at one end.",
+  "flag": "",
+  "source": "https://group.dhl.com/de/presse/pressemitteilungen/2023/20-jahre-packstation-ein-gelber-automat-revolutioniert-den-empfang-und-versand-von-paketen.html",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates the German public service after trials in 2001 and 2002. One locker bank serves many addresses and lets recipients collect parcels outside shop hours.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "automatic-collision-braking": {
+  "id": "automatic-collision-braking",
+  "title": "Automatic collision braking",
+  "year": 2003,
+  "inventor": "Honda",
+  "location": "Japan",
+  "type": "assembly",
+  "description": "Slows a car when it is closing too quickly on a vehicle ahead. A forward radar measures distance and closing speed. If the driver does not react in time, the controller applies the brakes to reduce the force of a crash.",
+  "draw": "Two civilian cars travelling in the same lane, the following car braking, with a small inset showing a radar unit in its front grille.",
+  "flag": "",
+  "source": "https://global.honda/en/newsroom/news/2003/4030520-eng.html?from=rich_r",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 2003 production system could apply braking on its own. Anti-lock brakes and stability control respond to wheel slip or a skid after it starts.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "wide-area-satellite-navigation-correction": {
+  "id": "wide-area-satellite-navigation-correction",
+  "title": "Satellite navigation corrections",
+  "year": 2003,
+  "inventor": "FAA",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Makes satellite navigation trustworthy enough to guide an aircraft on approach. Stations at surveyed sites compare their known positions with the incoming signals. The system broadcasts corrections and warnings by satellite, letting an aircraft tell when a reading is unsafe to use.",
+  "draw": "A small passenger plane approaching a runway in cloud, with a fixed reference antenna beside the field and a civilian navigation display in the cockpit.",
+  "flag": "",
+  "source": "https://www.nstb.tc.faa.gov/reports/waaspan6.pdf?req_time=1778889600127",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The US wide-area augmentation service was commissioned in 2003. The warning about unreliable guidance is essential to its use in aviation.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "project-crowdfunding": {
+  "id": "project-crowdfunding",
+  "title": "Online project crowdfunding",
+  "year": 2003,
+  "inventor": "Brian Camelio",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets many people finance a project before it exists. Its creator publishes a proposal and collects pledges from backers, sometimes in exchange for a copy or credit when the work is finished. Early musicians used it to pay for recordings.",
+  "draw": "A musician at a mixing desk looking at a project page with a growing row of small contributions and an unfinished recording beside it.",
+  "flag": "",
+  "source": "https://www.artistshare.com/Home/News/1291/ArtistShare-partners-with-Blue-Note",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "ArtistShare opened a dedicated fan-funding platform in 2003. The editorial question is whether pooling money to make a project deserves a practice card alongside online shopping.",
+  "changes": []
+ },
+ "mobile-public-warning": {
+  "id": "mobile-public-warning",
+  "title": "Cell broadcast warning",
+  "year": 2005,
+  "inventor": "National emergency agency",
+  "location": "South Korea",
+  "type": "assembly",
+  "description": "Sends the same emergency warning to phones in a threatened area. Authorities select the affected cells and their towers broadcast the message. A handset can receive it without registering for a list or giving the sender its phone number.",
+  "draw": "A river rising beside a town while several different people in the same neighbourhood receive the same warning on their phones.",
+  "flag": "",
+  "source": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156230391",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "South Korea introduced the public warning service on its cellular network in 2005. One tower transmits once to everyone in its cell.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "warehouse-shelf-robots": {
+  "id": "warehouse-shelf-robots",
+  "title": "Warehouse shelf robots",
+  "year": 2006,
+  "inventor": "Kiva Systems",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Bring stocked shelves to a packing station so a worker can pick several orders without walking the aisles. Low robots drive beneath movable racks, lift them and carry them across the floor. A fleet controller assigns racks and keeps the robots out of one another’s paths.",
+  "draw": "A squat wheeled robot beneath a freestanding shelf, visibly lifting its feet clear of the floor, with a packing station a short distance away.",
+  "flag": "",
+  "source": "https://cdn.aaai.org/AAAI/2007/AAAI07-282.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The designers distinguish two small 2005 pilots from a 30-robot customer installation in 2006. Moving shelves changed how fulfilment warehouses were laid out and staffed.",
+  "changes": []
+ },
+ "camera-guided-weeding": {
+  "id": "camera-guided-weeding",
+  "title": "Camera-guided weeding",
+  "year": 2008,
+  "inventor": "Garford Farm Machinery",
+  "location": "England",
+  "type": "assembly",
+  "description": "Removes weeds between individual crop plants in the same row. A camera locates the regularly spaced plants as the tractor advances. The controller times a rotating blade so it sweeps soil between plants and swings clear of each crop stem.",
+  "draw": "A tractor attachment viewed from above a row of lettuces, showing the camera ahead of a curved blade passing through the gap between two plants.",
+  "flag": "",
+  "source": "https://garford.com/about-us/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The commercial in-row machine extended mechanical weeding into the strip a conventional hoe leaves untouched around each crop plant.",
+  "changes": []
+ },
+ "coherent-optical-transmission": {
+  "id": "coherent-optical-transmission",
+  "title": "Coherent optical transmission",
+  "year": 2008,
+  "inventor": "Nortel",
+  "location": "Canada",
+  "type": "assembly",
+  "description": "Carries data in changes to a light wave travelling through fibre. At the receiver a second laser supplies a reference wave. Mixing the two lets the receiver recover changes in phase as well as brightness, and correct distortion accumulated on the journey.",
+  "draw": "A fibre-optic receiver on a bench, an incoming glass fibre and a separate reference laser meeting at an optical coupler.",
+  "flag": "",
+  "source": "https://www.ciena.com/insights/what-is/what-is-coherent-optics",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 2008 commercial digital coherent system made phase available to long-distance fibre networks and changed how much existing fibres could carry.",
+  "changes": []
+ },
+ "donor-lung-reconditioning": {
+  "id": "donor-lung-reconditioning",
+  "title": "Donor lung reconditioning",
+  "year": 2008,
+  "inventor": "Toronto General Hospital",
+  "location": "Canada",
+  "type": "assembly",
+  "description": "Lets a transplant team assess and improve a donated lung outside the body. Air moves through the airways while warm liquid circulates through the blood vessels. The team can watch how the lung exchanges gases before deciding whether to transplant it.",
+  "draw": "A wheeled clinical perfusion unit with a closed opaque organ chamber, clear tubing, pump and screen, no human tissue visible.",
+  "flag": "",
+  "source": "https://www.uhn.ca/Transplant/Lung_Transplant_Program/Documents/TLTP-World-First-Infographic.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The Toronto milestone was reconditioning damaged lungs for transplantation. Earlier teams, including one in Lund in 2001, had already assessed donor lungs outside the body.",
+  "changes": []
+ },
+ "agrivoltaics": {
+  "id": "agrivoltaics",
+  "title": "Agrivoltaics",
+  "year": 2004,
+  "inventor": "Akira Nagashima",
+  "location": "Japan",
+  "type": "assembly",
+  "description": "Uses a field for crops and electricity at the same time. Solar panels stand above the plants in spaced rows. Gaps let sunlight reach the crop and the raised supports leave room for a farmer to work underneath.",
+  "draw": "Rows of vegetables growing beneath narrow elevated rows of solar panels with clear gaps and a farmer walking below them.",
+  "flag": "",
+  "source": "https://www.isep.or.jp/wp/wp-content/uploads/2023/04/4639a8a8fff856cc504948ecdc9417e2.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "rejected",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The Chiba installation put solar sharing into practice in 2004. The decision is whether keeping the same land in cultivation distinguishes it enough from Solar farm.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "automated-ballast-water-treatment": {
+  "id": "automated-ballast-water-treatment",
+  "title": "Ballast water treatment",
+  "year": 2006,
+  "inventor": "Alfa Laval and Wallenius Water",
+  "location": "Sweden",
+  "type": "assembly",
+  "description": "Reduces the chance of a ship carrying living organisms from one harbour to another in its ballast tanks. Incoming water passes through a filter and a treatment chamber. In one widely used design, ultraviolet light acts on the organisms that pass through the filter.",
+  "draw": "A ship engine room with a pipe leading from a backwash filter into an enclosed ultraviolet chamber and onwards to a ballast tank.",
+  "flag": "",
+  "source": "https://www.alfalaval.com/en-GB/industries/marine-transportation/marine/marine-history/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates an early commercial shipboard system. Treating the water aboard the vessel made a different practice possible from exchanging ballast in the open ocean.",
+  "changes": []
+ },
+ "natural-disaster-insurance-pool": {
+  "id": "natural-disaster-insurance-pool",
+  "title": "Disaster insurance pool",
+  "year": 2007,
+  "inventor": "CCRIF",
+  "location": "Caribbean",
+  "type": "assembly",
+  "description": "Lets several governments buy cover together and receive money quickly after a disaster. An agreed model estimates losses from measurements such as hurricane wind speed. A payout follows when the model crosses a threshold, while individual damage assessments can take much longer.",
+  "draw": "A meteorologist tracking a hurricane past several Caribbean islands, alongside a simple map of the covered islands and a wind-speed gauge.",
+  "flag": "",
+  "source": "https://www.ccrif.org/about-us",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The Caribbean pool began in 2007. The distinct practice is sharing risk between governments and triggering payment from measurements. Earlier insurance contracts already used triggers.",
+  "changes": []
+ },
+ "lane-keeping-assist": {
+  "id": "lane-keeping-assist",
+  "title": "Lane keeping assist",
+  "year": 2001,
+  "inventor": "Nissan",
+  "location": "Japan",
+  "type": "assembly",
+  "description": "Helps a driver keep a car within its lane. A camera watches the painted lines ahead. The controller estimates where the car is heading and applies a small steering correction as it approaches a line. The driver retains control of the wheel.",
+  "draw": "A car on a clearly marked road with both of the driver’s hands on the wheel and a small forward camera mounted at the top of the windscreen.",
+  "flag": "",
+  "source": "https://www.nissan-global.com/EN/COMPANY/PROFILE/HERITAGE/2000/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Nissan fitted straight-road assistance to a production car in 2001. Sensing lane position and acting on the steering is a different operation from stabilising a skid.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "collaborative-robot-arm": {
+  "id": "collaborative-robot-arm",
+  "title": "Collaborative robot arm",
+  "year": 2008,
+  "inventor": "Universal Robots",
+  "location": "Denmark",
+  "type": "assembly",
+  "description": "Shares a workstation with a person. The arm moves a workpiece through a sequence of positions, watching the load on its joints as it goes. It can stop when it meets unexpected resistance, and an operator can guide it by hand to teach a new movement.",
+  "draw": "A worker standing beside a compact articulated arm on the same bench, guiding its tool end towards a small part with both hands.",
+  "flag": "",
+  "source": "https://www.universal-robots.com/news-and-media/news-center/the-history-behind-collaborative-robots-cobots/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The 2008 commercial installation put a powered arm beside workers in a plastics factory. Earlier collaborative machines existed. Sharing the work area is the case for a separate card from Robots.",
+  "changes": []
+ },
+ "household-water-purification-packet": {
+  "id": "household-water-purification-packet",
+  "title": "Packet water treatment",
+  "year": 2004,
+  "inventor": "P&G and CDC",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Makes cloudy water clearer and safer to drink. A salt in the powder draws fine dirt into clumps that settle out and can be strained away. A chlorine compound in the same packet disinfects the water.",
+  "draw": "A plain powder packet beside two transparent pails, one with muddy water and settled clumps, the other with clear water after straining, no instructions or measurements.",
+  "flag": "",
+  "source": "https://us.pg.com/citizenship_report_2021_summary_screen_reader_enabled.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates the humanitarian programme that distributed the packets at scale. It had supplied enough packets to treat 19 billion litres by 2021. Unlike chlorination alone, the packet also removes suspended dirt.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "responsive-web-design": {
+  "id": "responsive-web-design",
+  "title": "Responsive web design",
+  "year": 2010,
+  "inventor": "Ethan Marcotte",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets a single page fit a phone, a tablet or a wide screen. The browser measures the space available and applies a matching set of layout rules. Columns can stack vertically, and images shrink along with the columns that contain them.",
+  "draw": "The same article displayed on a narrow phone and a wide desktop monitor, with the same photograph above the text on one and beside it on the other.",
+  "flag": "",
+  "source": "https://alistapart.com/article/responsive-web-design/",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 2010 working examples brought flexible grids, scalable images and conditional style rules together. It became a standard way to publish one page for different screens.",
+  "changes": []
+ },
+ "emergency-caller-location": {
+  "id": "emergency-caller-location",
+  "title": "Emergency caller location",
+  "year": 2014,
+  "inventor": "BT, EE and HTC",
+  "location": "UK",
+  "type": "assembly",
+  "description": "Tells the emergency dispatcher where a caller is, even if the caller cannot name the street. Dialling the emergency number prompts the handset to work out its position. It sends the coordinates in a separate message while the voice call continues.",
+  "draw": "A dispatcher receiving a location dot on a street map while a caller stands at an unmarked rural junction holding a phone to their ear.",
+  "flag": "",
+  "source": "https://eena.org/wp-content/uploads/2019/10/2019_07_17_AML_Report_Card_Update-1.pdf",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The UK service started on a small set of handsets in 2014. It changed what information reaches the dispatcher during an ordinary emergency call.",
+  "changes": []
+ },
+ "automatic-website-certificates": {
+  "id": "automatic-website-certificates",
+  "title": "Automatic website certificates",
+  "year": 2015,
+  "inventor": "Internet Security Research Group",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets websites obtain and renew a certificate automatically. A service asks the site operator’s software to demonstrate control of a domain, for example by putting a particular answer at a specified address. After checking the answer it signs a certificate for the site.",
+  "draw": "A web administrator’s screen with several domain certificates automatically renewing on a calendar while a browser loads one of the sites.",
+  "flag": "",
+  "source": "https://letsencrypt.org/2015/12/03/entering-public-beta.html",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The 2015 public service made repeated issuance practical for site operators. The editorial question is whether automating proof of control earns a card beyond Public-key encryption.",
+  "changes": []
+ },
+ "vehicle-to-grid-charging": {
+  "id": "vehicle-to-grid-charging",
+  "title": "Vehicle-to-grid charging",
+  "year": 2016,
+  "inventor": "Nuvve, Enel and Nissan",
+  "location": "Denmark",
+  "type": "assembly",
+  "description": "Lets parked electric vehicles supply the grid as well as draw from it. A controller asks connected chargers for power when the grid needs it. An inverter converts battery current to alternating current, leaving the vehicles with enough charge for their next trips.",
+  "draw": "Several electric delivery vans at a depot connected by cables to bidirectional chargers, with one grid connection for the row.",
+  "flag": "",
+  "source": "https://www.enel.com/content/dam/enel-com/documenti/investitori/informazioni-finanziarie/2016/annuali/en/annual-report_2016.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The Frederiksberg fleet began commercial grid service in 2016. The same batteries can move vehicles during the day and deliver power while parked.",
+  "changes": []
+ },
+ "federated-learning": {
+  "id": "federated-learning",
+  "title": "Federated learning",
+  "year": 2017,
+  "inventor": "Google",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Trains a shared model on examples held by many devices. Each participating device improves a copy using its own examples. The service combines the changes and sends out the revised model, so the original examples can stay on the devices.",
+  "draw": "Several phones showing different typed sentences, each sending a small numerical update toward a common model, with the sentences remaining on their respective screens.",
+  "flag": "",
+  "source": "https://research.google/blog/federated-learning-with-formal-differential-privacy-guarantees/",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Google introduced the method in 2017 and used it for mobile keyboards. Keeping the examples on the device changes how training can be organised across many owners.",
+  "changes": []
+ },
+ "autonomous-eye-screening": {
+  "id": "autonomous-eye-screening",
+  "title": "Automated diabetic eye screening",
+  "year": 2018,
+  "inventor": "Michael Abràmoff and IDx",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Screens a person with diabetes for retinal damage during a primary care visit. A camera photographs the back of each eye. Software checks image quality, looks for signs of damage and reports whether the person needs referral to an eye specialist.",
+  "draw": "A primary care nurse taking a seated patient’s retinal photograph, with two circular retinal images visible on a nearby screen.",
+  "flag": "",
+  "source": "https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf?trk=article-ssr-frontend-pulse_little-text-block",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 2018 US authorisation let primary care staff obtain a screening result without an eye specialist interpreting the photographs. This gives the method a different user from a conventional eye scan.",
+  "changes": []
+ },
+ "in-camera-virtual-sets": {
+  "id": "in-camera-virtual-sets",
+  "title": "In-camera virtual sets",
+  "year": 2019,
+  "inventor": "Industrial Light & Magic",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Films actors against a digital setting that moves correctly with the camera. A tracking system measures the camera’s position. A curved wall of LEDs shows the view from that point and lights the actors with the colours of the scene.",
+  "draw": "A physical film camera pointed at an actor in front of a curved LED wall showing a desert, with the edge of the screen and the studio floor visible.",
+  "flag": "",
+  "source": "https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "A series shot with this system aired in 2019. Camera tracking changes the backdrop’s perspective during the shot and the wall supplies real light on set.",
+  "changes": []
+ },
+ "open-banking-permissions": {
+  "id": "open-banking-permissions",
+  "title": "Open banking",
+  "year": 2018,
+  "inventor": "Open Banking UK",
+  "location": "UK",
+  "type": "assembly",
+  "description": "Lets an account holder authorise a separate service to read account information or start a payment. The bank authenticates its customer, records the permission given and exposes just the authorised operations to the other service. The customer can withdraw access.",
+  "draw": "A customer approving access to one bank account on a bank screen, next to a separate budgeting app waiting for permission.",
+  "flag": "",
+  "source": "https://www.openbanking.org.uk/news/uks-open-banking-launch-13-january-2018/",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The UK’s standardised service went live in January 2018. The case for a separate card from Online banking is the customer’s ability to delegate limited access to another provider.",
+  "changes": []
+ },
+ "commercial-methane-plume-mapping": {
+  "id": "commercial-methane-plume-mapping",
+  "title": "Methane leak mapping from space",
+  "year": 2020,
+  "inventor": "GHGSat",
+  "location": "Canada",
+  "type": "assembly",
+  "description": "Finds large methane leaks at individual facilities from orbit. A spectrometer measures reflected sunlight in bands where methane absorbs it. A patch of stronger absorption downwind of a site reveals a plume that an inspector on the ground can investigate.",
+  "draw": "An orbital view of an industrial site with a single translucent methane plume trailing downwind on a measurement overlay, no visible smoke in the underlying landscape.",
+  "flag": "",
+  "source": "https://www.ghgsat.com/upload/misc/GHGSat_Mediakit_23.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m5",
+  "note": "Dates the first commercial satellite in the fleet. A 2016 demonstrator had already made measurements. The field-use case is locating specific leaks for repair.",
+  "changes": []
+ },
+ "digital-health-certificate": {
+  "id": "digital-health-certificate",
+  "title": "Verifiable health certificate",
+  "year": 2021,
+  "inventor": "EU member states",
+  "location": "European Union",
+  "type": "assembly",
+  "description": "Lets a checker verify a health record printed on paper or shown on a phone. A square code carries the record and the issuer’s digital signature. A verifier reads the code and checks the signature using a trusted public key, including when the checker is offline.",
+  "draw": "A traveller holding a paper certificate with a square code while a verifier scans it with a handset, with fictitious details and no readable personal information.",
+  "flag": "",
+  "source": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/safe-covid-19-vaccines-europeans/eu-digital-covid-certificate_en",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The EU scheme issued more than two billion COVID certificates. The question is whether a signed health record that works across borders merits a card beside QR code and Biometric digital ID.",
+  "changes": []
+ },
+ "pulsed-field-ablation": {
+  "id": "pulsed-field-ablation",
+  "title": "Pulsed field ablation",
+  "year": 2021,
+  "inventor": "Farapulse",
+  "location": "Europe",
+  "type": "assembly",
+  "description": "Treats an irregular heart rhythm by interrupting unwanted electrical signals. A catheter placed inside the heart delivers brief electric pulses. The pulses disrupt cell membranes in a selected band of tissue so it can no longer carry the stray signal.",
+  "draw": "An electrophysiologist at a clinical console beside a simple heart diagram, with a separate inset showing the rounded multi-electrode catheter head, no exposed tissue.",
+  "flag": "",
+  "source": "https://www.bostonscientific.com/en-US/products/catheters--ablation/farapulse/clinical-data/.html",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m5",
+  "note": "European commercial use began in 2021. The manufacturer reports use in over 200,000 patients. Electric fields provide a different mechanism from burning or freezing tissue.",
+  "changes": []
+ },
+ "semi-automated-offside": {
+  "id": "semi-automated-offside",
+  "title": "Semi-automated offside",
+  "year": 2022,
+  "inventor": "FIFA and UEFA",
+  "location": "International",
+  "type": "assembly",
+  "description": "Helps officials tell whether a footballer was offside at the instant a team-mate played the ball. Several cameras track body positions from different angles. Software locates the attacker and defenders at that instant and proposes a line for a video official to check.",
+  "draw": "A football pitch seen from above with the ball at the passer’s foot and a virtual line across the last defenders, plus two tracking cameras at the roof edge.",
+  "flag": "",
+  "source": "https://www.uefa.com/uefasupercup/news/0278-15c78f90eab9-7bc6bb50ca65-1000--michael-oliver-to-referee-super-cup/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m5",
+  "note": "The 2021 Arab Cup tested the system. It went into competition use in 2022. The decision is whether tracking players in three dimensions warrants its own sporting practice.",
+  "changes": []
+ },
+ "photon-counting-ct": {
+  "id": "photon-counting-ct",
+  "title": "Photon-counting CT",
+  "year": 2021,
+  "inventor": "Siemens Healthineers",
+  "location": "Germany",
+  "type": "assembly",
+  "description": "Distinguishes materials in a CT image by counting individual X-ray photons and sorting them by energy. The detector turns each arriving photon into a pulse of electrical charge. Moving around the patient gives the scanner enough views to reconstruct slices of the body.",
+  "draw": "An open CT scanner gantry with a patient table, beside two clinical views of the same slice coloured differently by material.",
+  "flag": "",
+  "source": "https://www.siemens-healthineers.com/press/releases/naeotomalpha",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The clinical scanner launched in 2021. Spiral CT was dropped as a faster scan. Here a different detector measures photon energies, allowing materials to be distinguished in the same scan.",
+  "changes": []
+ },
+ "low-rank-model-adaptation": {
+  "id": "low-rank-model-adaptation",
+  "title": "Low-rank model adaptation",
+  "year": 2021,
+  "inventor": "Edward Hu’s team",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Adapts a trained neural network while leaving its original weights in place. Training changes two small tables of numbers whose product supplies a correction to a much larger table. Users can exchange these small corrections to change how the same base model behaves.",
+  "draw": "A large grid of fixed numbers alongside two narrow coloured grids that fit together, with two different image styles produced from the same base model below.",
+  "flag": "",
+  "source": "https://arxiv.org/abs/2106.09685",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The authors released working software in 2021. The adapters are used with both text and image models. As with backpropagation, the editorial call is whether this belongs in the training text.",
+  "changes": []
+ },
+ "clinician-ambient-notes": {
+  "id": "clinician-ambient-notes",
+  "title": "Ambient clinical notes",
+  "year": 2020,
+  "inventor": "Nuance",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Drafts a visit note from the conversation in an examination room. Speech recognition turns the encounter into text, and the service arranges relevant details under the headings of the clinical record. The clinician checks and signs the draft. Early services also used human reviewers.",
+  "draw": "A clinician and patient talking face to face, with a small microphone on the desk and an unsigned draft on a monitor turned to the clinician.",
+  "flag": "",
+  "source": "https://news.microsoft.com/source/2020/09/15/nuance-and-microsoft-announce-the-integration-of-dragon-ambient-experience-and-microsoft-teams-for-virtual-telehealth-consults/?ver=3.7.1",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m5",
+  "note": "Dates a commercial encounter-documentation service available in 2020. The case for a separate practice is the change from dictating a note after the visit to reviewing one drawn from the conversation.",
+  "changes": []
+ },
+ "signed-media-history": {
+  "id": "signed-media-history",
+  "title": "Signed media history",
+  "year": 2021,
+  "inventor": "Content Authenticity Initiative",
+  "location": "International",
+  "type": "assembly",
+  "description": "Lets a reader inspect a signed account of how a photograph was made and edited. Participating tools attach records of their actions and bind them to the file with digital signatures. A verifier can detect a broken record. A valid signature alone cannot establish that a scene was real.",
+  "draw": "A camera, an editing screen and a reader’s screen displaying the same photograph at three stages, with a small connected history alongside the final image.",
+  "flag": "",
+  "source": "https://www.adobe.com/content/dam/cc/en/corporate-responsibility/pdfs/Adobe-CSR-Report-2021.pdf",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m5",
+  "note": "Adobe made an editor implementation public in 2021. Earlier cameras could authenticate individual files. The question is whether preserving the history across an edit is significant enough.",
+  "changes": []
+ },
+ "regenerating-diesel-filter": {
+  "id": "regenerating-diesel-filter",
+  "title": "Regenerating diesel soot filter",
+  "year": 2000,
+  "inventor": "PSA Peugeot Citroën",
+  "location": "France",
+  "type": "assembly",
+  "description": "Traps fine soot that would otherwise leave a diesel car’s exhaust. Gas passes through the porous walls of a ceramic block, leaving particles behind. Periodically the engine raises the exhaust temperature so the collected soot burns away and the filter can keep working.",
+  "draw": "A cutaway of a ceramic honeycomb exhaust filter with alternating plugged channels, showing soot on the inlet walls and clear outlet channels.",
+  "flag": "",
+  "source": "https://www.media.stellantis.com/em-en/psa-archive/press/psa-peugeot-citroen-has-sold-more-than-3-million-hdi-diesel-engines-fitted",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates the self-regenerating passenger-car system launched in 2000. The manufacturer reached three million installations by 2009. Earlier diesel particulate traps existed.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "mobile-card-reader": {
+  "id": "mobile-card-reader",
+  "title": "Phone card reader",
+  "year": 2010,
+  "inventor": "Jim McKelvey and Jack Dorsey",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets a stallholder take a card payment using a phone and a pocket-sized reader. Swiping a card past a magnetic head produces a signal. The original reader fed that signal into the phone’s audio socket and the payment app requested authorisation.",
+  "draw": "A stallholder sliding a card through a small unbranded reader plugged into the headphone socket of an early smartphone.",
+  "flag": "",
+  "source": "https://www.sec.gov/Archives/edgar/data/1512673/000119312515352937/d937622ds1a.htm",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The merchant can accept an existing customer’s card without a dedicated till. That is a different role from the consumer spending money with a mobile wallet.",
+  "changes": []
+ },
+ "learning-thermostat": {
+  "id": "learning-thermostat",
+  "title": "Learning thermostat",
+  "year": 2011,
+  "inventor": "Tony Fadell and Matt Rogers",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Learns when a household wants heating or cooling. It records temperature adjustments and uses signs of occupancy to build a schedule. It then adjusts the set point on its own, and a resident can change it again by turning the dial.",
+  "draw": "A hand adjusting an unbranded wall thermostat in a hallway, with a small occupancy-sensor window visible on its face.",
+  "flag": "",
+  "source": "https://downloads.nest.com/press/documents/nest-corporate-fact-sheet.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "Its schedule comes from observing the household. The question is whether that change in control justifies a separate card from a programmed thermostat.",
+  "changes": []
+ },
+ "molten-salt-solar-tower": {
+  "id": "molten-salt-solar-tower",
+  "title": "Molten-salt solar tower",
+  "year": 2011,
+  "inventor": "Torresol Energy",
+  "location": "Spain",
+  "type": "assembly",
+  "description": "Keeps a solar power station generating after sunset. A field of mirrors follows the sun and concentrates light on a receiver at the top of a tower. Hot molten salt flows to a tank and later through a steam generator that supplies a turbine.",
+  "draw": "A central tower surrounded by a field of flat tracking mirrors, with two low insulated salt tanks and a turbine hall beside the tower.",
+  "flag": "",
+  "source": "https://restservice.epri.com/publicdownload/000000000001025405/0/Product",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Gemasolar was the first commercial tower with molten salt as both the receiver fluid and heat store. The earlier US Solar Two plant demonstrated the system.",
+  "changes": []
+ },
+ "differentially-private-statistics": {
+  "id": "differentially-private-statistics",
+  "title": "Differentially private statistics",
+  "year": 2014,
+  "inventor": "Úlfar Erlingsson’s team at Google",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Measures a pattern across a population while limiting what the result reveals about any one person. In an early browser deployment, each device randomly changed some answers before reporting them. The collector knew the odds and could estimate how common an answer was across the group.",
+  "draw": "A grid of anonymous coloured response tiles with some visibly flipped, beside a bar chart showing the population pattern without identifying individual tiles.",
+  "flag": "",
+  "source": "https://research.google/pubs/rappor-randomized-aggregatable-privacy-preserving-ordinal-response/",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The formal definition dates to 2006. This card dates a deployed browser measurement system. Differential privacy has also been used to publish census statistics.",
+  "changes": []
+ },
+ "mr-guided-radiotherapy": {
+  "id": "mr-guided-radiotherapy",
+  "title": "MRI-guided radiotherapy",
+  "year": 2014,
+  "inventor": "Washington University and ViewRay",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Watches a tumour and the soft tissue around it while radiation treatment is being delivered. Magnetic resonance images show motion during breathing. The team can hold the beam when the target moves outside the planned area and resume when it returns.",
+  "draw": "An MRI-guided treatment machine with a clear central opening and a patient table, beside a console showing two slightly different outlines as a patient breathes.",
+  "flag": "",
+  "source": "https://radonc.wustl.edu/about/department-history/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The first patient was treated in 2014. An image acquired during delivery can change whether the beam is on, which gives MRI a different role from a planning scan.",
+  "changes": []
+ },
+ "remote-visual-assistance": {
+  "id": "remote-visual-assistance",
+  "title": "Remote visual assistance",
+  "year": 2015,
+  "inventor": "Hans Jørgen Wiberg",
+  "location": "Denmark",
+  "type": "assembly",
+  "description": "Connects a blind or low-vision person with a sighted volunteer for a short task. The caller points the phone camera at something, such as two similar food packets. The volunteer sees the live picture and talks the caller through what is there.",
+  "draw": "A person aiming a phone camera at two similar unopened food packages, with a remote volunteer looking at the live view on another phone.",
+  "flag": "",
+  "source": "https://www.bemyeyes.com/about-us/?lang=hi",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "A volunteer network launched in 2015 made this assistance available on demand. The decision is whether matching a caller with a volunteer adds enough beyond Video calling.",
+  "changes": []
+ },
+ "floating-gas-liquefaction": {
+  "id": "floating-gas-liquefaction",
+  "title": "Floating gas liquefaction",
+  "year": 2016,
+  "inventor": "Petronas",
+  "location": "Malaysia",
+  "type": "assembly",
+  "description": "Turns gas from an offshore field into a liquid without first piping it to the coast. Refrigeration equipment on a moored vessel cools the gas until it condenses. Insulated tanks hold the liquid until a tanker comes alongside to collect it.",
+  "draw": "A processing vessel moored at an offshore gas field with a separate tanker alongside, pipework and heat exchangers on the first vessel’s deck.",
+  "flag": "",
+  "source": "https://www.petronas.com/media/media-releases/successful-production-lng-petronas-first-floating-lng-facility-pflng-satu",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The Malaysian plant produced gas in December 2016 and shipped its first cargo in 2017. A gas tanker carries gas already liquefied elsewhere. The proposed card covers the floating processing plant.",
+  "changes": []
+ },
+ "limestone-calcined-clay-cement": {
+  "id": "limestone-calcined-clay-cement",
+  "title": "Limestone calcined clay cement",
+  "year": 2020,
+  "inventor": "LC3 research team and Cementos Argos",
+  "location": "Colombia",
+  "type": "assembly",
+  "description": "Makes a concrete binder with less kiln-fired clinker. Ground limestone and heated clay replace a substantial share of the clinker in the blend. When water is added, the ingredients react together and the paste hardens around the sand and stone in concrete.",
+  "draw": "Small samples of pale limestone, reddish calcined clay and dark clinker beside a cured concrete block and a plain mixing vessel.",
+  "flag": "",
+  "source": "https://argos.co/documents/ir/3b486888-38d2-4e1d-bc93-cf88f9411ce5.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m5",
+  "note": "Dates commercial production at Rioclaro after earlier trials in Cuba and India. Using less clinker cuts the emissions associated with making the binder.",
+  "changes": []
+ },
+ "laser-weeding": {
+  "id": "laser-weeding",
+  "title": "Laser weeding",
+  "year": 2022,
+  "inventor": "Carbon Robotics",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Kills a weed between crop plants without touching the soil. Cameras locate the plant and software identifies its growing point. A laser briefly heats that spot while leaving the neighbouring crop in place.",
+  "draw": "A shielded agricultural implement following vegetable rows, with an inset of its downward-facing camera and optical head over a single small weed, no exposed beam.",
+  "flag": "",
+  "source": "https://carbonrobotics.com/laserweeder",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "Dates the commercial tractor implement after a 2021 autonomous version. More than 100 growers operate it. The question is whether the change from a mechanical blade to light earns a separate card.",
+  "changes": []
+ },
+ "electronic-tax-invoice": {
+  "id": "electronic-tax-invoice",
+  "title": "Electronic tax invoice",
+  "year": 2003,
+  "inventor": "Servicio de Impuestos Internos",
+  "location": "Chile",
+  "type": "assembly",
+  "description": "Lets a seller issue a tax invoice that the buyer and the tax authority can check electronically. The Chilean system assigns authorised document numbers and requires the seller to sign the structured record digitally. The invoice can then pass directly into the buyer’s accounts.",
+  "draw": "A shop bookkeeper sending one invoice from a desktop terminal, with matching document numbers on the buyer’s copy and the tax office’s record.",
+  "flag": "",
+  "source": "https://publications.iadb.org/publications/english/document/The-Digital-Transformation-of-Latin-American-Tax-Administrations-The-Case-of-Chile.pdf",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "rejected",
+  "recommendation": "borderline",
+  "selectionRule": "m1",
+  "note": "Dates the Chilean national system, an influential model in Latin America. A signed tax document with a government-authorised number does a job an emailed bill cannot.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "mass-open-online-course": {
+  "id": "mass-open-online-course",
+  "title": "Mass open online course",
+  "year": 2008,
+  "inventor": "G. Siemens and S. Downes",
+  "location": "Canada",
+  "type": "assembly",
+  "description": "Opens a scheduled course to people beyond the enrolled class. In an early Canadian course, participants published their work on their own sites, followed one another’s contributions and received a daily digest. A small group took the same course for university credit.",
+  "draw": "A lecturer reading a daily digest beside a world map of participants, with a remote student contributing a short piece from a laptop.",
+  "flag": "",
+  "source": "https://www.downes.ca/post/53418",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "The 2008 course enrolled 24 paying students alongside about 2,200 free participants. The open participation model gives it a stronger claim than simply moving lectures online.",
+  "changes": []
+ },
+ "crowdsourced-crisis-map": {
+  "id": "crowdsourced-crisis-map",
+  "title": "Crowdsourced crisis map",
+  "year": 2008,
+  "inventor": "Ushahidi",
+  "location": "Kenya",
+  "type": "assembly",
+  "description": "Builds a map of an unfolding emergency from reports sent by people at the scene. A team receives messages, checks what it can and attaches a place and time to each report. The shared map can show, for example, which roads a flood has cut off.",
+  "draw": "A volunteer at a laptop arranging incoming flood reports on a town map while a resident sends a text from beside a flooded road.",
+  "flag": "",
+  "source": "https://www.ushahidi.com/uploads/USHAHIDI-Election-Toolkit.pdf?_cchid=38ff570a41288c9ceff06b0efbbcc41e",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Kenyan volunteers built the first Ushahidi map in 2008. It gave residents a way to report conditions directly to one another and to emergency responders.",
+  "changes": []
+ },
+ "speech-to-text-dictation": {
+  "id": "speech-to-text-dictation",
+  "title": "Speech-to-text dictation",
+  "year": 1990,
+  "inventor": "James and Janet Baker",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Turns spoken words into editable text. An early general-purpose system compared sounds with likely word sequences and asked speakers to pause between words. Later systems understood continuous speech. By 2012, deep neural networks were recognising speech on phones.",
+  "draw": "A person speaking into a headset beside an early desktop monitor, with a line of text appearing in a document and the person’s hands away from the keyboard.",
+  "flag": "",
+  "source": "https://archive.computerhistory.org/resources/access/text/2022/11/102739412-05-01-acc.pdf",
+  "software": true,
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "kept",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates a commercial general-purpose dictation system. Earlier machines recognised limited commands. Transcribing a conversation is also a working part of the proposed Ambient clinical notes card.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "naloxone-nasal-spray": {
+  "id": "naloxone-nasal-spray",
+  "title": "Naloxone nasal spray",
+  "year": 2015,
+  "inventor": "Adapt Pharma and Lightlake",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Lets a bystander give an opioid reversal medicine with a ready-filled nasal spray. A plunger drives liquid through an atomiser into the nose. The medicine enters the bloodstream and competes with opioids at receptors involved in breathing.",
+  "draw": "A single unbranded nasal spray device on a pharmacy counter, with its rounded nozzle, finger rests and thumb plunger visible.",
+  "flag": "",
+  "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/208411Orig1s006OtherR.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "Dates the first US approval of a ready-to-use nasal product. Injectable naloxone and improvised nasal kits came earlier. The judgment is whether a bystander-ready device changes access enough for a card.",
+  "changes": []
+ },
+ "dual-clutch-transmission": {
+  "id": "dual-clutch-transmission",
+  "title": "Dual-clutch transmission",
+  "year": 2003,
+  "inventor": "Volkswagen and BorgWarner",
+  "location": "Germany",
+  "type": "assembly",
+  "description": "One clutch drives the odd-numbered gears and a second drives the even ones. While one gear turns the wheels, the gearbox selects the next on the other shaft. Switching clutches lets the car change gear with little interruption in power. Most battery-electric cars use a single speed.",
+  "draw": "A cutaway gearbox with two coaxial input shafts picked out in contrasting colours, an odd and even bank of gear wheels and two adjacent clutch packs.",
+  "flag": "",
+  "source": "https://www.volkswagen-newsroom.com/en/press-releases/countdown-to-the-new-golf-golf-mk-4-the-style-icon-5453",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "rejected",
+  "recommendation": "borderline",
+  "selectionRule": "m1",
+  "note": "The 2003 milestone is the first mass-produced road car with this gearbox. By 2018 more than 40% of new Golfs in Germany used it. Most battery-electric cars use a single speed.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "platform-clinical-trial": {
+  "id": "platform-clinical-trial",
+  "title": "Platform clinical trial",
+  "year": 2005,
+  "inventor": "UK Medical Research Council",
+  "location": "UK",
+  "type": "assembly",
+  "description": "Tests several treatments against a shared comparison group in one continuing trial. When a treatment question is answered, that comparison can close while others continue. New treatments can join the same trial without starting a separate network of hospitals and patients from scratch.",
+  "draw": "A trial coordinator arranging parallel coloured treatment timelines on a board, with one shared comparison line, one treatment ending and another joining later.",
+  "flag": "",
+  "source": "https://www.stampedetrial.org/centres/final-recruitment-figures/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "rejected",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "STAMPEDE opened in 2005 and enrolled nearly 12,000 people. The decision is whether the continuing shared comparison adds enough to the existing Randomized controlled trial card.",
+  "changes": [],
+  "confirmedBy": "human"
+ },
+ "kidney-donation-chain": {
+  "id": "kidney-donation-chain",
+  "title": "Kidney donation chain",
+  "year": 2007,
+  "inventor": "Michael Rees and the APD",
+  "location": "United States",
+  "type": "assembly",
+  "description": "Links people who need kidneys with willing donors who cannot give directly to them. A donor without a named recipient gives to the first patient, whose intended donor gives to another. The operations can take place at different hospitals and on different dates.",
+  "draw": "Several pairs of people in different hospital waiting rooms, linked schematically by directional arrows starting with a single volunteer, no operations shown.",
+  "flag": "",
+  "source": "https://pubmed.ncbi.nlm.nih.gov/19279341/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "An early extended chain began with one donor in 2007 and enabled ten transplants over eight months. It removed the need for every operation in an exchange to happen at once.",
+  "changes": []
+ },
+ "multi-grip-prosthetic-hand": {
+  "id": "multi-grip-prosthetic-hand",
+  "title": "Multi-grip prosthetic hand",
+  "year": 2007,
+  "inventor": "David Gow and Touch Bionics",
+  "location": "Scotland",
+  "type": "assembly",
+  "description": "Lets someone with a missing hand choose different grips for a cup, a key or a handle. Electrodes at the socket pick up signals from the wearer’s muscles. Small motors drive individual fingers so they can close around objects of different shapes.",
+  "draw": "A wearer in a long sleeve gently grasping a paper cup with a prosthetic hand, the thumb opposed to the individually bent fingers, no exposed tissue.",
+  "flag": "",
+  "source": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/216056/dh_117982.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Dates the commercially available individually powered fingers. Earlier electrically controlled hands generally opened and closed with a single coupled grip.",
+  "changes": []
+ },
+ "renewable-diesel": {
+  "id": "renewable-diesel",
+  "title": "Renewable diesel",
+  "year": 2007,
+  "inventor": "Neste",
+  "location": "Finland",
+  "type": "assembly",
+  "description": "A diesel fuel made from oils and fats. Treatment with hydrogen turns the feedstock into hydrocarbons like those in petroleum diesel. The fuel can run in existing diesel engines and travel through ordinary fuel distribution systems.",
+  "draw": "A fuel terminal with two clearly different feedstock sample jars, one containing used cooking oil and one containing clear finished diesel, beside a civilian delivery lorry.",
+  "flag": "",
+  "source": "https://www.neste.com/news/neste-oil-to-build-a-nexbtl-renewable-diesel-plant-in-singapore",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "Dates Neste’s commercial plant at Porvoo. The finished hydrocarbons distinguish this fuel from the esters in conventional biodiesel. The editorial question is whether a fuel with an existing end use earns a material card.",
+  "changes": []
+ },
+ "remote-control-tower": {
+  "id": "remote-control-tower",
+  "title": "Remote airport control tower",
+  "year": 2015,
+  "inventor": "LFV and Saab",
+  "location": "Sweden",
+  "type": "assembly",
+  "description": "Lets an air traffic controller watch a runway from another airport. Cameras beside the airfield send a continuous panoramic view to the control room. The controller follows aircraft on the screens and talks with pilots and ground vehicles by radio.",
+  "draw": "A civilian air traffic controller facing a wide curved bank of screens showing a small airport runway, with a camera mast visible outside in an inset.",
+  "flag": "",
+  "source": "https://lfv.se/en/services/airport-services/remote-tower-services",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The Swedish centre began round-the-clock control of Örnsköldsvik from Sundsvall in 2015. The judgment is whether a controller serving a distant airport changes the practice enough.",
+  "changes": []
+ },
+ "depth-sensing-game-controller": {
+  "id": "depth-sensing-game-controller",
+  "title": "Depth-sensing game controller",
+  "year": 2010,
+  "inventor": "PrimeSense and Microsoft",
+  "location": "Israel and United States",
+  "type": "assembly",
+  "description": "Uses a player’s body as the controller. An infrared projector casts a pattern across the room and a camera sees how it shifts over nearer and farther surfaces. The game system estimates the positions of the player’s joints so a real gesture can move the character.",
+  "draw": "A single player reaching to one side in a living room, with a small horizontal sensor bar facing them and the television character mirroring the gesture.",
+  "flag": "",
+  "source": "https://news.microsoft.com/speeches/craig-mundie-and-tony-hey-research-faculty-summit-2011/",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "borderline",
+  "selectionRule": "m4",
+  "note": "The 2010 system sold eight million units within its first months. The judgment is whether its depth sensing merits a separate card beside the Video game console.",
+  "changes": []
+ },
+ "medicine-pack-verification": {
+  "id": "medicine-pack-verification",
+  "title": "Medicine pack verification",
+  "year": 2010,
+  "inventor": "Turkish Ministry of Health",
+  "location": "Turkey",
+  "type": "assembly",
+  "description": "Lets a pharmacist check an individual pack of medicine before dispensing it. Each pack carries a machine-readable serial number. A scan checks the number against a national record and registers that it has been dispensed, so the same pack cannot be claimed again.",
+  "draw": "A pharmacist scanning the small square data code on a medicine carton at the counter, with a single matching pack record on a screen, no readable personal data.",
+  "flag": "",
+  "source": "https://apps.who.int/gb/ebwha/pdf_files/WHA64-A-B-PSR/A64_APSR10.pdf",
+  "batch": 3,
+  "proposedBy": "ai",
+  "status": "proposed",
+  "recommendation": "keep",
+  "selectionRule": "m1",
+  "note": "Turkey began national point-of-dispense checks in 2010 and later extended reporting across the supply chain. Identifying a single pack makes recalls and duplicate claims traceable.",
+  "changes": []
  }
 }

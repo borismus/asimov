@@ -29,11 +29,12 @@ Output, a JSON object keyed by card id, written to your output file:
   say so in flag).
 - slots: what's in it when it works (rule 1), ingredients for a material (rule 2), techniques and
   devices for a practice (rule 3). Not how it's made (rule 4). Fill each with an existing card id
-  ("fill") or, if no card does that job, name the part as a "gap" (rule 16: list a gap only if it's
-  the card's own key part, or if 3+ new cards would share it). Use "part" only when it adds
+  ("fill"). Flag a missing reusable part for a supporting card. Omit one-off parts without a card
+  from the board list (current rule 16). Use "part" only when it adds
   information (rule 13). Newer filler than the card: rule 14.
 - phen: the effects it works by directly (rules 21–28; own level, rule 23: not one a part already
-  has). Point at an existing phenomenon card by id where one states the effect; else name the gap.
+  has). Point at an existing phenomenon card by id when it states the effect. Flag reusable
+  candidates for promotion and omit other unfilled effects.
   "None" (empty list) is fine (rule 28).
 - flag: anything uncertain, any new job, any gap you think 3+ cards share.
 Typical card: 2–5 slots, 0–2 effects. Be strict: fewer, right links beat many loose ones.

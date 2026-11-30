@@ -61,12 +61,13 @@ os.makedirs(f'{OUT}/static/images/fields')
 for t, body in TYPE_ICONS.items():
     open(f'{OUT}/static/images/fields/{t}.svg', 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">{body}</svg>')
 with open(f'{REPO}/static/stories.json') as f:
-    steam_story = next(s for s in json.load(f) if s['slug'] == 'steam-diffusion')
+    stories_by_slug = {story['slug']: story for story in json.load(f)}
+stories = [stories_by_slug[slug] for slug in ('steam-diffusion', 'knights')]
 with open(f'{OUT}/static/stories.json', 'w') as f:
-    json.dump([steam_story], f, ensure_ascii=False)
-story_ids = {step['id'] for step in steam_story['steps']}
-# These two Asimov discoveries supply historical context on the board.
-story_types = {'gas': 'phenomenon', 'gas-volume-temperature': 'phenomenon'}
+    json.dump(stories, f, ensure_ascii=False)
+story_ids = {step['id'] for story in stories for step in story['steps']}
+# Canonical cards included for story context without an existing assembly list.
+story_types = {'gas': 'phenomenon', 'gas-volume-temperature': 'phenomenon', 'standing-army': 'assembly'}
 
 # ---------- data ----------
 ALL_PHEN, all_ids = PHEN, set()

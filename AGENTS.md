@@ -60,13 +60,13 @@ law" was wrong); rule 28 (no general laws, no material properties); rule 5 (need
 - Agent briefs reusable for batch work: `CARDTEXT.md`, `PARTS.md` (incl. lessons), `ROUND4.md`.
 
 ## Where we left off (2026-11-24)
-The November 29 assembly release has 909 cards, including 214 kept inventions
+The November 29 assembly release has 910 cards, including 214 kept inventions
 (126 from the first round, 62 from batch 2 and 26 from batch 3). The exporter holds unapproved cards
 out of both board views, including when another invention names one as a part or later alternative.
 
 Assembly and Phenomenon are the two board types. Materials and methods are assemblies, including leaves. In the November 29 connection audit, eleven noncanonical cards received changes. Boris answered all five canonical questions. Alternating currents is the AC power assembly. Refrigerators keeps its current list. Electric motors loses its external battery, Improved steam engine inherits centrifugal force through its governor, and both TV cards and Oscilloscope use the shared Cathode-ray display tube. The tube owns the screen, glass envelope and beam source. The rover now lists its own backup lithium cells.
 
-The assembly Stories menu includes the 15-step steam story from `static/stories.json`.
+The assembly Stories menu includes the 15-step steam story and the 16-step Knights story from `static/stories.json`. Standing army supplies the final Knights step.
 Gas state and Gas volume temperature appear as historical context. Both board views keep the
 full story order. Tapping the focused story card opens its assembly.
 

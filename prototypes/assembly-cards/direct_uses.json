@@ -1,0 +1,200 @@
+{
+  "achromatic-lens": {
+    "glass": {"part": "crown element", "job": "bends light", "through": ["concave-lenses"], "reason": "The crown-glass element is bonded to a separate concave flint-glass element."}
+  },
+  "aircraft-position-broadcast": {
+    "radio": {"part": "position transmitter", "job": "communicates", "through": ["gps"], "reason": "The broadcast transmitter and positioning receiver perform separate jobs."}
+  },
+  "bicycle": {
+    "steel": {"part": "frame", "job": "bears the load", "through": ["ball-bearing"], "reason": "The frame bears the rider's weight. The bearings contain their own steel."}
+  },
+  "centre-pivot-irrigation": {
+    "steel": {"part": "pipe and towers", "job": "forms the body", "through": ["electric-motors"], "reason": "Steel forms the pipe and towers independently of the drive bearings."}
+  },
+  "cloud-chamber": {
+    "glass": {"part": "chamber", "job": "holds the contents", "through": ["camera"], "reason": "The chamber's walls are separate from the camera optics."}
+  },
+  "cloud-data-centres": {
+    "network-router": {"part": "internal network", "job": "communicates", "through": ["internet"], "reason": "The internal network has routers independently of its Internet uplink."}
+  },
+  "cmos-camera-chip": {
+    "transistor": {"part": "amplifier in each pixel", "job": "amplifies a signal", "through": ["integrated-circuits"], "reason": "The pixel amplifiers are distinct from the readout circuits named in the other slot."}
+  },
+  "coolidge-tube": {
+    "tungsten": {"part": "anode", "job": "makes x-rays", "through": ["tungsten-wire"], "reason": "The target and the filament are different pieces of tungsten."}
+  },
+  "dewar-flask": {
+    "glass": {"part": "walls", "job": "forms the body", "through": ["mirror"], "reason": "The walls enclose the vacuum. Mirror stands for the reflective coating on them."}
+  },
+  "digital-cellular-network-2g": {
+    "microchips": {"part": "SIM card", "job": "stores data", "through": ["mobile-phone", "smartphone"], "reason": "The SIM holds subscriber data separately from the handset's main processor."},
+    "radio-antennas": {"part": "base-station antennas", "job": "radiates waves", "through": ["mobile-phone", "smartphone"], "reason": "Base stations and handsets have separate antennas."}
+  },
+  "direct-to-home-satellite-tv": {
+    "superheterodyne-receiver": {"part": "receiver head", "job": "amplifies a signal", "through": ["television-in-the-home"], "reason": "The dish has its own receiving head upstream of the television tuner."}
+  },
+  "electric-generators": {
+    "copper": {"part": "windings", "job": "carries current", "through": ["electromagnets"], "reason": "The output winding is separate from the field winding."},
+    "insulated-wire": {"part": "windings", "job": "carries current", "through": ["electromagnets"], "reason": "Insulated wire also fills the generator's output winding slot."}
+  },
+  "electric-motors": {
+    "copper": {"part": "windings", "job": "carries current", "through": ["electromagnets"], "reason": "The armature winding carries current separately from the field winding."},
+    "insulated-wire": {"part": "windings", "job": "carries current", "through": ["electromagnets"], "reason": "Insulated wire can fill the motor's own armature winding slot."}
+  },
+  "electronic-stability-control": {
+    "microchips": {"part": "", "job": "computes", "through": ["anti-lock-brakes"], "reason": "The stability controller processes yaw and steering input independently of wheel-lock control."}
+  },
+  "emergency-caller-location": {
+    "gps": {"part": "handset position", "job": "measures", "through": ["text-messaging-sms"], "reason": "The handset obtains its location separately from transmitting the message."}
+  },
+  "first-automobile": {
+    "ball-bearing": {"part": "bearings", "job": "reduces friction", "through": ["self-starter"], "reason": "The vehicle has running-gear bearings independently of the later starter motor."},
+    "vulcanization-of-rubber": {"part": "solid tires", "job": "absorbs shocks", "through": ["self-starter"], "reason": "The original solid tyres use rubber independently of insulation in the later starter."}
+  },
+  "flexible-endoscope": {
+    "glass": {"part": "fibre bundle", "job": "carries light", "through": ["electric-light"], "reason": "The imaging fibre bundle is separate from the lamp envelope."}
+  },
+  "gps": {
+    "radio": {"part": "signal", "job": "communicates", "through": ["communications-satellites"], "reason": "The receiving equipment on the ground is distinct from radios aboard the satellites."}
+  },
+  "hard-disk-drive": {
+    "electromagnets": {"part": "Electromagnets", "job": "makes a magnetic field", "through": ["electric-motors"], "reason": "The head actuator operates independently of the spindle motor."}
+  },
+  "high-speed-rail": {
+    "copper": {"part": "overhead wire", "job": "carries current", "through": ["electric-motors"], "reason": "The overhead line carries current outside the train."},
+    "steel": {"part": "welded rails", "job": "carries traffic", "through": ["electric-motors"], "reason": "The rails are separate from the bearings on the train."}
+  },
+  "home-broadband-dsl-and-cable-modem": {
+    "insulated-wire": {"part": "cable-TV line", "job": "carries current", "through": ["telephone"], "reason": "The cable-TV connection is an alternative to the telephone-line connection."}
+  },
+  "hvdc-power-lines": {
+    "insulated-wire": {"part": "cable", "job": "carries current", "through": ["transformer"], "reason": "The transmission line runs between the converter stations, outside the transformer."}
+  },
+  "induction-cooktop": {
+    "insulated-wire": {"part": "work coil", "job": "carries current", "through": ["alternating-currents"], "reason": "The work coil is a component of the cooking surface."}
+  },
+  "lane-keeping-assist": {
+    "microchips": {"part": "steering correction", "job": "controls", "through": ["digital-camera"], "reason": "The steering controller is distinct from the camera electronics."}
+  },
+  "lcd": {
+    "transistor": {"part": "pixel switch", "job": "controls the current", "through": ["integrated-circuits"], "reason": "The pixel switches are on the panel, separate from the driver ICs."}
+  },
+  "loudspeaker": {
+    "insulated-wire": {"part": "coil", "job": "carries current", "through": ["electromagnets"], "reason": "The moving voice coil is separate from the field winding in the magnet."}
+  },
+  "maxim-gun": {
+    "steel": {"part": "barrel", "job": "forms the body", "through": ["spring"], "reason": "The body uses steel independently of the spring."}
+  },
+  "mems-motion-sensors": {
+    "silicon": {"part": "weight and springs", "job": "forms the body", "through": ["integrated-circuits"], "reason": "The moving proof mass and springs are separate structures from the readout circuits."}
+  },
+  "mobile-phone": {
+    "loudspeaker": {"part": "", "job": "turns current into sound", "through": ["radio"], "reason": "The handset has an earpiece. The Radio card supplies its radio link."}
+  },
+  "mri": {
+    "electromagnets": {"part": "Electromagnets", "job": "makes a magnetic field", "through": ["computer"], "reason": "The scanner has its own field coils independently of the computer."}
+  },
+  "optical-recycling-sorter": {
+    "valve": {"part": "air jet valve", "job": "controls flow", "through": ["air-pump"], "reason": "The ejection valve controls an individual air jet independently of pump valves."}
+  },
+  "personal-computer": {
+    "keys": {"part": "keyboard", "job": "takes input", "through": ["computer-mouse"], "reason": "The keyboard and mouse buttons are independent input devices."}
+  },
+  "portable-music-player": {
+    "transistor": {"part": "", "job": "amplifies a signal", "through": ["flash-memory"], "reason": "Audio amplification is separate from the later storage chip."}
+  },
+  "quadcopter-drone": {
+    "microchips": {"part": "", "job": "computes", "through": ["digital-camera"], "reason": "The vehicle controller is independent of the optional camera electronics."}
+  },
+  "radiotherapy": {
+    "tungsten": {"part": "target", "job": "makes x-rays", "through": ["particle-accelerator"], "reason": "The X-ray target is distinct from tungsten in the accelerator electronics."}
+  },
+  "refrigerated-transport": {
+    "improved-steam-engine": {"part": "", "job": "provides power", "through": ["steamship"], "reason": "The refrigeration machine requires its own drive independently of ship propulsion."},
+    "piston-and-cylinder": {"part": "compressor", "job": "pushes", "through": ["improved-steam-engine", "steamship"], "reason": "The refrigeration compressor has a cylinder separate from the drive engine."}
+  },
+  "refrigerators": {
+    "piston-and-cylinder": {"part": "compressor", "job": "pushes", "through": ["improved-steam-engine"], "reason": "The refrigerator's compressor and the engine driving it have different cylinders."},
+    "valve": {"part": "expansion valve", "job": "controls flow", "through": ["improved-steam-engine"], "reason": "The expansion valve controls the refrigerant independently of the engine valve."}
+  },
+  "retinal-optical-tomography": {
+    "mirror": {"part": "scanning mirror", "job": "reflects light", "through": ["interferometer"], "reason": "The scanning mirror steers the beam separately from the interferometer's reference mirror."}
+  },
+  "revolvers": {
+    "steel": {"part": "barrel", "job": "forms the body", "through": ["spring"], "reason": "The body uses steel independently of the spring."}
+  },
+  "safety-pin": {
+    "steel": {"part": "wire", "job": "forms the body", "through": ["spring"], "reason": "The wire forms the shaft and clasp as well as the spring coil."}
+  },
+  "satellite-distress-location": {
+    "radio": {"part": "distress beacon", "job": "communicates", "through": ["communications-satellites"], "reason": "The beacon and the satellite relay have different radios."}
+  },
+  "satellite-internet-constellations": {
+    "radio-antennas": {"part": "user-terminal antenna", "job": "radiates waves", "through": ["communications-satellites"], "reason": "The user terminal has its own antenna on the ground."}
+  },
+  "scanning-electron-microscope": {
+    "electromagnets": {"part": "lenses", "job": "makes a magnetic field", "through": ["oscilloscope"], "reason": "The specimen column has focusing lenses separate from the display."},
+    "electron-gun": {"part": "gun", "job": "emits electrons", "through": ["oscilloscope"], "reason": "The specimen beam and display beam have separate electron sources."}
+  },
+  "schmidt-camera": {
+    "glass": {"part": "corrector plate", "job": "bends light", "through": ["dry-plates", "mirror"], "reason": "The corrector plate is distinct from the mirror and photographic plate."}
+  },
+  "self-starter": {
+    "insulated-wire": {"part": "wiring", "job": "carries current", "through": ["electric-motors"], "reason": "The starter's supply wiring is outside its motor windings."}
+  },
+  "ship-identification-broadcast": {
+    "radio": {"part": "marine transmitter and receiver", "job": "communicates", "through": ["gps"], "reason": "The marine transmitter is separate from the navigation receiver."}
+  },
+  "smartphone": {
+    "flash-memory": {"part": "built-in storage", "job": "stores data", "through": ["digital-camera"], "reason": "The phone has system storage independently of its camera."},
+    "loudspeaker": {"part": "earpiece and speaker", "job": "turns current into sound", "through": ["gps", "radio"], "reason": "The earpiece and speaker are handset components. Radio supplies the wireless link."},
+    "microchips": {"part": "", "job": "computes", "through": ["digital-camera", "gps"], "reason": "The application processor operates independently of GPS and camera electronics."},
+    "radio": {"part": "", "job": "communicates", "through": ["gps"], "reason": "The cellular radio communicates independently of the GPS receiver."}
+  },
+  "smartwatch-and-fitness-tracker": {
+    "microchips": {"part": "", "job": "computes", "through": ["short-range-wireless-link"], "reason": "The watch has application processing independently of the radio circuitry."}
+  },
+  "spinning-frame": {
+    "gear-train": {"part": "", "job": "transmits rotation", "through": ["water-wheel"], "reason": "The frame has gearing between its rollers in addition to the water drive."}
+  },
+  "sputnik": {
+    "electric-battery": {"part": "power", "job": "stores electricity", "through": ["radio"], "reason": "The satellite has an onboard power supply for its instruments as well as its radio."}
+  },
+  "steamship": {
+    "sail": {"part": "backup thrust", "job": "provides thrust", "through": ["river-boat"], "reason": "The River boats card fills the hull slot. The backup rig is a separate slot on the ship."}
+  },
+  "stock-ticker": {
+    "insulated-wire": {"part": "line", "job": "carries current", "through": ["electromagnets"], "reason": "The incoming telegraph line connects to the instrument."}
+  },
+  "telegraph": {
+    "insulated-wire": {"part": "line", "job": "carries current", "through": ["electromagnets"], "reason": "The line between stations is outside the receiver electromagnet."}
+  },
+  "telephone": {
+    "insulated-wire": {"part": "line", "job": "carries current", "through": ["loudspeaker"], "reason": "The subscriber line is distinct from the wire inside the receiver."}
+  },
+  "telescope": {
+    "glass": {"part": "objective", "job": "bends light", "through": ["concave-lenses"], "reason": "The objective is distinct from the concave eyepiece."}
+  },
+  "tower-crane": {
+    "steel": {"part": "mast, jib and cable", "job": "forms the body", "through": ["electric-motors"], "reason": "Steel forms the mast and jib independently of the drive bearings."}
+  },
+  "traffic-light": {
+    "glass": {"part": "coloured lenses", "job": "colors", "through": ["electric-light"], "reason": "The coloured lenses are separate from the glass of the lamps."}
+  },
+  "video-calling": {
+    "loudspeaker": {"part": "voice output", "job": "turns current into sound", "through": ["internet"], "reason": "The recipient's speaker plays sound locally."},
+    "microphone": {"part": "voice input", "job": "turns sound into current", "through": ["internet"], "reason": "The caller's microphone captures the input locally."}
+  },
+  "video-tape-recorder": {
+    "electromagnets": {"part": "Electromagnets", "job": "makes a magnetic field", "through": ["electric-motors"], "reason": "The recording heads work on the tape independently of the drive motor."}
+  },
+  "voice-assistants": {
+    "deep-learning": {"part": "speech recognition", "job": "computes", "through": ["transformer-neural-network"], "reason": "Speech recognition is a separate task from the later language model."}
+  },
+  "wheatstone-bridge": {
+    "insulated-wire": {"part": "wiring", "job": "carries current", "through": ["galvanometer"], "reason": "The bridge has its own connections between the arms of the measurement circuit."}
+  },
+  "wide-area-satellite-navigation-correction": {
+    "communications-satellites": {"part": "correction broadcast", "job": "communicates", "through": ["gps"], "reason": "The correction relay is a separate broadcast from the underlying navigation signals."}
+  }
+}

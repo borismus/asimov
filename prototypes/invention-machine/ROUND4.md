@@ -51,6 +51,10 @@ Output: a JSON list, ranked, each
   "Microchips, lithium-ion battery; ★ an effect that would need a new card". Mark with ★ an effect
   the board probably lacks.
 - impact: one plain sentence on scale ("in two billion phones", "a quarter of the world's power").
+  For the review desk, give a sourced editorial judgment on whether that impact earns a
+  separate card. Name who gained a capability, how common the change became or what
+  measurable outcome improved. Specify the date, geography and unit of any count.
+  When uptake is uncertain or the change belongs on an existing card, say so.
 - rule: the rule that decided it, or "cut" for below the decade's cut.
 - why: one short sentence, written to Boris, for borderline and drop verdicts (empty for keeps).
 Check dates and facts with web search where unsure. Save progress to your output file as you go.

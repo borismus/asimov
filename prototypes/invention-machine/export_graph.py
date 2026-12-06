@@ -161,9 +161,13 @@ for cid, original in A['cards'].items():
 
 # These components take current from the containing device. Remove the old
 # source slot after filling gaps so the electromagnet retains its soft iron core.
-for cid in ('electric-motors', 'electromagnets', 'simple-electromagnet'):
+for cid in ('electric-motors', 'electromagnets', 'simple-electromagnet', 'radio-antennas'):
     original = cards.get(cid, A['cards'][cid])
     cards[cid] = dict(original, slots=[s for s in original['slots'] if s['fill'] != 'electric-battery'])
+
+# Boris approved the material link on the canonical Steel card.
+steel = A['cards']['steel']
+cards['steel'] = dict(steel, slots=[*steel['slots'], board_slot({'job': 'is an ingredient', 'fill': 'iron'})])
 
 # The Braun display tube is a shared subassembly. The oscilloscope's deflection
 # coils sit outside the glass and drive the display, so keep them on the instrument.
@@ -178,6 +182,28 @@ display_slot = board_slot({'part': 'display', 'job': 'shows the image', 'fill': 
 cards['oscilloscope'] = dict(scope, slots=[display_slot] + [
     s for s in scope['slots'] if s['fill'] not in {'glass', 'phosphor', 'electron-gun'}
 ])
+
+# Omit inherited parts from the two historical snapshots in the current overlay.
+# Their owning subassemblies still supply them. New shortcuts are checked in lists.py.
+inherited_parts = {
+    'steam-turbine': {'ball-bearing', 'centrifugal-governor'},
+    'transatlantic-liner': {'boiler'},
+    'rayon': {'cellulose'},
+    'working-steamboat': {'boiler'},
+    'typewriters': {'spring'},
+    'home-photography': {'achromatic-lens'},
+    'ultracentrifuge': {'ball-bearing'},
+    'television-in-the-home': {'loudspeaker'},
+    'controlled-fission-reactors': {'boiler'},
+    'space-shuttle': {'liquid-oxygen'},
+    'couched-lance': {'metal-stirrup'},
+    'dram': {'transistor'},
+    'ccd': {'silicon'},
+    'ft-limestone-heat-battery': {'boiler'},
+}
+for cid, inherited in inherited_parts.items():
+    row = cards[cid] if cid in cards else A['cards'][cid]
+    cards[cid] = dict(row, slots=[s for s in row['slots'] if s['fill'] not in inherited])
 
 gap_effects = {
     'Antisepsis': 'antisepsis', 'General anesthesia': 'general-anaesthesia', 'Hydration': 'hydration',

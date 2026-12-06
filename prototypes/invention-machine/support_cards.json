@@ -114,6 +114,17 @@
   "draw": "Two potted sunflowers side by side: one upright and green in moist dark soil with droplets on its leaves, the other wilted and drooping in dry cracked soil."
  },
  {
+  "id": "iron",
+  "title": "Iron",
+  "year": -3200,
+  "inventor": "Metalworkers at Gerzeh",
+  "location": "Egypt",
+  "type": "assembly",
+  "description": "Iron is a metal that can be hammered into shape. Some of the earliest surviving iron objects are beads from Gerzeh, made around 3200 BCE. Metalworkers hammered iron from a meteorite into thin sheets and rolled them into tubes. Later smiths obtained iron from ore. Iron is the main ingredient in steel.",
+  "draw": "Show a dark grey fragment of meteoritic iron, a small hammered sheet with one edge curled, and two finished short tubular iron beads viewed from different angles so their hollow rolled construction is visible. Ancient Egyptian painted relief on ochre plaster, no text.",
+  "source": "https://discovery.ucl.ac.uk/id/eprint/1430496/"
+ },
+ {
   "id": "soft-iron-core",
   "gap": "soft iron core",
   "title": "Soft iron core",
@@ -122,7 +133,16 @@
   "location": "England",
   "type": "assembly",
   "description": "An iron core concentrates the magnetic field inside a coil of wire. Soft iron picks up magnetism readily and loses most of it when the current stops. Sturgeon's horseshoe electromagnet used this to lift iron and release it again.",
-  "draw": "Show a cutaway of one coil wrapped around a solid iron bar. Expose the continuous iron core at both ends, with small iron filings clustering near the tips."
+  "draw": "Show a cutaway of one coil wrapped around a solid iron bar. Expose the continuous iron core at both ends, with small iron filings clustering near the tips.",
+  "assembly": {
+   "job": "concentrates the field",
+   "slots": [
+    {
+     "job": "forms the body",
+     "fill": "iron"
+    }
+   ]
+  }
  },
  {
   "id": "fuel-injector",

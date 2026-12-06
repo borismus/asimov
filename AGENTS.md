@@ -23,6 +23,7 @@ live at invention.cards/assembly) that links each invention to its parts and the
 - Manual card review: `python3 prototypes/invention-machine/review_cards.py` → http://127.0.0.1:8002/
   (opens on the decade judgment calls while any remain, then remaining invention selections). Each explicit card decision, rule answer, link vote and note is saved in
   `prototypes/invention-machine/review/manual.json`. Use these votes for the next board revision.
+- Inline assembly notes: run `python3 prototypes/assembly-cards/serve_notes.py` after the board build. Open http://localhost:8003/ or use the existing board at http://localhost:8000/ while the notes server is running. Flip a card and choose **Leave a note**. The pencil opens the backlog. Boris and agents triage `prototypes/invention-machine/review/board_notes.json` by note ID and open/resolved status. The local build includes these controls.
 - Art picker: `python3 prototypes/assembly-cards/art_review.py` → http://localhost:8001 (accept by
   default; Redo + note writes `prototypes/assembly-cards/art_candidates/redo.json`).
 - Images: `uv run scripts/regenerate-images.py --cards-json <file> [--ids a,b] [--n 1] --out-dir prototypes/assembly-cards/art_candidates`
@@ -35,7 +36,7 @@ live at invention.cards/assembly) that links each invention to its parts and the
   `git -c credential.helper= -c credential.helper='!gh auth git-credential' push https://github.com/borismus/<repo>.git <branch>`.
 
 ## Board rules
-`prototypes/assembly-cards/RULES.md` (rules 1–28) is the authority for parts and effects. Approved
+`prototypes/assembly-cards/RULES.md` (rules 1–29) is the authority for parts and effects. Approved
 selection rules for missing inventions (also in `prototypes/invention-machine/review/rules.json`):
 - m1 keep what's in everyday use worldwide or the standard way its field works (incl. war, farming, practices)
 - m2 drop what's only in labs/trials and research instruments
@@ -43,14 +44,14 @@ selection rules for missing inventions (also in `prototypes/invention-machine/re
 - m4 drop a version of an existing card (scaled up, shrunk, moved) — when it changed who can use it or how it works, it's a judgment call
 - m5 recent is fine once used by hundreds of millions or field-reshaping
 - m6 generic names, never brands
-Parts lessons: rule 23 (an effect a part has isn't repeated on the whole — "smartphone works by Hooke's
+Parts lessons: rule 29 (list each constituent on its direct owner; document distinct uses in overlapping branches); rule 23 (an effect a part has isn't repeated on the whole — "smartphone works by Hooke's
 law" was wrong); rule 28 (no general laws, no material properties); rule 5 (needed ≠ made of).
 
 ## Data map
 - `prototypes/invention-machine/cardtext_all.json` — text for 279 real invention candidates, including the retired language-model card.
 - `parts_all.json` — curated parts and effects for all candidates. The five `parts_out*.json`
   files are the original drafts. Edit the combined file for board changes.
-- `support_cards.json` — descriptions, draw prompts and any assemblies for 46 supporting cards.
+- `support_cards.json` — descriptions, draw prompts and any assemblies for 47 supporting cards.
 - `export_graph.py` reads the kept decisions in `review/newcards.json` and writes
   `prototypes/assembly-cards/additions.json`. The overlay also applies the approved edits to older
   parts lists. `NO_ADDITIONS=1` loads the original reviewed board.
@@ -100,8 +101,7 @@ Applied locally:
   haemoglobin light absorption, error-correcting codes, the power inverter, multiplexing, prime
   numbers and cryptographic hashes. One-off rows were removed. The original drafts retain their names.
 - Software now links to the next layer. Social media uses the Web, the Web
-  uses hypertext and the internet, and the internet uses packet switching, network routers and
-  physical lines. The smartphone uses an operating system. Deep learning links to the perceptron,
+  uses hypertext and the internet, and the internet uses network routers and physical lines. Packet switching is listed on the router. The smartphone uses an operating system. Deep learning links to the perceptron,
   artificial neuron through the perceptron, Calculus and Asimov’s Cybernetics. Boris chose to explain
   backpropagation on Deep learning itself. He kept Transformer neural network (2017) in place of
   Large language models (2022). Boris also kept Machine translation and AI image generation. Later

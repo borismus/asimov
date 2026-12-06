@@ -1,0 +1,23 @@
+<dialog id="board-notes" aria-labelledby="board-notes-title">
+  <header>
+    <h2 id="board-notes-title">Card notes</h2>
+    <button type="button" data-close aria-label="Close notes">×</button>
+  </header>
+  <form>
+    <label for="board-note-text">What needs fixing?</label>
+    <textarea id="board-note-text" rows="3" maxlength="4000" required></textarea>
+    <div class="note-actions">
+      <button type="button" data-backlog>View backlog</button>
+      <button type="submit">Save note</button>
+    </div>
+  </form>
+  <label data-filter>Status
+    <select>
+      <option value="open">Open</option>
+      <option value="resolved">Resolved</option>
+    </select>
+  </label>
+  <p role="status"></p>
+  <ul></ul>
+</dialog>
+<script type="module" src="static/board-notes.js"></script>

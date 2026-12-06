@@ -4111,7 +4111,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Dates the start of compulsory AIS carriage for new ships under the international convention. Equipment and coastal trials preceded the rollout.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "A watchkeeper can identify traffic beyond visual range. The international carriage rule covers all passenger ships and ships of at least 300 gross tonnage on international voyages. That makes this a standard part of navigation for an entire class of vessels.",
+   "source": "https://www.imo.org/en/ourwork/safety/navigation/ais.aspx"
+  }
  },
  "song-fingerprinting": {
   "id": "song-fingerprinting",
@@ -4211,7 +4216,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "ArtistShare opened a dedicated fan-funding platform in 2003. The editorial question is whether pooling money to make a project deserves a practice card alongside online shopping.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "By April 2024, backers on Kickstarter alone had funded more than 257,000 projects. Creators could raise the money to make a record, game or film before it existed. That change in who finances production earns a card alongside online shopping.",
+   "source": "https://updates.kickstarter.com/celebrating-15-years-of-kickstarter/"
+  }
  },
  "mobile-public-warning": {
   "id": "mobile-public-warning",
@@ -4250,7 +4260,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The designers distinguish two small 2005 pilots from a 30-robot customer installation in 2006. Moving shelves changed how fulfilment warehouses were laid out and staffed.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "Amazon reported more than 15,000 warehouse robots in its 2014 shareholder letter. Bringing stock to a picker changed the layout of fulfilment centres and reduced the distance workers walked to retrieve goods. One operator had already reorganised picking at industrial scale.",
+   "source": "https://ir.aboutamazon.com/files/doc_financials/annual/AMAZON-2014-Shareholder-Letter.pdf#page=2"
+  }
  },
  "camera-guided-weeding": {
   "id": "camera-guided-weeding",
@@ -4269,7 +4284,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The commercial in-row machine extended mechanical weeding into the strip a conventional hoe leaves untouched around each crop plant.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep provisionally",
+   "assessment": "In one California lettuce field trial, follow-up hand weeding took 7.4 hours per acre after a machine pass versus 16.5 by hand alone. The machine also removed some crop plants. The labour saving makes the case for the broader camera-guided technique, although this trial leaves its share of commercial acreage open.",
+   "source": "https://ucanr.edu/sites/default/files/2016-10/250563.pdf#page=2"
+  }
  },
  "coherent-optical-transmission": {
   "id": "coherent-optical-transmission",
@@ -4288,7 +4308,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The 2008 commercial digital coherent system made phase available to long-distance fibre networks and changed how much existing fibres could carry.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "In 2009 Verizon carried live traffic between Paris and Frankfurt at 100 gigabits per second on a single optical channel. Recovering the phase of the light gave operators a way to expand the capacity of long-distance fibre already in the ground. That change to the backbone earns a card.",
+   "source": "https://www.verizon.com/about/system/files/quarterly-report-bulletins/2009_q4_qb.pdf#page=19"
+  }
  },
  "donor-lung-reconditioning": {
   "id": "donor-lung-reconditioning",
@@ -4307,7 +4332,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The Toronto milestone was reconditioning damaged lungs for transplantation. Earlier teams, including one in Lund in 2001, had already assessed donor lungs outside the body.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "In a Toronto transplant series published in 2019, 230 of 936 recipients received lungs treated outside the body. The team could assess organs it might otherwise decline. That is a substantial change in the available donor pool at a major centre.",
+   "source": "https://jamanetwork.com/journals/jamasurgery/fullarticle/2752280"
+  }
  },
  "agrivoltaics": {
   "id": "agrivoltaics",
@@ -4346,7 +4376,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Dates an early commercial shipboard system. Treating the water aboard the vessel made a different practice possible from exchanging ballast in the open ocean.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "Ships can now discharge ballast at their destination while limiting the living organisms they release. The international discharge standard phased in through September 2024, and the IMO says most covered ships need treatment equipment. That is a fleet-wide change in maritime practice.",
+   "source": "https://www.imo.org/en/mediacentre/hottopics/pages/implementing-the-bwm-convention.aspx"
+  }
  },
  "natural-disaster-insurance-pool": {
   "id": "natural-disaster-insurance-pool",
@@ -4365,7 +4400,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The Caribbean pool began in 2007. The distinct practice is sharing risk between governments and triggering payment from measurements. Earlier insurance contracts already used triggers.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "After Hurricane Beryl in 2024, the regional pool paid Grenada about US$55 million within 14 days. A government could fund its response while damage was still being assessed. The timing and size of that payment make the case even with a small number of member governments.",
+   "source": "https://www.ccrif.org/sites/default/files/2025-members-workshop-tt/materials/CCRIF%20Members%20Workshop%20202425-Performance-Update.pdf#page=6"
+  }
  },
  "lane-keeping-assist": {
   "id": "lane-keeping-assist",
@@ -4404,7 +4444,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The 2008 commercial installation put a powered arm beside workers in a plastics factory. Earlier collaborative machines existed. Sharing the work area is the case for a separate card from Robots.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "The International Federation of Robotics counted 64,542 collaborative robots installed worldwide in 2024, 11.9% of all new industrial robots. Sharing a workstation with a person became a substantial category of factory automation, enough to earn a card beyond Robots.",
+   "source": "https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf#page=12"
+  }
  },
  "household-water-purification-packet": {
   "id": "household-water-purification-packet",
@@ -4444,7 +4489,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The 2010 working examples brought flexible grids, scalable images and conditional style rules together. It became a standard way to publish one page for different screens.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "A publisher can maintain one page that rearranges itself for phones and larger screens. In HTTP Archive’s 2024 sample, 94% of mobile pages passed the viewport-setting check. That measures one ingredient of responsive design, but shows how widely publishers adopted the underlying change in practice.",
+   "source": "https://almanac.httparchive.org/en/2024/seo"
+  }
  },
  "emergency-caller-location": {
   "id": "emergency-caller-location",
@@ -4464,7 +4514,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The UK service started on a small set of handsets in 2014. It changed what information reaches the dispatcher during an ordinary emergency call.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "A dispatcher can receive coordinates when the caller cannot describe the location. By September 2024 emergency answering systems in 25 EU member states, Iceland and Norway supported handset-derived location. That is a change to a public service across countries.",
+   "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52024DC0575"
+  }
  },
  "automatic-website-certificates": {
   "id": "automatic-website-certificates",
@@ -4484,7 +4539,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The 2015 public service made repeated issuance practical for site operators. The editorial question is whether automating proof of control earns a card beyond Public-key encryption.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "By December 2025, Let’s Encrypt reported serving more than 700 million websites. Automated issuance and renewal let small operators keep sites encrypted without repeatedly buying and installing certificates by hand. That scale earns a separate card from the cryptography it uses.",
+   "source": "https://letsencrypt.org/2025/12/29/eoy-letter-2025.html"
+  }
  },
  "vehicle-to-grid-charging": {
   "id": "vehicle-to-grid-charging",
@@ -4503,7 +4563,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The Frederiksberg fleet began commercial grid service in 2016. The same batteries can move vehicles during the day and deliver power while parked.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Hold",
+   "assessment": "Utrecht launched a car-sharing service in 2025 with 50 electric cars available for a scheme that returns power to the grid. A parked fleet could earn its keep twice. I’d hold this until there is evidence of a meaningful share of vehicles or grid services using it regularly.",
+   "source": "https://media.renaultgroup.com/utrecht-becomes-europes-first-city-with-a-vehicletogrid-v2g-carsharing-service/?lang=eng"
+  }
  },
  "federated-learning": {
   "id": "federated-learning",
@@ -4523,7 +4588,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Google introduced the method in 2017 and used it for mobile keyboards. Keeping the examples on the device changes how training can be organised across many owners.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "Google reported more than 30 on-device keyboard language models deployed across over 15 countries. Phones could contribute to training while keeping raw typing examples on the device. That changes which data can be used at all, a stronger claim to a card than a speed improvement.",
+   "source": "https://research.google/blog/advances-in-private-training-for-production-on-device-language-models/"
+  }
  },
  "autonomous-eye-screening": {
   "id": "autonomous-eye-screening",
@@ -4543,7 +4613,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The 2018 US authorisation let primary care staff obtain a screening result without an eye specialist interpreting the photographs. This gives the method a different user from a conventional eye scan.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "In a US randomised study of young people with diabetes, 100% offered an automated eye exam during their visit completed screening, versus 22% referred for a separate exam within six months. Moving the exam into the visit closed a measured gap in access.",
+   "source": "https://www.nature.com/articles/s41467-023-44676-z"
+  }
  },
  "in-camera-virtual-sets": {
   "id": "in-camera-virtual-sets",
@@ -4562,7 +4637,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "A series shot with this system aired in 2019. Camera tracking changes the backdrop’s perspective during the shot and the wall supplies real light on set.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep provisionally",
+   "assessment": "Industrial Light & Magic says it shot over half the first season of The Mandalorian on its virtual stage. Actors, camera operators and lighting crews could work against the final moving setting during filming. That changed how a production was made, although one series gives limited evidence of industry-wide uptake.",
+   "source": "https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/"
+  }
  },
  "open-banking-permissions": {
   "id": "open-banking-permissions",
@@ -4582,7 +4662,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The UK’s standardised service went live in January 2018. The case for a separate card from Online banking is the customer’s ability to delegate limited access to another provider.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "In March 2025 the UK recorded 13.3 million active open-banking users and 31 million payments in one month. Customers could give an outside service permission to act on their account. That became a widely used banking service in its own right.",
+   "source": "https://www.openbanking.org.uk/insights/obl-impact-report-7-open-banking-delivers-real-world-impact-as-adoption-accelerates-year-on-year/"
+  }
  },
  "commercial-methane-plume-mapping": {
   "id": "commercial-methane-plume-mapping",
@@ -4601,7 +4686,12 @@
   "recommendation": "borderline",
   "selectionRule": "m5",
   "note": "Dates the first commercial satellite in the fleet. A 2016 demonstrator had already made measurements. The field-use case is locating specific leaks for repair.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "In October 2024 the UN confirmed action on methane emissions at Hassi Messaoud in Algeria after satellite monitoring. Being able to find a particular leak and verify the response from orbit closes a gap between measuring emissions and stopping them. The evidence supports that capability, while the number of facilities reached is a separate question.",
+   "source": "https://wedocs.unep.org/items/33a43a3a-8a2a-4831-8f18-e09e472623b0"
+  }
  },
  "digital-health-certificate": {
   "id": "digital-health-certificate",
@@ -4621,7 +4711,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The EU scheme issued more than two billion COVID certificates. The question is whether a signed health record that works across borders merits a card beside QR code and Biometric digital ID.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "The EU system issued more than 2.3 billion COVID certificates, including repeat certificates for the same person. Authorities in different countries could verify the same health record for travel, and WHO adopted the system in 2023. Cross-border acceptance at that scale earns a card beyond the QR code.",
+   "source": "https://commission.europa.eu/strategy-and-policy/coronavirus-response/safe-covid-19-vaccines-europeans/eu-digital-covid-certificate_en"
+  }
  },
  "pulsed-field-ablation": {
   "id": "pulsed-field-ablation",
@@ -4640,7 +4735,12 @@
   "recommendation": "keep",
   "selectionRule": "m5",
   "note": "European commercial use began in 2021. The manufacturer reports use in over 200,000 patients. Electric fields provide a different mechanism from burning or freezing tissue.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "A 2024 registry study covered over 17,000 atrial-fibrillation patients treated at 106 centres. A different way of treating heart tissue had already entered routine practice across many hospitals. The registry establishes clinical uptake without settling which treatment is best.",
+   "source": "https://www.nature.com/articles/s41591-024-03114-3"
+  }
  },
  "semi-automated-offside": {
   "id": "semi-automated-offside",
@@ -4659,7 +4759,12 @@
   "recommendation": "borderline",
   "selectionRule": "m5",
   "note": "The 2021 Arab Cup tested the system. It went into competition use in 2022. The decision is whether tracking players in three dimensions warrants its own sporting practice.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Fold",
+   "assessment": "The English Premier League introduced the system in April 2025 to place offside lines for video officials. That matters in elite football, but the change affects one decision within video refereeing. I’d cover it as an example of video officiating.",
+   "source": "https://www.premierleague.com/news/4273447"
+  }
  },
  "photon-counting-ct": {
   "id": "photon-counting-ct",
@@ -4678,7 +4783,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The clinical scanner launched in 2021. Spiral CT was dropped as a faster scan. Here a different detector measures photon energies, allowing materials to be distinguished in the same scan.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep provisionally",
+   "assessment": "In 2025 the manufacturer reported over a million patients scanned worldwide since the 2021 launch. Sorting X-rays by energy lets clinicians distinguish materials within a scan. That combination of clinical reach and new information is a stronger case than a faster CT scanner alone.",
+   "source": "https://www.siemens-healthineers.com/en-us/press-room/press-releases/naeotom-family-fda-clearance"
+  }
  },
  "low-rank-model-adaptation": {
   "id": "low-rank-model-adaptation",
@@ -4698,7 +4808,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The authors released working software in 2021. The adapters are used with both text and image models. As with backpropagation, the editorial call is whether this belongs in the training text.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Fold",
+   "assessment": "In the authors’ GPT-3 comparison, adapting the model took roughly one-third the GPU memory and changed 10,000 times fewer parameters. That makes customisation cheaper. The experiment measures efficiency and leaves the number of newly enabled users open. I’d explain it on the model-training card, as with backpropagation.",
+   "source": "https://arxiv.org/abs/2106.09685"
+  }
  },
  "clinician-ambient-notes": {
   "id": "clinician-ambient-notes",
@@ -4718,7 +4833,12 @@
   "recommendation": "borderline",
   "selectionRule": "m5",
   "note": "Dates a commercial encounter-documentation service available in 2020. The case for a separate practice is the change from dictating a note after the visit to reviewing one drawn from the conversation.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "By 2025 Kaiser Permanente reported using ambient documentation in over four million patient encounters. Clinicians could review a draft of the visit in place of dictating one afterward. Repeated use across a health system makes this a distinct change in the work of a consultation.",
+   "source": "https://permanente.org/quality-assurance-informs-large-scale-use-of-ambient-ai-clinical-documentation/"
+  }
  },
  "signed-media-history": {
   "id": "signed-media-history",
@@ -4738,7 +4858,12 @@
   "recommendation": "borderline",
   "selectionRule": "m5",
   "note": "Adobe made an editor implementation public in 2021. Earlier cameras could authenticate individual files. The question is whether preserving the history across an edit is significant enough.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Hold",
+   "assessment": "By January 2025 Leica had built signed provenance into cameras and platforms including LinkedIn supported the standard. The missing measure is how often a record survives editing and reaches a reader who uses it to check an image. Product support alone gives me too little reason to keep it yet.",
+   "source": "https://www.contentauthenticity.org/blog/content-credentials-arrives-in-the-leica-sl3-s-camera"
+  }
  },
  "regenerating-diesel-filter": {
   "id": "regenerating-diesel-filter",
@@ -4777,7 +4902,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The merchant can accept an existing customer’s card without a dedicated till. That is a different role from the consumer spending money with a mobile wallet.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "Square reported that over two million sellers took at least five payments through its platform in the year to September 2015. Its figures cover the whole platform, but the pocket reader gave small sellers a new option. A market-stall trader could accept cards with a phone and no fixed till.",
+   "source": "https://www.sec.gov/Archives/edgar/data/1512673/000119312515352937/d937622ds1a.htm"
+  }
  },
  "learning-thermostat": {
   "id": "learning-thermostat",
@@ -4796,7 +4926,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "Its schedule comes from observing the household. The question is whether that change in control justifies a separate card from a programmed thermostat.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Fold",
+   "assessment": "Three US studies summarised by Nest found about 10–12% lower heating use after installation. The comparisons measured the whole thermostat, so they do not isolate what learning added beyond scheduling and other controls. I’d put the savings and the learning feature on Thermostat.",
+   "source": "https://storage.googleapis.com/nest-public-downloads/press/documents/energy-savings-white-paper.pdf#page=2"
+  }
  },
  "molten-salt-solar-tower": {
   "id": "molten-salt-solar-tower",
@@ -4815,7 +4950,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Gemasolar was the first commercial tower with molten salt as both the receiver fluid and heat store. The earlier US Solar Two plant demonstrated the system.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Hold",
+   "assessment": "Spain’s Gemasolar plant can generate electricity for up to 15 hours without sunlight. That demonstrates dispatchable solar power at a commercial plant. I’d hold the separate card until there is comparable evidence that the tower-and-salt design changed power supply beyond individual stations.",
+   "source": "https://masdar.ae/-/media/corporate/projects/downloads/gemasolar/gemasolar-factsheet.pdf#page=1"
+  }
  },
  "differentially-private-statistics": {
   "id": "differentially-private-statistics",
@@ -4835,7 +4975,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The formal definition dates to 2006. This card dates a deployed browser measurement system. Differential privacy has also been used to publish census statistics.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "The US Census Bureau adopted differential privacy for 2020 Census data products. An agency publishing population statistics for the entire country changed how it protects individual respondents. That national deployment earns the method a card beyond its original mathematical definition.",
+   "source": "https://www.census.gov/library/publications/2023/decennial/c2020br-03.html"
+  }
  },
  "mr-guided-radiotherapy": {
   "id": "mr-guided-radiotherapy",
@@ -4854,7 +4999,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The first patient was treated in 2014. An image acquired during delivery can change whether the beam is on, which gives MRI a different role from a planning scan.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep provisionally",
+   "assessment": "In the US MIRAGE prostate-cancer trial, acute moderate-or-worse urinary side effects occurred in 24.4% with MRI guidance and smaller treatment margins versus 43.4% with CT guidance. That is a patient outcome substantial enough to consider its own card, with the evidence bounded to this treatment and trial.",
+   "source": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2800541"
+  }
  },
  "remote-visual-assistance": {
   "id": "remote-visual-assistance",
@@ -4873,7 +5023,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "A volunteer network launched in 2015 made this assistance available on demand. The decision is whether matching a caller with a volunteer adds enough beyond Video calling.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "By March 2025 Be My Eyes reported nearly 800,000 blind or low-vision users and 8.5 million volunteers worldwide. The service made a sighted helper available on demand to someone with no helper nearby. Registrations measure the network’s reach, while completed calls would measure its use.",
+   "source": "https://www.bemyeyes.com/blog/be-my-eyes-announces-major-community-milestones-and-new-services-for-people-who-are-blind-or-have-low-vision/?lang=ru"
+  }
  },
  "floating-gas-liquefaction": {
   "id": "floating-gas-liquefaction",
@@ -4892,7 +5047,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The Malaysian plant produced gas in December 2016 and shipped its first cargo in 2017. A gas tanker carries gas already liquefied elsewhere. The proposed card covers the floating processing plant.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Hold",
+   "assessment": "Petronas reports that each of its two floating plants had delivered its hundredth LNG cargo by June 2025. Turning offshore gas into a shippable liquid at the field is sustained industrial use. I’d still want its share of offshore production before treating it as a major new branch of gas processing.",
+   "source": "https://www.petronas.com/progressing-energy/liquefied-natural-gas"
+  }
  },
  "limestone-calcined-clay-cement": {
   "id": "limestone-calcined-clay-cement",
@@ -4911,7 +5071,12 @@
   "recommendation": "keep",
   "selectionRule": "m5",
   "note": "Dates commercial production at Rioclaro after earlier trials in Cuba and India. Using less clinker cuts the emissions associated with making the binder.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep provisionally",
+   "assessment": "In 2024 the LC3 team reported production at nine plants worldwide and about 40% lower CO₂ emissions than ordinary Portland cement. Replacing part of the most emissions-intensive ingredient in a bulk material matters. The per-unit saving is clearer than the share of all cement it has displaced.",
+   "source": "https://www.epfl.ch/about/sustainability/wp-content/uploads/2024/05/III-CWSC-symposium-160524.pdf#page=9"
+  }
  },
  "laser-weeding": {
   "id": "laser-weeding",
@@ -4930,7 +5095,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "Dates the commercial tractor implement after a 2021 autonomous version. More than 100 growers operate it. The question is whether the change from a mechanical blade to light earns a separate card.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Fold",
+   "assessment": "The manufacturer reports more than 100 growers across North America, Europe and Australia. That establishes commercial use. The benefit specific to the laser is removing weeds without disturbing soil. I’d include it on Camera-guided weeding until acreage or comparative field results justify a second card.",
+   "source": "https://carbonrobotics.com/laserweeder"
+  }
  },
  "electronic-tax-invoice": {
   "id": "electronic-tax-invoice",
@@ -4970,7 +5140,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "The 2008 course enrolled 24 paying students alongside about 2,200 free participants. The open participation model gives it a stronger claim than simply moving lectures online.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "By May 2018, 5.63 million learners had registered for 261 distinct MIT and Harvard online courses. Completion rates were low, but universities had opened real courses to millions who had never been admitted. The scale of access earns the practice a card.",
+   "source": "https://webs.um.es/jruiperez/papers/journals/2019_Science_MOOCPivot_postprint.pdf#page=3"
+  }
  },
  "crowdsourced-crisis-map": {
   "id": "crowdsourced-crisis-map",
@@ -4990,7 +5165,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Kenyan volunteers built the first Ushahidi map in 2008. It gave residents a way to report conditions directly to one another and to emergency responders.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "After Haiti’s 2010 earthquake, volunteers turned incoming messages into about 3,600 actionable reports. Residents could put a local need on a shared map that responders could consult. That new role for the people experiencing the disaster is the case for the card.",
+   "source": "https://www.usip.org/sites/default/files/SR252%20-%20Crowdsourcing%20Crisis%20Information%20in%20Disaster-Affected%20Haiti.pdf#page=9"
+  }
  },
  "speech-to-text-dictation": {
   "id": "speech-to-text-dictation",
@@ -5030,7 +5210,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "Dates the first US approval of a ready-to-use nasal product. Injectable naloxone and improvised nasal kits came earlier. The judgment is whether a bystander-ready device changes access enough for a card.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "The FDA estimated that US manufacturers sold 5.2 million nasal-spray units to healthcare settings in 2021, up from 1.1 million in 2017. A bystander could give a ready-to-use overdose reversal medicine without an injection. The change in who can act is substantial, even though sales cannot tell us how many rescues occurred.",
+   "source": "https://www.fda.gov/media/165338/download#page=12"
+  }
  },
  "dual-clutch-transmission": {
   "id": "dual-clutch-transmission",
@@ -5089,7 +5274,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "An early extended chain began with one donor in 2007 and enabled ten transplants over eight months. It removed the need for every operation in an exchange to happen at once.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "A US programme pooling incompatible donor–recipient pairs across 57 centres reported 272 kidney transplants from its first 54 chains. A willing donor who could not help their intended recipient directly could set several transplants in motion. The extra matches are the reason for the card.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/22812922/"
+  }
  },
  "multi-grip-prosthetic-hand": {
   "id": "multi-grip-prosthetic-hand",
@@ -5108,7 +5298,12 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Dates the commercially available individually powered fingers. Earlier electrically controlled hands generally opened and closed with a single coupled grip.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Hold",
+   "assessment": "A 2023 comparison tested 14 multi-grip users and also surveyed 19 standard-hand users. It found limited advantages in everyday function. Individually powered fingers are a real engineering advance, but I’d want clearer gains in daily activities or sustained use before giving the variant its own card.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/36793049/"
+  }
  },
  "renewable-diesel": {
   "id": "renewable-diesel",
@@ -5127,7 +5322,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "Dates Neste’s commercial plant at Porvoo. The finished hydrocarbons distinguish this fuel from the esters in conventional biodiesel. The editorial question is whether a fuel with an existing end use earns a material card.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "Louisiana alone produced over nine million barrels in 2021, about 46% of US renewable-diesel output. Fleets could substitute a fuel made from oils and fats while keeping their diesel engines. That is a material substitution at refinery scale, even though the driver’s task stays the same.",
+   "source": "https://www.eia.gov/TODAYinENERGY/detail.php?id=57180"
+  }
  },
  "remote-control-tower": {
   "id": "remote-control-tower",
@@ -5146,7 +5346,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The Swedish centre began round-the-clock control of Örnsköldsvik from Sundsvall in 2015. The judgment is whether a controller serving a distant airport changes the practice enough.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Hold",
+   "assessment": "Sweden’s air navigation provider describes a single remote centre serving four named airports. Sharing controllers across airfields changes the economics of providing coverage. I’d want evidence of extended hours, airports kept open or wider adoption before giving this a separate card from air traffic control.",
+   "source": "https://www.lfv.se/en/services/airport-services/air-traffic-control"
+  }
  },
  "depth-sensing-game-controller": {
   "id": "depth-sensing-game-controller",
@@ -5165,7 +5370,12 @@
   "recommendation": "borderline",
   "selectionRule": "m4",
   "note": "The 2010 system sold eight million units within its first months. The judgment is whether its depth sensing merits a separate card beside the Video game console.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Fold",
+   "assessment": "Microsoft reported selling over eight million Kinect sensors worldwide in the first 60 days. That establishes a large audience at launch. It leaves open whether body tracking became a durable way to play, so I’d feature it on the game-console card.",
+   "source": "https://news.microsoft.com/speeches/steve-ballmer-2011-international-consumer-electronics-show/"
+  }
  },
  "medicine-pack-verification": {
   "id": "medicine-pack-verification",
@@ -5184,6 +5394,11 @@
   "recommendation": "keep",
   "selectionRule": "m1",
   "note": "Turkey began national point-of-dispense checks in 2010 and later extended reporting across the supply chain. Identifying a single pack makes recalls and duplicate claims traceable.",
-  "changes": []
+  "changes": [],
+  "significance": {
+   "advice": "Keep",
+   "assessment": "From February 2019, EU rules required individual verification for covered medicine packs when dispensed. A pharmacy could check a particular box and retire its serial number. Moving from identifying a product line to verifying each pack changed a routine step across a regulated supply chain.",
+   "source": "https://health.ec.europa.eu/document/download/7631efe5-f373-4798-8c3f-18867154333c_en#page=3"
+  }
  }
 }

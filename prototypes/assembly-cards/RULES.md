@@ -38,6 +38,24 @@ Rules 21-28 came from the phenomena calibration (the Phenomena calibration and E
 | 27 | Phenomena | phenomena | An environment counts when the invention works by it, not where it's used. | Radio ← the ionosphere reflects radio: Kennelly-heaviside layer; Sail ✗ Trade winds | Claude |
 | 28 | Phenomena | phenomena | No nameable effect, no link. "None" is a fine answer; a general law with nothing specific to say is left off, and so is a material's property (hard, insulating, clear). | Stagecoach ✗ Laws of motion; Ballpoint pen ✗ gravity; Metal stirrups: none; Bakelite, Carborundum: none | Claude |
 
+## Direct parts and inherited parts (rule 29)
+
+List each constituent on the assembly that directly contains it. Stainless steel lists Steel
+and Chromium. Steel lists Iron. Following the Steel link is how a reader finds the iron in
+stainless steel. This rule applies at every depth, including to software and ingredients.
+
+Two branches can use the same material. A bicycle has a steel frame and bearings with their
+own steel. Removing the frame's link would hide what the frame is made of. Record the distinct
+use and the branch it was checked against in `direct_uses.json`. A new overlapping branch
+needs its own check. Original and later fillers of the same slot are alternatives across time.
+
+The board build checks the merged parts graph before writing either view. It flags unexplained
+shortcuts, cycles, repeated direct fillers, self-links, identical effect rows and a target used
+as both a direct part and an effect. The review desk also checks the real-invention proposals
+together, including links to unpublished cards. The original review snapshot is available
+with `NO_ADDITIONS=1`. Rule 23 applies the same ownership principle to effects. Recognizing
+the same effect expressed in different words still takes editorial judgment.
+
 ## Current board decisions (2026-11-23)
 
 The board has two card types. An assembly can be a device, material, method, or software system. A phenomenon describes an effect an invention uses. Rules 1–3 still determine which parts belong in each assembly. An assembly with no listed parts is a leaf.

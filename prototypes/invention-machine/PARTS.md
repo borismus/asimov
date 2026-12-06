@@ -6,7 +6,7 @@ those lists for new cards Boris has approved. Their text is in your input file
 (id, title, year, type, description).
 
 Read first, in full:
-- prototypes/assembly-cards/RULES.md: the board's rules 1–28. Follow them exactly; they're Boris's.
+- prototypes/assembly-cards/RULES.md: the board's rules 1–29. Follow them exactly; they're Boris's.
 - prototypes/invention-machine/parts_examples.json: real entries from the board, in the format.
 - prototypes/invention-machine/parts_ref.json: every card on the board (id, title, year, type,
   own job) and the shared job list, most used first. Search it for fillers; don't guess ids.
@@ -32,6 +32,7 @@ Output, a JSON object keyed by card id, written to your output file:
   ("fill"). Flag a missing reusable part for a supporting card. Omit one-off parts without a card
   from the board list (current rule 16). Use "part" only when it adds
   information (rule 13). Newer filler than the card: rule 14.
+- Follow the parts tree before adding a slot (rule 29). Put an ingredient or component on its direct owner. Record a distinct direct use when the same card also appears in another branch.
 - phen: the effects it works by directly (rules 21–28; own level, rule 23: not one a part already
   has). Point at an existing phenomenon card by id when it states the effect. Flag reusable
   candidates for promotion and omit other unfilled effects.

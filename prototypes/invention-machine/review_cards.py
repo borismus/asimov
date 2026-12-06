@@ -13,7 +13,8 @@ from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / 'assembly-cards'))
-from lists import A as board_assemblies
+from graph_rules import check_board
+from lists import A as board_assemblies, DIRECT_USES
 ROOT = HERE.parents[1]
 ART = ROOT / 'static/images/entries-v2'
 UI = HERE / 'tool'
@@ -88,6 +89,9 @@ def catalog():
     support = {c['id']: c for c in read(HERE / 'support_cards.json')}
     reviews = read(HERE / 'review/newcards.json')
     parts = read(HERE / 'parts_all.json')
+    # Include links filtered from publication while their targets await selection.
+    check_board({**board_assemblies['cards'], **parts},
+                {**board_assemblies['phenomena'], **{k: v.get('phen', []) for k, v in parts.items()}}, DIRECT_USES)
     original = {k: v for n in range(1, 6) for k, v in read(HERE / f'parts_out{n}.json').items()}
     vetted = read(HERE / 'vetted.json')
     future = future_cards(vetted)
@@ -119,6 +123,8 @@ def catalog():
 
     def record(c, group, assembly, previous=None):
         cid = c['id']
+        if group in ('future', 'early') and cid in board_assemblies['cards']:
+            assembly = dict(assembly, slots=board_assemblies['cards'][cid]['slots'])
         rows = links(assembly)
         keys = {row['key'] for row in rows}
         removed = [row for row in links(previous or {}) if row['key'] not in keys]
@@ -129,6 +135,7 @@ def catalog():
                             description=c.get('description') or c.get('how') or '', job=assembly.get('job'),
                             inventor=c.get('inventor'), location=c.get('location'),
                             batch=existing.get('batch'), recommendation=existing.get('recommendation'),
+                            significance=existing.get('significance') if group == 'inventions' else None,
                             selectionRule=existing.get('selectionRule'), prior=existing.get('status') or c.get('status'), priorNote=existing.get('note') or c.get('ruleNote'),
                             obstacle=c.get('obstacle'), evidence=c.get('real') or c.get('evidence'),
                             source=c.get('realUrl') or c.get('source'), image=(ART / (cid+'.jpg')).is_file(),

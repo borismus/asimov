@@ -1,0 +1,23 @@
+{
+  "cbd48feb-3b97-478b-a654-d8bdf646fab6": {
+    "card": "soft-iron-core",
+    "title": "Soft iron core",
+    "text": "Why doesn't the soft iron core contain iron? Added the Iron material card and linked it as the core's body.",
+    "status": "resolved",
+    "created": "2026-11-30T15:39:28+00:00"
+  },
+  "1eafe8d5-0249-4c55-adf6-3c2bf9bebcb5": {
+    "card": "steel",
+    "title": "Steel",
+    "text": "Proposed assembly edit for Boris: add Iron as an ingredient of Steel. This would also connect Stainless steel to Iron through its existing Steel part.",
+    "status": "resolved",
+    "created": "2026-11-30T15:39:28+00:00"
+  },
+  "1b6d9962-1c5e-4c9d-b8df-fe870715825e": {
+    "card": null,
+    "title": "Indonesian localization for Invention Cards",
+    "text": "Offer Invention Cards in Bahasa Indonesia. A visitor requested, “Tolong ubah ke bahsa Indonesia.” Boris has noticed substantial use in Southeast Asia.",
+    "status": "open",
+    "created": "2026-12-04T22:52:29+00:00"
+  }
+}

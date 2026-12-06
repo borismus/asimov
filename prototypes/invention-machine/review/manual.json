@@ -878,5 +878,149 @@
   "rulings": {
    "display-tube-proxy": "Use the tube on both TVs and the oscilloscope"
   }
+ },
+ "inventions/ship-identification-broadcast": {
+  "vote": "revise",
+  "note": "isntt this just the same as the airport tracking one?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/project-crowdfunding": {
+  "vote": "drop",
+  "note": "Leaning drop TBH",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/automated-ballast-water-treatment": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/warehouse-shelf-robots": {
+  "vote": "revise",
+  "note": "Weird. Shouldn't we have pick and place robots first?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/natural-disaster-insurance-pool": {
+  "vote": "revise",
+  "note": "We dont have other financial inventions here.. should we have this one?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/kidney-donation-chain": {
+  "vote": "drop",
+  "note": "Another basically social technology",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/multi-grip-prosthetic-hand": {
+  "vote": "revise",
+  "note": "This is cool but dont think its ready yet?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/renewable-diesel": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/camera-guided-weeding": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/coherent-optical-transmission": {
+  "vote": "revise",
+  "note": "Is this just an improvement on fiber tho?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/crowdsourced-crisis-map": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/donor-lung-reconditioning": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/mass-open-online-course": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/depth-sensing-game-controller": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/medicine-pack-verification": {
+  "vote": "revise",
+  "note": "Not sure",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/mobile-card-reader": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/responsive-web-design": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/learning-thermostat": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/molten-salt-solar-tower": {
+  "vote": "revise",
+  "note": "Do we have solar concentrator solar towers?",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/naloxone-nasal-spray": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/remote-control-tower": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/remote-visual-assistance": {
+  "vote": "keep",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/floating-gas-liquefaction": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
+ },
+ "inventions/vehicle-to-grid-charging": {
+  "vote": "drop",
+  "note": "",
+  "links": {},
+  "revision": 1
  }
 }

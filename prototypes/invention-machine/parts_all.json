@@ -173,13 +173,6 @@
     "fill": "jet-engine",
     "gap": null,
     "note": null
-   },
-   {
-    "part": "heat-recovery boiler",
-    "job": "makes steam",
-    "fill": "boiler",
-    "gap": null,
-    "note": "In later combined-cycle plants, exhaust from the gas turbine heats water for the steam turbine."
    }
   ],
   "phen": [],
@@ -274,13 +267,6 @@
     "part": null,
     "job": "provides power",
     "fill": "steam-turbine",
-    "gap": null,
-    "note": null
-   },
-   {
-    "part": null,
-    "job": "provides thrust",
-    "fill": "screw-propeller",
     "gap": null,
     "note": null
    }
@@ -690,13 +676,6 @@
     ]
    },
    {
-    "part": null,
-    "job": "communicates",
-    "fill": "packet-switching",
-    "gap": null,
-    "note": null
-   },
-   {
     "part": "gateways between networks",
     "job": "communicates",
     "fill": "network-router",
@@ -714,13 +693,6 @@
     "part": "chip",
     "job": "computes",
     "fill": "integrated-circuits",
-    "gap": null,
-    "note": null
-   },
-   {
-    "part": null,
-    "job": "controls the current",
-    "fill": "transistor",
     "gap": null,
     "note": null
    }
@@ -1220,13 +1192,6 @@
     "part": "wheels",
     "job": "rolls",
     "fill": "wheel-and-axle",
-    "gap": null,
-    "note": null
-   },
-   {
-    "part": "fuel",
-    "job": "stores chemical energy",
-    "fill": "gasoline",
     "gap": null,
     "note": null
    }
@@ -2240,13 +2205,6 @@
     "note": "early hybrids used nickel-metal hydride cells, which have no card"
    },
    {
-    "part": "fuel",
-    "job": "stores chemical energy",
-    "fill": "gasoline",
-    "gap": null,
-    "note": null
-   },
-   {
     "part": "traction inverter",
     "job": "controls the current",
     "fill": "power-inverter",
@@ -2828,13 +2786,6 @@
     "fill": "screw-propeller",
     "gap": null,
     "note": "Stand-in: the only propeller card; the fan is a ducted many-bladed propeller."
-   },
-   {
-    "part": "jet fuel",
-    "job": "stores chemical energy",
-    "fill": "kerosene",
-    "gap": null,
-    "note": null
    }
   ],
   "phen": [
@@ -3447,6 +3398,13 @@
     "fill": "praseodymium-and-neodymium",
     "gap": null,
     "note": null
+   },
+   {
+    "part": null,
+    "job": "is an ingredient",
+    "fill": "iron",
+    "gap": null,
+    "note": null
    }
   ],
   "phen": [
@@ -3459,7 +3417,7 @@
     "card": "magnetic-hysteresis"
    }
   ],
-  "flag": "Iron and boron have no cards (Coke and iron is a smelting card, not a stand-in for the element); left off. Grinding, aligning, pressing and baking are production (rule 4). Magnetic moments matches the Rare-earth magnet card; hysteresis is what makes it permanent, so it's the material's effect in use (rule 24). Hysteresis wording could merge with Credit card's 'a magnetized spot stays magnetized' (rule 12). Overlap with Rare-earth magnet, which already lists neodymium as a slot."
+  "flag": "Boron has no card. Grinding, aligning, pressing and baking are production (rule 4). Magnetic moments matches the Rare-earth magnet card; hysteresis is what makes it permanent, so it's the material's effect in use (rule 24). Hysteresis wording could merge with Credit card's 'a magnetized spot stays magnetized' (rule 12). Overlap with Rare-earth magnet, which already lists neodymium as a slot."
  },
  "dna-fingerprinting": {
   "job": "identifies people",
@@ -3959,13 +3917,6 @@
     "fill": "integrated-circuits",
     "gap": null,
     "note": null
-   },
-   {
-    "part": "photosensitive silicon",
-    "job": "forms the body",
-    "fill": "silicon",
-    "gap": null,
-    "note": "The pixel array and readout electronics share a silicon substrate."
    }
   ],
   "phen": [
@@ -4648,13 +4599,6 @@
     "part": "liquid-crystal panel",
     "job": "shows the image",
     "fill": "lcd",
-    "gap": null,
-    "note": null
-   },
-   {
-    "part": "transistor behind each dot",
-    "job": "controls the current",
-    "fill": "transistor",
     "gap": null,
     "note": null
    }

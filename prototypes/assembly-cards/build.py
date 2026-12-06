@@ -857,6 +857,12 @@ search_in = '<input id="search-input"'
 assert html.count(search_in) == 1
 i = html.index(search_in); j = html.index('/>', i) + 2
 html = html[:i] + '<div id="search-bar">' + html[i:j] + '<button id="search-close" type="button" aria-label="Close search" title="Close search">&times;</button></div>' + html[j:]
+if not ARGS.deploy:
+    shutil.copy(f'{HERE}/board-notes.js', S)
+    shutil.copy(f'{HERE}/notes.css', S)
+    html = html.replace('</head>', '<link rel="stylesheet" href="static/notes.css"></head>')
+    html = html.replace('</body>', open(f'{HERE}/notes.html').read() + '</body>')
+    html = html.replace('<button id="action-feedback"', '<button id="action-board-notes" class="site-action" title="Note backlog" aria-label="Note backlog">✎</button>\n        <button id="action-feedback"')
 open(f'{OUT}/index.html', 'w').write(html)
 
 files = sum(len(f) for _, _, f in os.walk(OUT))

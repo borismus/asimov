@@ -7,6 +7,7 @@
 import json, os
 
 import pilot_data, batches
+from graph_rules import check_board
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 A = json.load(open(os.path.join(HERE, 'assemblies.json')))
@@ -14,6 +15,8 @@ A = json.load(open(os.path.join(HERE, 'assemblies.json')))
 # What the invention machine's curation added (written by prototypes/invention-machine/export_graph.py):
 # the 1960-2020 gap inventions, the kept Future Technologies and the new effect cards that something on
 # the board works by. Delete additions.json (or set NO_ADDITIONS=1) for the reviewed board alone.
+with open(os.path.join(HERE, 'direct_uses.json')) as f:
+    DIRECT_USES = json.load(f)
 _ADD = os.path.join(HERE, 'additions.json')
 if os.path.exists(_ADD) and not os.environ.get('NO_ADDITIONS'):
     _a = json.load(open(_ADD))
@@ -37,6 +40,8 @@ if os.path.exists(_ADD) and not os.environ.get('NO_ADDITIONS'):
         for _s in A['cards'].get(_f['card'], {}).get('slots', []):
             if not _s.get('fill') and (_s.get('gap') or '').lower() == _f['gap'].lower():
                 _s['fill'], _s['gap'] = _f['fill'], None
+
+    check_board(A['cards'], A['phenomena'], DIRECT_USES)
 
 # Board card types. Untyped cards reached through an effect link are phenomena.
 TYPES = A['types']

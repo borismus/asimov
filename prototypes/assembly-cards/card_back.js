@@ -156,10 +156,20 @@ export function addBackFace(sel, L) {
       event.stopPropagation();
       L.onLink(a.getAttribute("data-pin"));
     });
-    back.append("text")
+    const footer = back.append("text")
       .attr("class", "bottom-left")
       .attr("x", MARGIN_IN).attr("y", H - FOOTER_H + 14).attr("font-size", 10)
       .text("tap to flip");
+    if (document.getElementById("board-notes")) {
+      const note = back.append("a").attr("href", "#").attr("aria-label", "Leave a note on " + d.title);
+      note.node().appendChild(footer.node());
+      footer.classed("leave-note", true).text("Leave a note");
+      note.on("click", event => {
+        event.preventDefault();
+        event.stopPropagation();
+        document.dispatchEvent(new CustomEvent("assembly-note", {detail: {id: d.id, title: d.title}}));
+      });
+    }
     back.append("text")
       .attr("class", "bottom-right")
       .attr("x", W - MARGIN_IN).attr("y", H - FOOTER_H + 14)

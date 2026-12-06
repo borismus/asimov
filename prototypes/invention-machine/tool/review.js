@@ -148,7 +148,10 @@ function renderRemaining(total) {
     const row = button('',()=>select(c.key,true),'remaining-row');
     const text = el('span',null,'remaining-copy');
     text.append(el('strong',c.title));
-    if (c.recommendation) text.append(el('span',proposalLabel(c)+' · '+c.priorNote,'queue-update'));
+    if (c.significance) {
+      text.append(el('span','Recommendation · '+c.significance.advice,'queue-update'),
+        el('span',c.significance.assessment,'queue-note'));
+    } else if (c.recommendation) text.append(el('span',proposalLabel(c)+' · '+c.priorNote,'queue-update'));
     const feedback = draft.get(c.key) || state(c.key);
     const comment = feedback.note.trim();
     if (comment) text.append(el('span','Your note · '+comment,'queue-note'));
@@ -218,7 +221,21 @@ function renderCard(c) {
   const body = el('div',null,'body');
   body.append(el('p',c.description));
   if(c.job) body.append(el('p','Job · '+c.job,'meta'));
-  if(c.recommendation) body.append(el('p',proposalLabel(c)+' · '+c.priorNote,'prior'));
+  if (c.significance) {
+    const impact = section('Significant enough for a card?');
+    const source = el('a','Read the impact evidence');
+    source.href = c.significance.source;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    impact.append(el('strong','Recommendation · '+c.significance.advice),
+      el('p',c.significance.assessment),source);
+    body.append(impact);
+    if (c.priorNote) {
+      const history = el('details',null,'section');
+      history.append(el('summary','Earlier selection rationale'),el('p',c.priorNote));
+      body.append(history);
+    }
+  } else if(c.recommendation) body.append(el('p',proposalLabel(c)+' · '+c.priorNote,'prior'));
   else if(c.prior || c.priorNote) body.append(el('p',[c.prior ? 'Earlier selection: '+(priorLabels[c.prior] || c.prior) : '', c.priorNote].filter(Boolean).join(' · '),'prior'));
   if (c.ruleReview) {
     const batch = section('Rule decisions');

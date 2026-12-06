@@ -1911,6 +1911,13 @@
    "Stephen Hales",
    "England"
   ],
+  "iron": [
+   "Iron",
+   -3200,
+   "Iron is a metal that can be hammered into shape. Some of the earliest surviving iron objects are beads from Gerzeh, made around 3200 BCE. Metalworkers hammered iron from a meteorite into thin sheets and rolled them into tubes. Later smiths obtained iron from ore. Iron is the main ingredient in steel.",
+   "Metalworkers at Gerzeh",
+   "Egypt"
+  ],
   "soft-iron-core": [
    "Soft iron core",
    1825,
@@ -2253,14 +2260,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": "pixel array",
-     "job": "forms the body",
-     "fill": "silicon",
-     "gap": null,
-     "kind": "inside",
-     "note": "Light releases charge in the silicon array."
     }
    ]
   },
@@ -2342,14 +2341,6 @@
      "part": "Integrated circuits",
      "job": "computes",
      "fill": "integrated-circuits",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": "Transistor",
-     "job": "controls the current",
-     "fill": "transistor",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -2784,14 +2775,6 @@
      "note": null
     },
     {
-     "part": "boiler",
-     "job": "makes steam",
-     "fill": "boiler",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
      "part": "Steam turbine",
      "job": "provides power",
      "fill": "steam-turbine",
@@ -3016,14 +2999,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": "heat-recovery boiler",
-     "job": "makes steam",
-     "fill": "boiler",
-     "gap": null,
-     "kind": "inside",
-     "note": "In later combined-cycle plants, exhaust from the gas turbine heats water for the steam turbine."
     }
    ]
   },
@@ -3107,14 +3082,6 @@
      "part": null,
      "job": "provides power",
      "fill": "steam-turbine",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": null,
-     "job": "provides thrust",
-     "fill": "screw-propeller",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -3469,14 +3436,6 @@
      ]
     },
     {
-     "part": null,
-     "job": "communicates",
-     "fill": "packet-switching",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
      "part": "gateways between networks",
      "job": "communicates",
      "fill": "network-router",
@@ -3493,14 +3452,6 @@
      "part": "chip",
      "job": "computes",
      "fill": "integrated-circuits",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": null,
-     "job": "controls the current",
-     "fill": "transistor",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -3949,14 +3900,6 @@
      "part": "wheels",
      "job": "rolls",
      "fill": "wheel-and-axle",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": "fuel",
-     "job": "stores chemical energy",
-     "fill": "gasoline",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -4898,14 +4841,6 @@
      "note": "early hybrids used nickel-metal hydride cells, which have no card"
     },
     {
-     "part": "fuel",
-     "job": "stores chemical energy",
-     "fill": "gasoline",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
      "part": "traction inverter",
      "job": "controls the current",
      "fill": "power-inverter",
@@ -5451,14 +5386,6 @@
      "gap": null,
      "kind": "inside",
      "note": "Stand-in: the only propeller card; the fan is a ducted many-bladed propeller."
-    },
-    {
-     "part": "jet fuel",
-     "job": "stores chemical energy",
-     "fill": "kerosene",
-     "gap": null,
-     "kind": "inside",
-     "note": null
     }
    ]
   },
@@ -5952,6 +5879,14 @@
      "gap": null,
      "kind": "inside",
      "note": null
+    },
+    {
+     "part": null,
+     "job": "is an ingredient",
+     "fill": "iron",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   },
@@ -6348,14 +6283,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": "photosensitive silicon",
-     "job": "forms the body",
-     "fill": "silicon",
-     "gap": null,
-     "kind": "inside",
-     "note": "The pixel array and readout electronics share a silicon substrate."
     }
    ]
   },
@@ -7487,6 +7414,19 @@
     }
    ]
   },
+  "soft-iron-core": {
+   "job": "concentrates the field",
+   "slots": [
+    {
+     "part": null,
+     "job": "forms the body",
+     "fill": "iron",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
   "tuning-fork": {
    "job": "keeps time",
    "slots": [
@@ -7810,22 +7750,6 @@
      "gap": null,
      "kind": "inside",
      "note": null
-    },
-    {
-     "part": "support",
-     "job": "reduces friction",
-     "fill": "ball-bearing",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": null,
-     "job": "regulates speed",
-     "fill": "centrifugal-governor",
-     "gap": null,
-     "kind": "inside",
-     "note": null
     }
    ]
   },
@@ -8137,16 +8061,7 @@
   },
   "radio-antennas": {
    "job": "radiates waves",
-   "slots": [
-    {
-     "part": "",
-     "job": "stores electricity",
-     "fill": "electric-battery",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    }
-   ]
+   "slots": []
   },
   "oscilloscope": {
    "job": "shows the image",
@@ -8364,6 +8279,19 @@
     }
    ]
   },
+  "steel": {
+   "job": "forms the body",
+   "slots": [
+    {
+     "part": null,
+     "job": "is an ingredient",
+     "fill": "iron",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
   "television-in-the-home": {
    "job": "shows the image",
    "slots": [
@@ -8379,14 +8307,6 @@
      "part": "tuner",
      "job": "amplifies a signal",
      "fill": "superheterodyne-receiver",
-     "gap": null,
-     "kind": "inside",
-     "note": null
-    },
-    {
-     "part": "",
-     "job": "turns current into sound",
-     "fill": "loudspeaker",
      "gap": null,
      "kind": "inside",
      "note": null
@@ -8419,6 +8339,227 @@
      "gap": null,
      "kind": "inside",
      "note": "Red phosphor, later."
+    }
+   ]
+  },
+  "transatlantic-liner": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "",
+     "job": "provides power",
+     "fill": "improved-steam-engine",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "provides thrust",
+     "fill": "screw-propeller",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "hull",
+     "job": "floats a load",
+     "fill": "coke-iron",
+     "gap": null,
+     "kind": "inside",
+     "note": "The SS Great Britain had an iron hull."
+    },
+    {
+     "part": "sails",
+     "job": "provides thrust",
+     "fill": "sail",
+     "gap": null,
+     "kind": "inside",
+     "note": "She also carried six masts of sail."
+    },
+    {
+     "part": "navigation",
+     "job": "finds direction",
+     "fill": "compass",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "rayon": {
+   "job": "forms the body",
+   "slots": [
+    {
+     "part": "nitrocellulose",
+     "job": "is an ingredient",
+     "fill": "pyroxylin",
+     "gap": null,
+     "kind": "inside",
+     "note": "Chardonnet's silk was denitrated nitrocellulose."
+    }
+   ]
+  },
+  "working-steamboat": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "",
+     "job": "provides power",
+     "fill": "improved-steam-engine",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "hull",
+     "job": "floats a load",
+     "fill": "river-boat",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "paddle wheels",
+     "job": "provides thrust",
+     "fill": "water-wheel",
+     "gap": null,
+     "kind": "inside",
+     "note": "A waterwheel run backwards."
+    }
+   ]
+  },
+  "typewriters": {
+   "job": "writes",
+   "slots": [
+    {
+     "part": "keys",
+     "job": "takes input",
+     "fill": "keys",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "ribbon",
+     "job": "makes marks",
+     "fill": "ink",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "home-photography": {
+   "job": "records media",
+   "slots": [
+    {
+     "part": "film",
+     "job": "records media",
+     "fill": "celluloid",
+     "gap": null,
+     "kind": "inside",
+     "note": "Kodak's first film was paper-backed; celluloid followed."
+    },
+    {
+     "part": "camera",
+     "job": "records media",
+     "fill": "camera",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "ultracentrifuge": {
+   "job": "separates mixtures",
+   "slots": [
+    {
+     "part": "",
+     "job": "turns flow into rotation",
+     "fill": "turbines",
+     "gap": null,
+     "kind": "inside",
+     "note": "Svedberg's rotors were driven by oil turbines."
+    }
+   ]
+  },
+  "controlled-fission-reactors": {
+   "job": "makes electricity",
+   "slots": [
+    {
+     "part": "",
+     "job": "makes heat",
+     "fill": "nuclear-reactor",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "turns flow into rotation",
+     "fill": "steam-turbine",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "makes electricity",
+     "fill": "electric-generators",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "space-shuttle": {
+   "job": "transports",
+   "slots": [
+    {
+     "part": "engines",
+     "job": "provides thrust",
+     "fill": "liquid-fuel-rockets",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "provides lift",
+     "fill": "wing",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "",
+     "job": "stores chemical energy",
+     "fill": "liquid-hydrogen",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    },
+    {
+     "part": "computers",
+     "job": "computes",
+     "fill": "microchips",
+     "gap": null,
+     "kind": "inside",
+     "note": null
+    }
+   ]
+  },
+  "couched-lance": {
+   "job": "impales",
+   "slots": [
+    {
+     "part": "",
+     "job": "steadies the rider",
+     "fill": "high-backed-saddle",
+     "gap": null,
+     "kind": "inside",
+     "note": null
     }
    ]
   }
@@ -8697,6 +8838,7 @@
   "accelerometer": "assembly",
   "boiling-points": "phenomenon",
   "plants-need-water": "phenomenon",
+  "iron": "assembly",
   "soft-iron-core": "assembly",
   "fuel-injector": "assembly",
   "rocket-nozzle": "assembly",

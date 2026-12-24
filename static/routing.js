@@ -5,7 +5,32 @@
 // work seamlessly. Hash carries view-specific state (zoom/sort/filter) and
 // search carries query params (?lang=...) and both are preserved.
 
-import { isLocaleCode } from "./i18n.js";
+import { getLocale, DEFAULT_LOCALE, isLocaleCode } from "./i18n.js";
+
+// Build a canonical shareable URL for a given route (e.g. "/fire/" or
+// "/story/knights/") reflecting the active locale (/id/... on production,
+// or ?lang=id on localhost).
+export function buildShareUrl(pathname) {
+  const locale = getLocale();
+  const clean = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  const withSlash = clean.endsWith("/") ? clean : `${clean}/`;
+  if (isLocalhost()) {
+    const u = new URL(window.location.href);
+    const nav = parsePath(withSlash);
+    const p = new URLSearchParams();
+    if (nav && nav.kind === "pin") p.set("pin", nav.id);
+    if (nav && nav.kind === "story") p.set("story", nav.slug);
+    if (locale !== DEFAULT_LOCALE) u.searchParams.set("lang", locale);
+    else u.searchParams.delete("lang");
+    u.hash = p.toString() ? `#${p.toString()}` : "";
+    return u.toString();
+  }
+  const path =
+    locale !== DEFAULT_LOCALE
+      ? `/${locale}${withSlash}`
+      : withSlash;
+  return `${window.location.origin}${path}`;
+}
 
 // Extract leading /<lang>/ segment if it matches a supported locale code.
 export function getPathLocale(pathname = window.location.pathname) {
@@ -44,7 +69,12 @@ export function isLocalhost() {
 // `pin=<id>` or `story=<slug>`. Returns the same shape parsePath does.
 export function parseLocation() {
   if (isLocalhost()) {
-    return parseNavHash(window.location.hash);
+    const fromHash = parseNavHash(window.location.hash);
+    if (fromHash) return fromHash;
+    if (!window.location.pathname.endsWith(".html")) {
+      return parsePath(window.location.pathname);
+    }
+    return null;
   }
   return parsePath(window.location.pathname);
 }

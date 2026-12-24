@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ html_lang | default('en') }}">
 <!--
   Generated per invention at /<id>/index.html and at the site root.
   Body is the universe shell; the pinned invention is read from location.pathname by universe.js.
@@ -15,9 +15,11 @@
   <title>{{title}}</title>
   <meta name="description" content="{{description}}">
   <link rel="canonical" href="{{canonical_url}}">
-  <meta name="author" content="Boris Smus">
+  {% for alt in alternates %}<link rel="alternate" hreflang="{{ alt.hreflang }}" href="{{ alt.href }}">
+  {% endfor %}<meta name="author" content="Boris Smus">
 
   <meta property="og:type" content="{{og_type}}" />
+  <meta property="og:locale" content="{{ og_locale | default('en_US') }}" />
   <meta property="og:title" content="{{title}}" />
   <meta property="og:site_name" content="{{site_name}}" />
   <meta property="og:url" content="{{canonical_url}}" />
@@ -47,32 +49,33 @@
     canvas, so this is the no-JS fallback, not cloaked content.
   -->
   <main id="page-content">
+    {% set p = url_prefix | default('') %}
     {% if content_kind == "card" %}
     <article>
       {# The card SVG (same look as the canvas) carries the title/image/year/
          inventor/location visually; keep an sr-only h1 for heading semantics
          and a readable description + related links below for humans and SEO. #}
-      <h1 class="sr-only">{{ heading }}</h1>
+      <h1 class="sr-only">{{ heading }} ({{ year_display }})</h1>
       {{ card_svg | safe }}
       {# The card SVG already shows the short summary; beneath it render the
          fuller prose when present (most cards), else fall back to the summary. #}
       <p>{{ detail or description }}</p>
       {% if built_on %}
-      <nav class="page-related" aria-label="Built on">
-        <h2>Built on</h2>
-        <ul>{% for c in built_on %}<li><a href="/{{ c.id }}/">{{ c.title }}</a></li>{% endfor %}</ul>
+      <nav class="page-related" aria-label="{{ label_built_on | default('Built on') }}">
+        <h2>{{ label_built_on | default('Built on') }}</h2>
+        <ul>{% for c in built_on %}<li><a href="{{ p }}/{{ c.id }}/">{{ c.title }}</a></li>{% endfor %}</ul>
       </nav>
       {% endif %}
       {% if led_to %}
-      <nav class="page-related" aria-label="Led to">
-        <h2>Led to</h2>
-        <ul>{% for c in led_to %}<li><a href="/{{ c.id }}/">{{ c.title }}</a></li>{% endfor %}</ul>
+      <nav class="page-related" aria-label="{{ label_led_to | default('Led to') }}">
+        <h2>{{ label_led_to | default('Led to') }}</h2>
+        <ul>{% for c in led_to %}<li><a href="{{ p }}/{{ c.id }}/">{{ c.title }}</a></li>{% endfor %}</ul>
       </nav>
       {% endif %}
       {% if part_of %}
-      <nav class="page-related" aria-label="Stories">
-        <h2>Stories</h2>
-        <ul>{% for s in part_of %}<li><a href="/story/{{ s.slug }}/">{{ s.title }}</a></li>{% endfor %}</ul>
+      <nav class="page-related" aria-label="{{ label_stories | default('Stories') }}">
+        <h2>{{ label_stories | default('Stories') }}</h2>
+        <ul>{% for s in part_of %}<li><a href="{{ p }}/story/{{ s.slug }}/">{{ s.title }}</a></li>{% endfor %}</ul>
       </nav>
       {% endif %}
     </article>
@@ -82,7 +85,7 @@
       <h1>{{ heading }}</h1>
       <p>{{ description }}</p>
       <ol class="story-steps">
-        {% for s in steps %}<li><a href="/{{ s.id }}/">{{ s.title }}</a>{% if s.edge_note %} &mdash; {{ s.edge_note }}{% endif %}</li>{% endfor %}
+        {% for s in steps %}<li><a href="{{ p }}/{{ s.id }}/">{{ s.title }}</a>{% if s.edge_note %} &mdash; {{ s.edge_note }}{% endif %}</li>{% endfor %}
       </ol>
     </article>
 
@@ -93,7 +96,7 @@
       {% for g in browse_groups %}
       <section>
         <h2>{{ g.field }}</h2>
-        <ul>{% for c in g.cards %}<li><a href="/{{ c.id }}/">{{ c.title }}</a> <span class="browse-year">{{ c.year_display }}</span></li>{% endfor %}</ul>
+        <ul>{% for c in g.cards %}<li><a href="{{ p }}/{{ c.id }}/">{{ c.title }}</a> <span class="browse-year">{{ c.year_display }}</span></li>{% endfor %}</ul>
       </section>
       {% endfor %}
     </article>
@@ -103,17 +106,17 @@
       <h1>{{ heading }}</h1>
       <p>{{ description }}</p>
       {% if stories %}
-      <nav class="page-related" aria-label="Stories">
-        <h2>Stories</h2>
-        <ul>{% for st in stories %}<li><a href="/story/{{ st.slug }}/">{{ st.title }}</a>{% if st.blurb %} &mdash; {{ st.blurb }}{% endif %}</li>{% endfor %}</ul>
+      <nav class="page-related" aria-label="{{ label_stories | default('Stories') }}">
+        <h2>{{ label_stories | default('Stories') }}</h2>
+        <ul>{% for st in stories %}<li><a href="{{ p }}/story/{{ st.slug }}/">{{ st.title }}</a>{% if st.blurb %} &mdash; {{ st.blurb }}{% endif %}</li>{% endfor %}</ul>
       </nav>
       {% endif %}
-      <p><a href="/browse/">Browse all cards</a></p>
+      <p><a href="{{ p }}/browse/">{{ label_browse_all | default('Browse all cards') }}</a></p>
     </article>
     {% endif %}
 
     <footer class="page-footer">
-      <p><a href="/">Invention &amp; Discovery Cards</a> &middot; <a href="/browse/">Browse all</a></p>
+      <p><a href="{{ p or '/' }}">{{ site_name }}</a> &middot; <a href="{{ p }}/browse/">{{ label_browse_short | default('Browse all') }}</a>{% if switch_lang_href %} &middot; <a href="{{ switch_lang_href }}" hreflang="{{ switch_lang_code }}">{{ switch_lang_label }}</a>{% endif %}</p>
     </footer>
   </main>
 

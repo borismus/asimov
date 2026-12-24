@@ -2,12 +2,14 @@ import { loadGraph, formatYear, formatYearShort } from "./utils.js";
 import { initFeedback, setFeedbackContext } from "./feedback.js";
 import { cardWidth, fullCardHeight, renderFullCard } from "./card.js";
 import { searchHelper, minSearchChars } from "./search.js";
-import { parsePathPin, pushPath, isLocalhost } from "./routing.js";
+import { parseLocation, pushPath, buildShareUrl, isLocalhost } from "./routing.js";
 import {
   initI18n,
   initLocaleSwitcher,
   applyLocaleToNodes,
+  applyLocaleToStories,
   onLocaleChange,
+  getLocale,
   t,
   tField,
 } from "./i18n.js";
@@ -54,15 +56,27 @@ const ENTERING_FROM_LEFT_POSE = { txPct: -130, ty: -8, rot: -14, scale: 0.94, op
 
 const state = {
   nodes: [],
+  links: [],
+  nodesById: {},
+  parentsById: new Map(),
+  childrenById: new Map(),
+  allSorted: [],
   sorted: [],
   index: 0,
   // Total count of nodes in the dataset — used to normalize the timeline
   // marker's position. Marker uses each node's chronoIndex so the dot moves
   // by an equal step per swipe regardless of how clustered the years are.
   chronoTotal: 0,
+  // Curated stories catalog + active mobile story (null = full timeline deck).
+  stories: [],
+  storiesById: {},
+  storiesByCardId: new Map(),
+  story: null,
 };
 
 let deckEl = null;
+let storyBarEl = null;
+let cardBarEl = null;
 let drag = null;
 let committing = false;
 let topWithHandlers = null;
@@ -133,16 +147,24 @@ function writeHash() {
 }
 
 function updateDocumentTitle() {
-  const node = state.sorted[state.index];
   const siteName = t("siteTitleFull");
-  document.title = node ? `${node.title} | ${siteName}` : siteName;
+  if (state.story) {
+    document.title = `${state.story.title} — ${siteName}`;
+    return;
+  }
+  const node = state.sorted[state.index];
+  document.title = node ? `${node.title} (${formatYear(node.year)}) — ${siteName}` : siteName;
 }
 
-// pushState the canonical /<id> path for the currently visible card so
-// back/forward navigates between visited cards, and reload restores you.
+// pushState the canonical /<id> or /story/<slug> path so back/forward
+// navigates cleanly and reload restores you.
 function pushCurrentPath() {
-  const node = state.sorted[state.index];
-  if (node) pushPath(`/${node.id}`);
+  if (state.story) {
+    pushPath(`/story/${state.story.slug}`);
+  } else {
+    const node = state.sorted[state.index];
+    if (node) pushPath(`/${node.id}`);
+  }
   updateDocumentTitle();
 }
 
@@ -179,6 +201,289 @@ function updateMarkerForNode(node) {
 function updateCounter() {
   const node = state.sorted[state.index];
   if (node) updateMarkerForNode(node);
+  renderStoryBar();
+  renderCardBar();
+}
+
+function showMobileToast(text) {
+  const toastEl = document.getElementById("feedback-toast");
+  if (!toastEl) return;
+  toastEl.textContent = text;
+  toastEl.hidden = false;
+  requestAnimationFrame(() => toastEl.classList.add("feedback-toast--visible"));
+  window.setTimeout(() => {
+    toastEl.classList.remove("feedback-toast--visible");
+    window.setTimeout(() => {
+      toastEl.hidden = true;
+    }, 220);
+  }, 1600);
+}
+
+async function shareCurrentCard() {
+  const node = state.sorted[state.index];
+  if (!node) return;
+  const route = state.story ? `/story/${state.story.slug}` : `/${node.id}`;
+  const url = buildShareUrl(route);
+  const title = state.story
+    ? `${state.story.title} — ${t("siteTitleFull")}`
+    : `${node.title} (${formatYear(node.year)}) — ${t("siteTitleFull")}`;
+  const text = state.story ? (state.story.blurb || node.description) : node.description;
+
+  const logShare = (method) => {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "share_card", {
+        card_id: node.id,
+        story_slug: state.story ? state.story.slug : "",
+        locale: getLocale(),
+        method,
+      });
+    }
+  };
+
+  if (typeof navigator.share === "function") {
+    try {
+      await navigator.share({ title, text, url });
+      logShare("web_share");
+      return;
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    showMobileToast(t("shareCopied"));
+    logShare("clipboard");
+  } catch {
+    showMobileToast(url);
+    logShare("fallback");
+  }
+}
+
+function buildStoryBar() {
+  const header = document.getElementById("site-header");
+  storyBarEl = document.createElement("div");
+  storyBarEl.id = "mobile-story-bar";
+  storyBarEl.hidden = true;
+  if (header && header.parentNode) {
+    header.parentNode.insertBefore(storyBarEl, header.nextSibling);
+  }
+}
+
+function renderStoryBar() {
+  if (!storyBarEl) return;
+  if (!state.story) {
+    storyBarEl.hidden = true;
+    storyBarEl.innerHTML = "";
+    return;
+  }
+  const step = state.story.resolvedSteps[state.index];
+  const total = state.story.resolvedSteps.length;
+  storyBarEl.hidden = false;
+  storyBarEl.innerHTML = "";
+
+  const head = document.createElement("div");
+  head.className = "mobile-story-head";
+
+  const title = document.createElement("span");
+  title.className = "mobile-story-title";
+  title.textContent = state.story.title;
+  head.appendChild(title);
+
+  const counter = document.createElement("span");
+  counter.className = "mobile-story-step";
+  counter.textContent = t("mobileStoryStep", { current: state.index + 1, total });
+  head.appendChild(counter);
+
+  const exitBtn = document.createElement("button");
+  exitBtn.type = "button";
+  exitBtn.className = "mobile-story-exit";
+  exitBtn.setAttribute("aria-label", t("mobileStoryExit"));
+  exitBtn.title = t("mobileStoryExit");
+  exitBtn.textContent = "×";
+  exitBtn.addEventListener("click", () => exitMobileStory());
+  head.appendChild(exitBtn);
+  storyBarEl.appendChild(head);
+
+  const note = step && step.edgeNote;
+  if (note) {
+    const noteEl = document.createElement("p");
+    noteEl.className = "mobile-story-note";
+    noteEl.textContent = note;
+    storyBarEl.appendChild(noteEl);
+  }
+}
+
+function buildCardBar() {
+  const container = document.getElementById("container");
+  if (!container) return;
+  cardBarEl = document.createElement("div");
+  cardBarEl.id = "mobile-card-bar";
+  container.appendChild(cardBarEl);
+}
+
+function renderCardBar() {
+  if (!cardBarEl) return;
+  const node = state.sorted[state.index];
+  cardBarEl.innerHTML = "";
+  if (!node) return;
+
+  if (!state.story) {
+    const stories = state.storiesByCardId.get(node.id) || [];
+    const parents = state.parentsById.get(node.id) || [];
+    const children = state.childrenById.get(node.id) || [];
+
+    if (stories.length || parents.length || children.length) {
+      const strip = document.createElement("div");
+      strip.className = "mobile-relations";
+
+      for (const s of stories) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "mobile-rel-chip story";
+        chip.textContent = t("mobileStoryCta", { title: s.title });
+        chip.addEventListener("click", () => enterMobileStory(s.slug, { cardId: node.id }));
+        strip.appendChild(chip);
+      }
+
+      for (const p of parents) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "mobile-rel-chip parent";
+        chip.title = `${t("mobileBuiltOn")}: ${p.title}`;
+        chip.textContent = `← ${p.title}`;
+        chip.addEventListener("click", () => jumpToNode(p));
+        strip.appendChild(chip);
+      }
+
+      for (const c of children) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "mobile-rel-chip child";
+        chip.title = `${t("mobileLedTo")}: ${c.title}`;
+        chip.textContent = `${c.title} →`;
+        chip.addEventListener("click", () => jumpToNode(c));
+        strip.appendChild(chip);
+      }
+      cardBarEl.appendChild(strip);
+    }
+  }
+
+  const actions = document.createElement("div");
+  actions.className = "mobile-card-actions";
+  const shareBtn = document.createElement("button");
+  shareBtn.type = "button";
+  shareBtn.id = "mobile-share-btn";
+  shareBtn.innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg><span></span>`;
+  shareBtn.querySelector("span").textContent = t("actionShare");
+  shareBtn.addEventListener("click", shareCurrentCard);
+  actions.appendChild(shareBtn);
+  cardBarEl.appendChild(actions);
+}
+
+function renderMobileStoriesMenu() {
+  const menu = document.getElementById("stories-menu");
+  if (!menu) return;
+  menu.innerHTML = "";
+  if (!state.stories.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = t("storyNoStories");
+    menu.appendChild(empty);
+    return;
+  }
+  for (const story of state.stories) {
+    const btn = document.createElement("button");
+    btn.className = "story-link";
+    btn.type = "button";
+    btn.textContent = story.title;
+    if (story.blurb) {
+      const blurb = document.createElement("span");
+      blurb.className = "story-link-blurb";
+      blurb.textContent = story.blurb;
+      btn.appendChild(blurb);
+    }
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      menu.dataset.open = "false";
+      enterMobileStory(story.slug);
+    });
+    menu.appendChild(btn);
+  }
+}
+
+function enterMobileStory(slug, { keepUrl = false, cardId = null } = {}) {
+  const story = state.storiesById[slug];
+  if (!story || !story.resolvedSteps.length) return;
+  state.story = story;
+  state.sorted = story.resolvedSteps.map((s) => s.node);
+  let idx = 0;
+  if (cardId) {
+    const found = state.sorted.findIndex((n) => n.id === cardId);
+    if (found >= 0) idx = found;
+  }
+  state.index = idx;
+  document.body.classList.add("mobile-story");
+  closeSearch();
+  rebuildDeck();
+  if (!keepUrl) pushCurrentPath();
+  else updateDocumentTitle();
+}
+
+function exitMobileStory({ keepUrl = false, targetCardId = null } = {}) {
+  if (!state.story) return;
+  const currentId = targetCardId || state.sorted[state.index]?.id || null;
+  state.story = null;
+  state.sorted = state.allSorted;
+  const idx = currentId ? state.sorted.findIndex((n) => n.id === currentId) : -1;
+  state.index = idx >= 0 ? idx : 0;
+  document.body.classList.remove("mobile-story");
+  rebuildDeck();
+  writeHash();
+  if (!keepUrl) pushCurrentPath();
+  else updateDocumentTitle();
+}
+
+async function loadMobileStories() {
+  let rawList = [];
+  try {
+    const resp = await fetch("/static/stories.json", { cache: "no-store" });
+    if (resp.ok) rawList = await resp.json();
+  } catch (e) {
+    console.warn("mobile loadStories failed:", e);
+  }
+  state.stories = [];
+  state.storiesById = {};
+  state.storiesByCardId = new Map();
+  for (const raw of rawList) {
+    if (!raw || !raw.slug) continue;
+    const resolvedSteps = [];
+    for (const s of raw.steps || []) {
+      const id = typeof s === "string" ? s : s && s.id;
+      const node = id && state.nodesById[id];
+      if (!node) continue;
+      const edgeNote = typeof s === "string" ? null : (s.edge_note || s.edgeNote || null);
+      resolvedSteps.push({ node, edgeNote });
+    }
+    if (!resolvedSteps.length) continue;
+    const story = {
+      slug: raw.slug,
+      title: raw.title || raw.slug,
+      blurb: raw.blurb || null,
+      resolvedSteps,
+    };
+    state.stories.push(story);
+    state.storiesById[story.slug] = story;
+    for (const st of resolvedSteps) {
+      let bucket = state.storiesByCardId.get(st.node.id);
+      if (!bucket) {
+        bucket = [];
+        state.storiesByCardId.set(st.node.id, bucket);
+      }
+      bucket.push(story);
+    }
+  }
+  applyLocaleToStories(state.stories);
+  renderMobileStoriesMenu();
 }
 
 function buildHeader() {
@@ -187,6 +492,26 @@ function buildHeader() {
     e.preventDefault();
     openSearch();
   });
+  const storiesBtn = document.getElementById("action-stories");
+  const storiesMenu = document.getElementById("stories-menu");
+  if (storiesBtn && storiesMenu) {
+    storiesBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const nextOpen = storiesMenu.dataset.open !== "true";
+      const langMenu = document.getElementById("lang-menu");
+      if (nextOpen && langMenu) langMenu.dataset.open = "false";
+      storiesMenu.dataset.open = nextOpen ? "true" : "false";
+      if (nextOpen) {
+        const r = storiesBtn.getBoundingClientRect();
+        storiesMenu.style.top = `${Math.round(r.bottom + 8)}px`;
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (storiesMenu.dataset.open === "true" && !storiesMenu.contains(e.target) && !storiesBtn.contains(e.target)) {
+        storiesMenu.dataset.open = "false";
+      }
+    });
+  }
 
   // Timeline strip lives INSIDE the header (#site-timeline placeholder).
   // Era ticks for orientation, plus a movable marker that shows the
@@ -392,9 +717,15 @@ function detachScrub() {
   scrubInner.removeEventListener("pointercancel", onScrubCancel);
 }
 
-// Pick a uniform random card within the current view (filter respected).
+// Pick a uniform random card within the full timeline (exiting story if active).
 function jumpToRandom() {
-  if (committing || !state.sorted.length) return;
+  if (committing) return;
+  if (state.story) {
+    state.story = null;
+    state.sorted = state.allSorted;
+    document.body.classList.remove("mobile-story");
+  }
+  if (!state.sorted.length) return;
   let next = Math.floor(Math.random() * state.sorted.length);
   if (state.sorted.length > 1 && next === state.index) {
     // Avoid the no-op "random" that lands on the card you're already viewing.
@@ -407,6 +738,11 @@ function jumpToRandom() {
 }
 
 function jumpToNode(node) {
+  if (state.story) {
+    state.story = null;
+    state.sorted = state.allSorted;
+    document.body.classList.remove("mobile-story");
+  }
   const idx = state.sorted.findIndex((n) => n.id === node.id);
   if (idx < 0) return;
   state.index = idx;
@@ -845,13 +1181,23 @@ function attachKeyboard() {
 }
 
 async function init() {
-  const [, { nodes }] = await Promise.all([
+  const [, { nodes, links }] = await Promise.all([
     initI18n(),
     loadGraph("/static/asimov.tsv"),
   ]);
   initLocaleSwitcher();
   applyLocaleToNodes(nodes);
   state.nodes = nodes;
+  state.links = links;
+  for (const n of nodes) state.nodesById[n.id] = n;
+  for (const l of links) {
+    let ps = state.parentsById.get(l.target.id);
+    if (!ps) { ps = []; state.parentsById.set(l.target.id, ps); }
+    ps.push(l.source);
+    let cs = state.childrenById.get(l.source.id);
+    if (!cs) { cs = []; state.childrenById.set(l.source.id, cs); }
+    cs.push(l.target);
+  }
 
   const fromHash = parseHash();
 
@@ -877,32 +1223,55 @@ async function init() {
     });
   }
 
-  state.sorted = deriveSorted();
+  state.allSorted = deriveSorted();
+  state.sorted = state.allSorted;
 
-  // Path is canonical: /<id> jumps to that card; hash index is the fallback.
-  const pathId = parsePathPin(window.location.pathname);
-  const pathIdx = pathId ? state.sorted.findIndex((n) => n.id === pathId) : -1;
-  if (pathIdx >= 0) {
-    state.index = pathIdx;
-  } else if (fromHash?.index != null) {
-    state.index = Math.min(
-      Math.max(0, fromHash.index),
-      state.sorted.length - 1
-    );
-  } else if (state.sorted.length) {
-    // Nothing pointed us at a card → land somewhere random so / always feels
-    // alive. The path push at the end of init reflects the choice in the URL.
-    state.index = Math.floor(Math.random() * state.sorted.length);
+  await loadMobileStories();
+
+  // Route is canonical: /story/<slug>/ enters mobile story mode, /<id>/ jumps
+  // to that card, hash index is fallback, bare / lands on a random card.
+  const loc = parseLocation();
+  if (loc?.kind === "story" && state.storiesById[loc.slug]) {
+    state.story = state.storiesById[loc.slug];
+    state.sorted = state.story.resolvedSteps.map((s) => s.node);
+    state.index = 0;
+    document.body.classList.add("mobile-story");
+  } else {
+    const pathId = loc?.kind === "pin" ? loc.id : null;
+    const pathIdx = pathId ? state.sorted.findIndex((n) => n.id === pathId) : -1;
+    if (pathIdx >= 0) {
+      state.index = pathIdx;
+    } else if (fromHash?.index != null) {
+      state.index = Math.min(
+        Math.max(0, fromHash.index),
+        state.sorted.length - 1
+      );
+    } else if (state.sorted.length) {
+      // Nothing pointed us at a card → land somewhere random so / always feels
+      // alive. The path push at the end of init reflects the choice in the URL.
+      state.index = Math.floor(Math.random() * state.sorted.length);
+    }
   }
 
   setFeedbackContext(() => {
     const node = state.sorted[state.index];
-    if (!node) return {};
-    return { card_id: node.id, card_title: node.title || "" };
+    const out = {};
+    if (node) {
+      out.card_id = node.id;
+      out.card_title = node.title || "";
+    }
+    if (state.story) {
+      out.story_slug = state.story.slug;
+      out.story_title = state.story.title;
+      out.story_step = String(state.index);
+    }
+    return out;
   });
 
   buildHeader();
+  buildStoryBar();
   buildDeck();
+  buildCardBar();
   initSearch();
   initFeedback();
   attachKeyboard();
@@ -913,11 +1282,13 @@ async function init() {
 
   onLocaleChange(() => {
     applyLocaleToNodes(state.nodes);
+    applyLocaleToStories(state.stories);
     const tickLabels = document.querySelectorAll("#mobile-timeline .tick-label");
     state.eraStops.forEach((stop, i) => {
       stop.label = formatYearShort(stop.year);
       if (tickLabels[i]) tickLabels[i].textContent = stop.label;
     });
+    renderMobileStoriesMenu();
     rebuildDeck();
     if (document.body.classList.contains("mobile-searching")) {
       renderSearchResults();
@@ -925,10 +1296,18 @@ async function init() {
     updateDocumentTitle();
   });
 
-  // Browser back/forward navigates between visited cards. No pushPath here —
-  // popstate already moved us to that URL.
+  // Browser back/forward navigates between visited cards and stories.
   window.addEventListener("popstate", () => {
-    const id = parsePathPin(window.location.pathname);
+    const r = parseLocation();
+    if (r?.kind === "story" && state.storiesById[r.slug]) {
+      enterMobileStory(r.slug, { keepUrl: true });
+      return;
+    }
+    if (state.story) {
+      exitMobileStory({ keepUrl: true, targetCardId: r?.kind === "pin" ? r.id : null });
+      return;
+    }
+    const id = r?.kind === "pin" ? r.id : null;
     if (!id) return;
     const currentId = state.sorted[state.index]?.id || null;
     if (id === currentId) return;
@@ -937,6 +1316,7 @@ async function init() {
     state.index = idx;
     writeHash();
     rebuildDeck();
+    updateDocumentTitle();
   });
 }
 

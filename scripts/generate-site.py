@@ -17,7 +17,43 @@ SITE_ROOT = 'https://invention.cards'
 # last fetched months ago. Keep it a hand-set constant rather than today's date
 # so every rebuild doesn't falsely claim every page just changed (which Google
 # learns to ignore).
-CONTENT_LASTMOD = '2026-06-13'
+CONTENT_LASTMOD = '2026-12-24'
+
+# Static locales built into the deploy artifact. "en" lives at the root (/),
+# while each non-default locale lives under /<code/> (Phase 2 static SEO pages)
+# and reads its translations from static/i18n/<code>.json.
+STATIC_LOCALES = [
+  {
+    "code": "en",
+    "html_lang": "en",
+    "og_locale": "en_US",
+    "url_prefix": "",
+    "site_name": SITE_NAME,
+    "site_description": SITE_DESCRIPTION,
+    "label_built_on": "Built on",
+    "label_led_to": "Led to",
+    "label_stories": "Stories",
+    "label_browse_all": "Browse all cards",
+    "label_browse_short": "Browse all",
+    "switch_lang_code": "id",
+    "switch_lang_label": "Bahasa Indonesia",
+  },
+  {
+    "code": "id",
+    "html_lang": "id",
+    "og_locale": "id_ID",
+    "url_prefix": "/id",
+    "site_name": "Kartu Penemuan & Temuan",
+    "site_description": "Pohon teknologi sejarah nyata sains dan penemuan — ~1.500 penemuan ilmiah Asimov dalam kartu bergambar interaktif.",
+    "label_built_on": "Berawal dari",
+    "label_led_to": "Melahirkan",
+    "label_stories": "Kisah",
+    "label_browse_all": "Jelajahi semua kartu",
+    "label_browse_short": "Semua kartu",
+    "switch_lang_code": "en",
+    "switch_lang_label": "English",
+  },
+]
 
 
 @dataclasses.dataclass(frozen=True)
@@ -47,7 +83,7 @@ def _parse_year(raw):
 
 def format_year(year, locale="en"):
   # Mirror formatYear() in static/utils.js so server-rendered text matches the
-  # live client app (and stays ready for Phase 2 /<lang>/ static pages).
+  # live client app (and stays 1:1 across Phase 2 /<lang>/ static pages).
   if locale == "id":
     if year < 0:
       return f"{-year:,}".replace(",", ".") + " SM"
@@ -93,7 +129,7 @@ def _field_key(field):
   return (field.split(":")[0] or "unknown").lower()
 
 
-def render_card_svg(inv):
+def render_card_svg(inv, locale="en"):
   W = _CARD_W
   H = _CARD_FULL_H
   body_h = H - _CARD_BODY_Y - _CARD_FOOTER_H
@@ -121,7 +157,7 @@ def render_card_svg(inv):
       </foreignObject>
       <text class="middle-text" x="{_num(_CARD_MARGIN_IN)}" y="{_num(_CARD_INVENTOR_Y)}" font-size="10" fill="#111" font-family="Lora, serif">{e(inv.inventor)}</text>
       <text class="bottom-left" x="{_num(_CARD_MARGIN_IN)}" y="{_num(H - _CARD_FOOTER_H + 14)}" font-size="12" fill="#111" font-family="Lora, serif">{e(inv.location)}</text>
-      <text class="bottom-right" x="{_num(W - _CARD_MARGIN_IN)}" y="{_num(H - _CARD_FOOTER_H + 14)}" font-size="12" text-anchor="end" fill="#111" font-family="Lora, serif">{e(format_year(inv.year))}</text>
+      <text class="bottom-right" x="{_num(W - _CARD_MARGIN_IN)}" y="{_num(H - _CARD_FOOTER_H + 14)}" font-size="12" text-anchor="end" fill="#111" font-family="Lora, serif">{e(format_year(inv.year, locale))}</text>
     </g>
   </g>
   <g class="image-layer">
@@ -137,6 +173,92 @@ def render_card_svg(inv):
 def load_stories(json_path):
   with open(json_path, encoding="utf-8") as f:
     return json.load(f)
+
+
+def load_locale_pack(code):
+  if code == "en":
+    return None
+  path = os.path.join("static", "i18n", f"{code}.json")
+  if not os.path.exists(path):
+    return None
+  with open(path, encoding="utf-8") as f:
+    return json.load(f)
+
+
+def localize_inventor(inv_raw, pack):
+  if not inv_raw or not pack:
+    return inv_raw
+  trimmed = inv_raw.strip()
+  exact = (pack.get("inventors") or {}).get(trimmed)
+  if exact:
+    return exact
+  out = trimmed
+  for pattern, repl in (pack.get("inventorRules") or []):
+    out = re.sub(pattern, repl, out)
+  return out
+
+
+def localize_invention(inv, pack, locale):
+  if not pack:
+    return inv
+  card_tr = (pack.get("cards") or {}).get(inv.id) or {}
+  title = card_tr.get("title") or inv.title
+  summary = card_tr.get("description") or inv.summary
+  location = card_tr.get("location") or (pack.get("locations") or {}).get(inv.location, inv.location)
+  inventor = card_tr.get("inventor") or localize_inventor(inv.inventor, pack)
+  # Keep non-English pages 100% in the target language (avoid mixing English
+  # Long Description prose onto lang="id" pages). Append a clean localized
+  # provenance sentence when inventor/location are known.
+  detail = card_tr.get("detail") or summary
+  if locale == "id" and not card_tr.get("detail"):
+    year_s = format_year(inv.year, locale)
+    meta_bits = []
+    if inventor:
+      meta_bits.append(f"Tokoh: {inventor}")
+    if location:
+      meta_bits.append(f"Lokasi: {location}")
+    meta_bits.append(f"Tahun: {year_s}")
+    detail = f"{summary} ({'; '.join(meta_bits)}.)"
+  return dataclasses.replace(
+    inv,
+    title=title,
+    summary=summary,
+    inventor=inventor,
+    location=location,
+    detail=detail,
+  )
+
+
+def localize_stories(stories, pack):
+  if not pack:
+    return stories
+  tr_stories = pack.get("stories") or {}
+  out = []
+  for s in stories:
+    slug = (s.get("slug") or "").strip()
+    tr = tr_stories.get(slug) or {}
+    notes = tr.get("edgeNotes") or {}
+    steps = []
+    for st in s.get("steps", []):
+      sid = (st.get("id") or "").strip()
+      steps.append({
+        "id": sid,
+        "edge_note": notes.get(sid) if sid in notes else st.get("edge_note"),
+      })
+    out.append({
+      "slug": slug,
+      "title": tr.get("title") or s.get("title") or slug,
+      "blurb": tr.get("blurb") or s.get("blurb") or "",
+      "steps": steps,
+    })
+  return out
+
+
+def localize_field_label(field_raw, pack):
+  key = _field_key(field_raw)
+  if pack and (pack.get("fields") or {}).get(key):
+    return pack["fields"][key]
+  return (field_raw.split(":", 1)[0].strip() or "Other")
 
 
 def load_inventions(tsv_path):
@@ -192,61 +314,88 @@ def load_template(template_path):
   template = templateEnv.get_template(template_path)
   return template
 
+
+def hreflang_alternates(rel_path):
+  # rel_path is "/" or "/fire/" or "/story/knights/" or "/browse/".
+  clean = rel_path if rel_path.startswith("/") else f"/{rel_path}"
+  if not clean.endswith("/"):
+    clean += "/"
+  alts = []
+  for loc in STATIC_LOCALES:
+    prefix = loc["url_prefix"]
+    href = f"{SITE_ROOT}{prefix}{clean}"
+    alts.append({"hreflang": loc["html_lang"], "href": href})
+  alts.append({"hreflang": "x-default", "href": f"{SITE_ROOT}{clean}"})
+  return alts
+
+
+def switch_lang_href(loc_cfg, rel_path):
+  clean = rel_path if rel_path.startswith("/") else f"/{rel_path}"
+  if not clean.endswith("/"):
+    clean += "/"
+  target_code = loc_cfg["switch_lang_code"]
+  target = next((l for l in STATIC_LOCALES if l["code"] == target_code), None)
+  if not target:
+    return ""
+  return f"{target['url_prefix']}{clean}"
+
+
 def generate_sitemap(inventions, stories):
-  # Trailing slash on each <loc> matches the canonical_url emitted in the
-  # template (and the URL GitHub Pages actually serves) so search engines
-  # see one URL, not two.
+  # Multilingual sitemap with reciprocal xhtml:link hreflang alternates on
+  # every canonical URL (en at /, id at /id/).
   out = '''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>{root}/</loc>
-    <lastmod>{lastmod}</lastmod>
-  </url>
-  <url>
-    <loc>{root}/browse/</loc>
-    <lastmod>{lastmod}</lastmod>
-  </url>
-'''.format(root=SITE_ROOT, lastmod=CONTENT_LASTMOD)
+'''
+
+  def url_block(rel_path, image_id=None):
+    alts = hreflang_alternates(rel_path)
+    alt_xml = "".join(
+      f'    <xhtml:link rel="alternate" hreflang="{a["hreflang"]}" href="{a["href"]}"/>\n'
+      for a in alts
+    )
+    img_xml = (
+      f'    <image:image>\n'
+      f'      <image:loc>{SITE_ROOT}/static/images/entries-v2/{image_id}.jpg</image:loc>\n'
+      f'    </image:image>\n'
+      if image_id else ""
+    )
+    blocks = []
+    for loc in STATIC_LOCALES:
+      loc_url = f"{SITE_ROOT}{loc['url_prefix']}{rel_path}"
+      blocks.append(
+        f'  <url>\n'
+        f'    <loc>{loc_url}</loc>\n'
+        f'    <lastmod>{CONTENT_LASTMOD}</lastmod>\n'
+        f'{alt_xml}{img_xml}'
+        f'  </url>\n'
+      )
+    return "".join(blocks)
+
+  out += url_block("/")
+  out += url_block("/browse/")
   for story in stories:
     slug = (story.get("slug") or "").strip()
     if not slug:
       continue
-    out += f'''  <url>
-    <loc>{SITE_ROOT}/story/{slug}/</loc>
-    <lastmod>{CONTENT_LASTMOD}</lastmod>
-  </url>
-'''
+    out += url_block(f"/story/{slug}/")
   for invention in inventions:
-    out += f'''  <url>
-    <loc>{SITE_ROOT}/{invention.id}/</loc>
-    <lastmod>{CONTENT_LASTMOD}</lastmod>
-    <image:image>
-      <image:loc>{SITE_ROOT}/static/images/entries-v2/{invention.id}.jpg</image:loc>
-    </image:image>
-  </url>
-'''
+    out += url_block(f"/{invention.id}/", image_id=invention.id)
   out += '</urlset>\n'
   return out
 
 
+def render_locale_site(out_dir, template, base_inventions, base_stories, loc_cfg):
+  code = loc_cfg["code"]
+  prefix = loc_cfg["url_prefix"]
+  locale_root = os.path.join(out_dir, code) if prefix else out_dir
+  os.makedirs(locale_root, exist_ok=True)
 
-if __name__ == "__main__":
-  parser = argparse.ArgumentParser()
-  parser.add_argument(
-    "--out_dir", "-o", help="The path to the output directory.", default="/tmp/asimov"
-  )
-  args = parser.parse_args()
+  pack = load_locale_pack(code)
+  inventions = [localize_invention(inv, pack, code) for inv in base_inventions]
+  stories = localize_stories(base_stories, pack)
 
-  # Load inventions and stories
-  inventions = load_inventions("static/asimov.tsv")
-  stories = load_stories("static/stories.json")
-  # inventions = [invention for invention in inventions if invention.id == "fire"]
-  # print(inventions)
-
-  # Lookups for the crawlable internal link graph: by_id resolves a dependency
-  # id to its Invention (for the link text); reverse_deps maps an id to every
-  # invention that lists it as a dependency ("what this led to").
   by_id = {inv.id: inv for inv in inventions}
   reverse_deps = {}
   for inv in inventions:
@@ -254,12 +403,8 @@ if __name__ == "__main__":
       reverse_deps.setdefault(dep, []).append(inv.id)
 
   def link_list(ids):
-    # Resolve ids to {id, title} dicts, dropping any that aren't in the data so
-    # the template only ever emits links to pages that actually exist.
     return [{"id": i, "title": by_id[i].title} for i in ids if i in by_id]
 
-  # story_membership maps a card id to the stories that include it as a step,
-  # so each card page can link to the stories it's "Part of".
   story_membership = {}
   for story in stories:
     slug = (story.get("slug") or "").strip()
@@ -274,87 +419,90 @@ if __name__ == "__main__":
       seen.add(sid)
       story_membership.setdefault(sid, []).append({"slug": slug, "title": title})
 
-  print(f"Deploying to {args.out_dir}...")
+  common = {
+    "html_lang": loc_cfg["html_lang"],
+    "og_locale": loc_cfg["og_locale"],
+    "url_prefix": prefix,
+    "site_name": loc_cfg["site_name"],
+    "label_built_on": loc_cfg["label_built_on"],
+    "label_led_to": loc_cfg["label_led_to"],
+    "label_stories": loc_cfg["label_stories"],
+    "label_browse_all": loc_cfg["label_browse_all"],
+    "label_browse_short": loc_cfg["label_browse_short"],
+    "switch_lang_code": loc_cfg["switch_lang_code"],
+    "switch_lang_label": loc_cfg["switch_lang_label"],
+  }
 
-  os.makedirs(args.out_dir, exist_ok=True)
+  root_image = f"{SITE_ROOT}/static/images/entries-v2/fire.jpg"
+  site_name = loc_cfg["site_name"]
+  site_desc = loc_cfg["site_description"]
 
-  # Copy static assets.
-  print("Copying static assets...")
-  copy_static(args.out_dir)
-
-  template = load_template("index.jinja")
-
-  # For each invention, create a directory for it in the output dir.
-  # The og:image is the AI-generated card artwork (one shared file under
-  # /static/images/entries-v2/<id>.jpg) — no per-invention card.jpg
-  # screenshot is generated.
+  print(f"[{code}] Generating {len(inventions)} card pages in {locale_root}...")
   for invention in inventions:
-    print(f"Processing {invention.id} ({invention.year})...")
-    invention_dir = os.path.join(args.out_dir, invention.id)
+    invention_dir = os.path.join(locale_root, invention.id)
     os.makedirs(invention_dir, exist_ok=True)
 
-    page_title = f"{invention.title} | {SITE_NAME}"
-    canonical = f"{SITE_ROOT}/{invention.id}/"
+    rel_path = f"/{invention.id}/"
+    year_display = format_year(invention.year, code)
+    page_title = f"{invention.title} ({year_display}) — {site_name}"
+    canonical = f"{SITE_ROOT}{prefix}{rel_path}"
     image_url = f"{SITE_ROOT}/static/images/entries-v2/{invention.id}.jpg"
     jsonld = {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": invention.title,
+      "inLanguage": loc_cfg["html_lang"],
+      "headline": f"{invention.title} ({year_display})",
       "description": invention.summary,
       "image": image_url,
       "url": canonical,
       "author": {"@type": "Person", "name": "Boris Smus"},
-      "publisher": {"@type": "Organization", "name": SITE_NAME},
+      "publisher": {"@type": "Organization", "name": site_name},
     }
     data = {
+      **common,
       "content_kind": "card",
       "title": page_title,
       "heading": invention.title,
-      "site_name": SITE_NAME,
       "description": invention.summary,
-      # Trailing slash matches the URL GitHub Pages actually serves
-      # (/<id>/index.html → /<id>/), avoiding a canonical/sitemap mismatch.
       "canonical_url": canonical,
+      "alternates": hreflang_alternates(rel_path),
+      "switch_lang_href": switch_lang_href(loc_cfg, rel_path),
       "card_image_url": image_url,
       "og_type": "article",
       "jsonld": json.dumps(jsonld, ensure_ascii=False),
-      # Server-rendered crawlable content (hidden once JS boots).
-      "year_display": format_year(invention.year),
-      "field": invention.field,
+      "year_display": year_display,
+      "field": localize_field_label(invention.field, pack),
       "inventor": invention.inventor,
       "location": invention.location,
-      # Fuller prose paragraph (the TSV's "Long Description" column), shown as
-      # the page body beneath the card when present — see Invention.detail.
       "detail": invention.detail,
       "built_on": link_list(invention.dependencies),
       "led_to": link_list(reverse_deps.get(invention.id, [])),
       "part_of": story_membership.get(invention.id, []),
-      "card_svg": render_card_svg(invention),
+      "card_svg": render_card_svg(invention, code),
     }
-    html_out = template.render(data)
+    with open(os.path.join(invention_dir, "index.html"), "w", encoding="utf-8") as f:
+      f.write(template.render(data))
 
-    with open(f"{invention_dir}/index.html", "w") as f:
-      f.write(html_out)
-
-  # Root index. Use a curated invention's artwork as the social-card hero
-  # so the og:image isn't broken when the site itself is shared.
-  print("Creating root index.html...")
-  root_canonical = f"{SITE_ROOT}/"
-  root_image = f"{SITE_ROOT}/static/images/entries-v2/fire.jpg"
+  # Root index (and 404.html for the default locale)
+  print(f"[{code}] Creating root index.html...")
+  root_canonical = f"{SITE_ROOT}{prefix}/"
   root_jsonld = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": SITE_NAME,
-    "description": SITE_DESCRIPTION,
+    "inLanguage": loc_cfg["html_lang"],
+    "name": site_name,
+    "description": site_desc,
     "url": root_canonical,
   }
-  data = {
+  root_data = {
+    **common,
     "content_kind": "root",
-    "title": SITE_NAME,
-    "heading": SITE_NAME,
-    "site_name": SITE_NAME,
-    "description": SITE_DESCRIPTION,
+    "title": site_name,
+    "heading": site_name,
+    "description": site_desc,
     "canonical_url": root_canonical,
+    "alternates": hreflang_alternates("/"),
+    "switch_lang_href": switch_lang_href(loc_cfg, "/"),
     "card_image_url": root_image,
     "og_type": "website",
     "jsonld": json.dumps(root_jsonld, ensure_ascii=False),
@@ -368,31 +516,24 @@ if __name__ == "__main__":
       if (s.get("slug") or "").strip()
     ],
   }
-  html_out = template.render(data)
+  root_html = template.render(root_data)
+  with open(os.path.join(locale_root, "index.html"), "w", encoding="utf-8") as f:
+    f.write(root_html)
+  if not prefix:
+    with open(os.path.join(out_dir, "404.html"), "w", encoding="utf-8") as f:
+      f.write(root_html)
 
-  # Create the index.html file.
-  with open(f"{args.out_dir}/index.html", "w") as f:
-    f.write(html_out)
-
-  # GitHub Pages serves 404.html for unknown paths; reuse the app shell so
-  # cold loads on /story/<slug>/ (and any future client-routed path) still boot.
-  with open(os.path.join(args.out_dir, "404.html"), "w") as f:
-    f.write(html_out)
-
-  # Story deep links — GitHub Pages needs a physical index.html per path;
-  # universe.js reads /story/<slug>/ from pathname on cold load.
+  # Story deep links
   for story in stories:
     slug = (story.get("slug") or "").strip()
     if not slug:
       continue
     title = (story.get("title") or slug).strip()
-    blurb = (story.get("blurb") or SITE_DESCRIPTION).strip()
-    print(f"Processing story {slug}...")
-    story_dir = os.path.join(args.out_dir, "story", slug)
+    blurb = (story.get("blurb") or site_desc).strip()
+    story_dir = os.path.join(locale_root, "story", slug)
     os.makedirs(story_dir, exist_ok=True)
-    canonical = f"{SITE_ROOT}/story/{slug}/"
-    # Resolve each step to its invention so the narrative (title + edge note +
-    # crawlable link) is server-rendered into the HTML.
+    rel_path = f"/story/{slug}/"
+    canonical = f"{SITE_ROOT}{prefix}{rel_path}"
     steps = []
     for step in story.get("steps", []):
       sid = (step.get("id") or "").strip()
@@ -403,7 +544,6 @@ if __name__ == "__main__":
         "title": by_id[sid].title,
         "edge_note": (step.get("edge_note") or "").strip(),
       })
-    # og:image: the first resolvable step's artwork, not the shared fire.jpg.
     story_image = (
       f"{SITE_ROOT}/static/images/entries-v2/{steps[0]['id']}.jpg"
       if steps else root_image
@@ -411,74 +551,100 @@ if __name__ == "__main__":
     story_jsonld = {
       "@context": "https://schema.org",
       "@type": "WebPage",
+      "inLanguage": loc_cfg["html_lang"],
       "name": title,
       "description": blurb,
       "url": canonical,
-      "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": f"{SITE_ROOT}/"},
+      "isPartOf": {"@type": "WebSite", "name": site_name, "url": root_canonical},
     }
     story_data = {
+      **common,
       "content_kind": "story",
-      "title": f"{title} | {SITE_NAME}",
+      "title": f"{title} — {site_name}",
       "heading": title,
-      "site_name": SITE_NAME,
       "description": blurb,
       "canonical_url": canonical,
+      "alternates": hreflang_alternates(rel_path),
+      "switch_lang_href": switch_lang_href(loc_cfg, rel_path),
       "card_image_url": story_image,
       "og_type": "website",
       "jsonld": json.dumps(story_jsonld, ensure_ascii=False),
       "steps": steps,
     }
-    with open(os.path.join(story_dir, "index.html"), "w") as f:
+    with open(os.path.join(story_dir, "index.html"), "w", encoding="utf-8") as f:
       f.write(template.render(story_data))
 
-  # Crawlable browse index: every card as an <a href>, grouped by top-level
-  # field and ordered chronologically. Guarantees that orphan cards (no
-  # dependencies and nothing depending on them) are still reachable by crawl.
-  print("Creating /browse/index.html...")
+  # Browse index
+  print(f"[{code}] Creating {prefix}/browse/index.html...")
   groups = {}
   for inv in inventions:
-    top_field = (inv.field.split(":", 1)[0].strip() or "Other")
+    top_field = localize_field_label(inv.field, pack)
     groups.setdefault(top_field, []).append(inv)
   browse_groups = [
     {
       "field": field,
       "cards": [
-        {"id": inv.id, "title": inv.title, "year_display": format_year(inv.year)}
+        {"id": inv.id, "title": inv.title, "year_display": format_year(inv.year, code)}
         for inv in sorted(items, key=lambda i: i.year)
       ],
     }
     for field, items in sorted(groups.items())
   ]
-  browse_canonical = f"{SITE_ROOT}/browse/"
+  rel_path = "/browse/"
+  browse_canonical = f"{SITE_ROOT}{prefix}{rel_path}"
+  browse_heading = loc_cfg["label_browse_all"]
   browse_jsonld = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": f"Browse all cards | {SITE_NAME}",
-    "description": SITE_DESCRIPTION,
+    "inLanguage": loc_cfg["html_lang"],
+    "name": f"{browse_heading} — {site_name}",
+    "description": site_desc,
     "url": browse_canonical,
-    "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": f"{SITE_ROOT}/"},
+    "isPartOf": {"@type": "WebSite", "name": site_name, "url": root_canonical},
   }
   browse_data = {
+    **common,
     "content_kind": "browse",
-    "title": f"Browse all cards | {SITE_NAME}",
-    "heading": "Browse all cards",
-    "site_name": SITE_NAME,
-    "description": SITE_DESCRIPTION,
+    "title": f"{browse_heading} — {site_name}",
+    "heading": browse_heading,
+    "description": site_desc,
     "canonical_url": browse_canonical,
+    "alternates": hreflang_alternates(rel_path),
+    "switch_lang_href": switch_lang_href(loc_cfg, rel_path),
     "card_image_url": root_image,
     "og_type": "website",
     "jsonld": json.dumps(browse_jsonld, ensure_ascii=False),
     "browse_groups": browse_groups,
   }
-  browse_dir = os.path.join(args.out_dir, "browse")
+  browse_dir = os.path.join(locale_root, "browse")
   os.makedirs(browse_dir, exist_ok=True)
-  with open(os.path.join(browse_dir, "index.html"), "w") as f:
+  with open(os.path.join(browse_dir, "index.html"), "w", encoding="utf-8") as f:
     f.write(template.render(browse_data))
 
-  # Create a sitemap.
-  with open(f"{args.out_dir}/sitemap.xml", "w") as f:
+
+if __name__ == "__main__":
+  parser = argparse.ArgumentParser()
+  parser.add_argument(
+    "--out_dir", "-o", help="The path to the output directory.", default="/tmp/asimov"
+  )
+  args = parser.parse_args()
+
+  inventions = load_inventions("static/asimov.tsv")
+  stories = load_stories("static/stories.json")
+
+  print(f"Deploying to {args.out_dir}...")
+  os.makedirs(args.out_dir, exist_ok=True)
+
+  print("Copying static assets...")
+  copy_static(args.out_dir)
+
+  template = load_template("index.jinja")
+
+  for loc_cfg in STATIC_LOCALES:
+    render_locale_site(args.out_dir, template, inventions, stories, loc_cfg)
+
+  with open(os.path.join(args.out_dir, "sitemap.xml"), "w", encoding="utf-8") as f:
     f.write(generate_sitemap(inventions, stories))
 
-  # Create a robots.txt
-  with open(f"{args.out_dir}/robots.txt", "w") as f:
+  with open(os.path.join(args.out_dir, "robots.txt"), "w", encoding="utf-8") as f:
     f.write(f"Sitemap: {SITE_ROOT}/sitemap.xml\n")

@@ -65,6 +65,13 @@ export const EN_UI = Object.freeze({
   actionFeedback: "Say hi",
   actionHelp: "About this project",
   actionLanguage: "Language",
+  actionShare: "Share card",
+  shareCopied: "Link copied!",
+  mobileBuiltOn: "Built on",
+  mobileLedTo: "Led to",
+  mobileStoryStep: "{current} / {total}",
+  mobileStoryExit: "Exit story",
+  mobileStoryCta: "Story: {title}",
   searchPlaceholder: "Search…",
   searchNoMatches: "No matches.",
   searchMore: "+{count} more",
@@ -294,13 +301,31 @@ async function activateLocale(code, { persist = true, notify = true } = {}) {
 export async function setLocale(code) {
   const cfg = getLocaleConfig(code);
   if (cfg.code === activeLocale) return activeLocale;
-  // If the URL carried ?lang=..., update it so reload stays consistent.
+  // Sync URL with the selected locale: on production rewrite between /... and
+  // /<lang>/... so shared links carry localized OG tags and canonical URLs;
+  // on localhost keep the pathname intact and sync ?lang= if present.
   try {
     const u = new URL(window.location.href);
-    if (u.searchParams.has("lang")) {
-      if (cfg.code === DEFAULT_LOCALE) u.searchParams.delete("lang");
-      else u.searchParams.set("lang", cfg.code);
+    const isLocal =
+      u.hostname === "localhost" || u.hostname === "127.0.0.1";
+    if (isLocal) {
+      if (u.searchParams.has("lang")) {
+        if (cfg.code === DEFAULT_LOCALE) u.searchParams.delete("lang");
+        else u.searchParams.set("lang", cfg.code);
+      }
       history.replaceState(null, "", u.pathname + u.search + u.hash);
+    } else {
+      let parts = u.pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+      if (parts.length && isLocaleCode(parts[0])) {
+        parts = parts.slice(1);
+      }
+      const basePath = parts.length ? `/${parts.join("/")}/` : "/";
+      const nextPath =
+        cfg.code === DEFAULT_LOCALE
+          ? basePath
+          : `/${cfg.code}${basePath}`;
+      u.searchParams.delete("lang");
+      history.replaceState(null, "", nextPath + u.search + u.hash);
     }
   } catch {
     /* ignore */

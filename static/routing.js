@@ -1,12 +1,26 @@
 // Path-canonical addressing shared between universe.js and mobile.js.
 // /<id>/ pins (or jumps to) that invention; /story/<slug>/ enters that story;
-// "/" is the no-pin overview. Hash carries view-specific state (zoom/sort/filter)
-// and is left untouched.
+// "/" is the no-pin overview. Optional leading /<lang>/ prefix (e.g. /id/fire/)
+// is stripped on parse and preserved on pushPath so Phase 2 static locale pages
+// work seamlessly. Hash carries view-specific state (zoom/sort/filter) and
+// search carries query params (?lang=...) and both are preserved.
+
+import { isLocaleCode } from "./i18n.js";
+
+// Extract leading /<lang>/ segment if it matches a supported locale code.
+export function getPathLocale(pathname = window.location.pathname) {
+  const parts = pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+  if (parts.length && isLocaleCode(parts[0])) return parts[0];
+  return null;
+}
 
 // Discriminated parse — null for /, {kind:"pin",id} for /<id>/,
 // {kind:"story",slug} for /story/<slug>/.
 export function parsePath(pathname) {
-  const parts = pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+  let parts = pathname.replace(/^\/+|\/+$/g, "").split("/").filter(Boolean);
+  if (parts.length && isLocaleCode(parts[0])) {
+    parts = parts.slice(1);
+  }
   if (parts.length === 0) return null;
   if (parts[0] === "story" && parts[1]) return { kind: "story", slug: parts[1] };
   if (parts.length === 1) return { kind: "pin", id: parts[0] };
@@ -66,19 +80,27 @@ export function pushPath(pathname) {
     if (nav && nav.kind === "pin") p.set("pin", nav.id);
     if (nav && nav.kind === "story") p.set("story", nav.slug);
     const hash = p.toString();
-    const next = window.location.pathname + (hash ? `#${hash}` : "");
-    if (window.location.pathname + window.location.hash === next) return;
+    const search = window.location.search || "";
+    const next = window.location.pathname + search + (hash ? `#${hash}` : "");
+    if (window.location.pathname + search + window.location.hash === next) return;
     try { history.pushState(null, "", next); } catch (e) {}
     return;
   }
+  // Preserve any active /<lang>/ prefix when running under Phase 2 static pages.
+  const pathLocale = getPathLocale(window.location.pathname);
+  const prefixed =
+    pathLocale && !pathname.startsWith(`/${pathLocale}/`) && pathname !== `/${pathLocale}`
+      ? (pathname === "/" ? `/${pathLocale}/` : `/${pathLocale}${pathname.startsWith("/") ? pathname : "/" + pathname}`)
+      : pathname;
   // Ensure a trailing slash so the address-bar URL matches the server's
   // canonical (/<id>/ and /story/<slug>/). Callers pass slashless paths like
   // `/thermometer`; without this the app rewrites the canonical URL to a
   // slashless one that 301-redirects on reload/share and muddies crawler
   // canonicalization. Root "/" already ends in a slash.
-  const path = pathname.endsWith("/") ? pathname : pathname + "/";
-  const target = path + (window.location.hash || "");
-  if (window.location.pathname + window.location.hash === target) return;
+  const path = prefixed.endsWith("/") ? prefixed : prefixed + "/";
+  const search = window.location.search || "";
+  const target = path + search + (window.location.hash || "");
+  if (window.location.pathname + search + window.location.hash === target) return;
   try {
     history.pushState(null, "", target);
   } catch (e) {}

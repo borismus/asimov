@@ -6,6 +6,7 @@
 // Click or drag on it to move there; scroll on it to zoom. Search matches and the
 // pinned card light up.
 import { formatYear } from "./utils.js";
+import { t } from "./i18n.js";
 
 const PAD = 4;              // CSS px of margin around the dots
 const MIN_ROW = 10;         // CSS px: the dots area is never thinner than this
@@ -22,9 +23,10 @@ export function initMinimap(opts) {
   ctx = opts;
   root = document.createElement("div");
   root.id = "minimap";
-  root.innerHTML = `<canvas aria-label="Minimap: click or drag to move around the timeline" role="img"></canvas>`;
+  root.innerHTML = `<canvas role="img"></canvas>`;
   document.body.appendChild(root);
   canvas = root.querySelector("canvas");
+  canvas.setAttribute("aria-label", t("minimapAria"));
   g = canvas.getContext("2d");
   base = document.createElement("canvas");
   baseG = base.getContext("2d");
@@ -65,6 +67,11 @@ function moveTo(e) {
 
 // The class string that decides a dot's colour, minus transient states.
 const colorKey = (el) => el.getAttribute("class").replace(/\b(search-match|is-pinned|is-hover\w*)\b/g, "").trim();
+
+export function rebuildMinimap() {
+  if (canvas) canvas.setAttribute("aria-label", t("minimapAria"));
+  rebuild();
+}
 
 function rebuild() {
   if (!ctx || !ctx.state.bbox) return;

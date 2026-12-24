@@ -14,6 +14,7 @@
 
 import { renderFullCard, cardWidth, cardHeight, fullCardHeight, cardScreenScale, cardFixedZoom } from "./card.js";
 import { initConfirm, showConfirm, isConfirmOpen } from "./confirm.js";
+import { applyLocaleToStories, t } from "./i18n.js";
 
 let state, gStoryDim, gStoryTrace, gStoryCards, gStoryStickies, gStoryStickiesFocused, gStoryCurrentCard, svg, zoom;
 let panToNode, scheduleRedraw, pushPath, unpinFn, dismissHoverFn;
@@ -73,6 +74,8 @@ export function initStories(deps) {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
       const open = menu.dataset.open === "true";
+      const langMenu = document.getElementById("lang-menu");
+      if (!open && langMenu) langMenu.dataset.open = "false";
       menu.dataset.open = open ? "false" : "true";
     });
     document.addEventListener("click", (e) => {
@@ -102,6 +105,7 @@ export async function loadStories(url = "/static/stories.json") {
     state.storiesById[story.slug] = story;
   }
   buildStoriesByCardId();
+  applyLocaleToStories(state.stories);
   console.log(`Loaded ${state.stories.length} stor${state.stories.length === 1 ? "y" : "ies"}.`);
   renderStoriesMenu();
   // Cold-load may have already restored a pin before stories arrived; if
@@ -204,8 +208,8 @@ export function renderStoryCardChip() {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "story-chip-link";
-      btn.textContent = `Explore the ${s.title} story`;
-      btn.title = `Open the "${s.title}" story`;
+      btn.textContent = t("storyExploreChip", { title: s.title });
+      btn.title = t("storyExploreChipTitle", { title: s.title });
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
         // Keep the current zoom; show the full story overlay and focus this
@@ -1214,7 +1218,7 @@ export function renderStoriesMenu() {
   if (!state.stories.length) {
     const empty = document.createElement("div");
     empty.className = "empty";
-    empty.textContent = "No stories yet.";
+    empty.textContent = t("storyNoStories");
     menu.appendChild(empty);
     return;
   }
@@ -1243,7 +1247,10 @@ export function renderStoryBanner() {
   const banner = document.getElementById("story-banner");
   if (!banner) return;
   banner.innerHTML = "";
-  if (!state.story) return;
+  if (!state.story) {
+    if (!state.pinnedId) document.title = t("siteTitleFull");
+    return;
+  }
 
   const story = state.storiesById[state.story.id];
   if (!story) return;
@@ -1258,7 +1265,7 @@ export function renderStoryBanner() {
   close.className = "story-close";
   close.type = "button";
   close.textContent = "×";
-  close.title = "Close (Esc)";
+  close.title = t("storyCloseTitle");
   close.addEventListener("click", () => requestExitStory());
   head.appendChild(close);
   banner.appendChild(head);
@@ -1269,6 +1276,7 @@ export function renderStoryBanner() {
     blurb.textContent = story.blurb;
     banner.appendChild(blurb);
   }
+  document.title = `${story.title} | ${t("siteTitleFull")}`;
 }
 
 // Public entry point for "leave the current story?" — used by Esc, the
@@ -1278,12 +1286,12 @@ export function renderStoryBanner() {
 export function requestExitStory() {
   if (!state.story) return;
   const story = state.storiesById[state.story.id];
-  const title = (story && story.title) || "this story";
+  const title = (story && story.title) || t("storyFallbackName");
   showConfirm({
-    title: `Leave "${title}"?`,
+    title: t("storyLeaveTitle", { title }),
     actions: [
-      { label: "Leave story", primary: true, onClick: () => exitStory() },
-      { label: "Stay", primary: false, onClick: () => {} },
+      { label: t("storyLeaveAction"), primary: true, onClick: () => exitStory() },
+      { label: t("storyStay"), primary: false, onClick: () => {} },
     ],
     onDismiss: () => {},
   });
@@ -1304,20 +1312,20 @@ export function handleCardClickInStoryContext(node, pinFn) {
     if (gotoCardInStory(node.id)) return true;
 
     // Not a member. What other stories is this card in?
-    const others = getStoriesForCard(node.id).filter((s) => s.slug !== state.story);
+    const others = getStoriesForCard(node.id).filter((s) => s.slug !== state.story.id);
     if (others.length > 0) {
       // anchorNodeId so the card the user clicked stays put when the new
       // story's band-y kicks in (others jitter around it instead).
       const actions = others.map((s) => ({
-        label: `Switch to "${s.title}"`,
+        label: t("storySwitchTo", { title: s.title }),
         primary: others.length === 1,
         onClick: () => enterStory(s.slug, { animate: true, anchorNodeId: node.id }),
       }));
-      actions.push({ label: "Stay", primary: false, onClick: () => {} });
+      actions.push({ label: t("storyStay"), primary: false, onClick: () => {} });
       showConfirm({
         title: others.length === 1
-          ? `This card is part of a different story.`
-          : `This card is part of ${others.length} other stories.`,
+          ? t("storyOtherSingle")
+          : t("storyOtherMulti", { count: others.length }),
         actions,
         onDismiss: () => {},
       });
@@ -1330,20 +1338,20 @@ export function handleCardClickInStoryContext(node, pinFn) {
     // only to be dropped at no pin — the user's intent was clearly to
     // inspect THIS card).
     const cur = state.storiesById[state.story.id];
-    const curTitle = (cur && cur.title) || "this story";
+    const curTitle = (cur && cur.title) || t("storyFallbackName");
     const cardName = node.title || node.id;
     showConfirm({
-      title: `${cardName} isn't part of "${curTitle}". Leave the story?`,
+      title: t("storyNotPartOf", { card: cardName, story: curTitle }),
       actions: [
         {
-          label: "Leave the story",
+          label: t("storyLeaveTheStory"),
           primary: true,
           onClick: () => {
             exitStory();
             if (typeof pinFn === "function") pinFn();
           },
         },
-        { label: "Stay", primary: false, onClick: () => {} },
+        { label: t("storyStay"), primary: false, onClick: () => {} },
       ],
       onDismiss: () => {},
     });

@@ -17,6 +17,10 @@
   --lumin3: 97%;
 
   --gradient-angle: 45deg;
+
+  /* Shared font stacks with CJK fallbacks ready for zh-Hans. */
+  --font-display: "DM Serif Display", "Noto Serif SC", "Songti SC", "STSong", "PingFang SC", "Microsoft YaHei", Georgia, serif;
+  --font-body: "Lora", "Noto Serif SC", "Songti SC", "STSong", "PingFang SC", "Microsoft YaHei", Georgia, serif;
 }
 
 .card-container {
@@ -192,11 +196,17 @@ footer {
 }
 
 .card {
-  font-family: "Lora", serif;
+  font-family: var(--font-body);
 }
 
 .card .title {
-  font-family: "DM Serif Display", serif;
+  font-family: var(--font-display);
+}
+
+.card .body-text > div {
+  line-height: 1.3;
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 
 /* While the card's <image> is fetching, swap the image-rect's white

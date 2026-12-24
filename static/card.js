@@ -1,5 +1,50 @@
 import { formatField, formatYear, isSpeculative } from "./utils.js";
 
+// Offscreen canvas for lightweight SVG text fitting (works identically
+// whether the card SVG is already attached or detached, e.g. mobile slots).
+let textMeasureCtx = null;
+function measureCardText(text, fontSize, family) {
+  if (!text) return 0;
+  if (!textMeasureCtx && typeof document !== "undefined") {
+    textMeasureCtx = document.createElement("canvas").getContext("2d");
+  }
+  if (!textMeasureCtx) return text.length * fontSize * 0.55;
+  textMeasureCtx.font = `${fontSize}px ${family}`;
+  return textMeasureCtx.measureText(text).width;
+}
+
+const DISPLAY_FAMILY =
+  '"DM Serif Display", "Noto Serif SC", "Songti SC", "PingFang SC", Georgia, serif';
+const BODY_FAMILY =
+  '"Lora", "Noto Serif SC", "Songti SC", "PingFang SC", Georgia, serif';
+
+function fittedFontSize(text, maxWidth, baseSize, minSize, family) {
+  const w = measureCardText(text, baseSize, family);
+  if (w <= maxWidth || w <= 0) return baseSize;
+  const scaled = (baseSize * maxWidth) / w;
+  return Math.max(minSize, Math.floor(scaled * 10) / 10);
+}
+
+// Effective character weight for body-box sizing: CJK glyphs take ~2.1x the
+// width of an average Latin character in Lora 9px.
+function bodyTextWeight(text) {
+  if (!text) return 0;
+  let weight = 0;
+  for (const ch of String(text)) {
+    const cp = ch.codePointAt(0);
+    weight += cp >= 0x2e80 && cp <= 0x9fff ? 2.1 : 1;
+  }
+  return weight;
+}
+
+function bodyFontSize(text) {
+  const w = bodyTextWeight(text);
+  if (w <= 315) return 9;
+  if (w <= 375) return 8.3;
+  if (w <= 440) return 7.7;
+  return 7.2;
+}
+
 function cardClass(d) {
   const parts = ["card", `field-${formatField(d.field)}`, `kind-${d.kind || "legacy"}`];
   if (isSpeculative(d)) parts.push("is-speculative");
@@ -119,11 +164,13 @@ export function renderMTGCard(card) {
     })
     .attr("href", (d) => `/static/images/entries-v2/${d.id}.jpg`);
 
-  // Title (top-left)
+  // Title (top-left) — fit cleanly before the field icon circle (x=210).
   g.append("text")
     .attr("x", marginIn)
     .attr("y", 13)
-    .attr("font-size", 13)
+    .attr("font-size", (d) =>
+      fittedFontSize(d.title, cardWidth - margin - 12 - marginIn - 4, 13, 9.5, DISPLAY_FAMILY)
+    )
     .classed("title", true)
     .text((d) => d.title);
 
@@ -299,18 +346,28 @@ export function renderFullCard(card, initialFold = 1) {
     .attr("x", marginFo).attr("y", bodyY + 2)
     .attr("width", W - 2 * marginFo)
     .attr("height", H - bodyY - footerHeight - 4)
-    .attr("font-size", 9)
+    .attr("font-size", (d) => bodyFontSize(d.description))
     .append("xhtml:div")
-    .html((d) => `<div style="padding: 1px; height: 100%;">${d.description}</div>`);
+    .style("padding", "1px")
+    .style("height", "100%")
+    .text((d) => d.description);
 
   fold.append("text")
     .attr("class", "middle-text")
     .attr("x", marginIn).attr("y", inventorY)
-    .attr("font-size", 10).text((d) => d.inventor);
+    .attr("font-size", (d) =>
+      fittedFontSize(d.inventor, W - 2 * marginIn, 10, 7.8, BODY_FAMILY)
+    )
+    .text((d) => d.inventor);
 
   fold.append("text")
     .attr("class", "bottom-left")
-    .attr("x", marginIn).attr("y", H - footerHeight + 14).attr("font-size", 12)
+    .attr("x", marginIn).attr("y", H - footerHeight + 14)
+    .attr("font-size", (d) => {
+      const yrW = measureCardText(String(formatYear(d.year)), 12, BODY_FAMILY);
+      const maxLocW = Math.max(88, W - 2 * marginIn - yrW - 8);
+      return fittedFontSize(d.location, maxLocW, 12, 8.5, BODY_FAMILY);
+    })
     .text((d) => d.location);
 
   fold.append("text")
@@ -348,7 +405,10 @@ export function renderFullCard(card, initialFold = 1) {
     .attr("href", (d) => `/static/images/entries-v2/${d.id}.jpg`);
 
   g.append("text")
-    .attr("x", marginIn).attr("y", 13).attr("font-size", 13)
+    .attr("x", marginIn).attr("y", 13)
+    .attr("font-size", (d) =>
+      fittedFontSize(d.title, W - margin - 12 - marginIn - 4, 13, 9.5, DISPLAY_FAMILY)
+    )
     .classed("title", true).text((d) => d.title);
 
   const cr = 6;

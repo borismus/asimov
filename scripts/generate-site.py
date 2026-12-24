@@ -45,10 +45,20 @@ def _parse_year(raw):
   return -n if (m.group(2) or "").upper() == "BCE" else n
 
 
-def format_year(year):
-  # Mirror formatYear() in static/utils.js: BCE years get comma grouping and a
-  # "BCE" suffix; CE years are shown as the bare number, matching the on-canvas
-  # card labels so the server-rendered text reads the same as the live app.
+def format_year(year, locale="en"):
+  # Mirror formatYear() in static/utils.js so server-rendered text matches the
+  # live client app (and stays ready for Phase 2 /<lang>/ static pages).
+  if locale == "id":
+    if year < 0:
+      return f"{-year:,}".replace(",", ".") + " SM"
+    return str(year)
+  if locale == "zh-Hans":
+    if year < 0:
+      abs_y = -year
+      if abs_y >= 10000 and abs_y % 10000 == 0:
+        return f"公元前{abs_y // 10000}万年"
+      return f"公元前{abs_y}年"
+    return f"{year}年"
   if year < 0:
     return f"{-year:,} BCE"
   return str(year)

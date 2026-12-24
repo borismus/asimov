@@ -75,7 +75,7 @@
 }
 
 .offscreen-indicator .label {
-  font-family: "DM Serif Display", serif;
+  font-family: var(--font-display, "DM Serif Display", serif);
   font-weight: normal;
   font-variant: normal;
   font-size: 13px;
@@ -172,7 +172,7 @@
 }
 
 .dag-label-text {
-  font-family: "DM Serif Display", serif;
+  font-family: var(--font-display, "DM Serif Display", serif);
   font-size: calc(13px / var(--zoom));
   fill: #111;
   text-anchor: middle;
@@ -234,7 +234,7 @@
   padding: 6px 14px;
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 999px;
-  font: 14px "DM Serif Display", serif;
+  font: 14px var(--font-display, "DM Serif Display", serif);
   min-width: 320px;
   background: white;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);

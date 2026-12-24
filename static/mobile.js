@@ -1,8 +1,16 @@
-import { loadGraph, formatField, formatYear } from "./utils.js";
+import { loadGraph, formatYear, formatYearShort } from "./utils.js";
 import { initFeedback, setFeedbackContext } from "./feedback.js";
 import { cardWidth, fullCardHeight, renderFullCard } from "./card.js";
-import { searchHelper } from "./search.js";
+import { searchHelper, minSearchChars } from "./search.js";
 import { parsePathPin, pushPath, isLocalhost } from "./routing.js";
+import {
+  initI18n,
+  initLocaleSwitcher,
+  applyLocaleToNodes,
+  onLocaleChange,
+  t,
+  tField,
+} from "./i18n.js";
 
 
 const DECK_DEPTH = 4;
@@ -104,15 +112,6 @@ function deriveSorted() {
   return state.nodes.slice().sort(compareYear);
 }
 
-// Compact year label for tick + counter use. Avoids "4,000,000 BCE" eating the
-// whole tick column when years go deep into prehistory.
-function formatYearShort(y) {
-  if (y <= -1000000) return Math.round(y / 1000000) + "M";
-  if (y <= -1000) return Math.round(y / 1000) + "K";
-  if (y < 0) return Math.abs(y) + " BCE";
-  return String(y);
-}
-
 function parseHash() {
   const h = location.hash.replace(/^#/, "");
   if (!h) return null;
@@ -128,7 +127,15 @@ function writeHash() {
   const params = new URLSearchParams();
   params.set("i", String(state.index));
   const next = "#" + params.toString();
-  if (next !== location.hash) history.replaceState(null, "", next);
+  if (next !== location.hash) {
+    history.replaceState(null, "", location.pathname + (location.search || "") + next);
+  }
+}
+
+function updateDocumentTitle() {
+  const node = state.sorted[state.index];
+  const siteName = t("siteTitleFull");
+  document.title = node ? `${node.title} | ${siteName}` : siteName;
 }
 
 // pushState the canonical /<id> path for the currently visible card so
@@ -136,6 +143,7 @@ function writeHash() {
 function pushCurrentPath() {
   const node = state.sorted[state.index];
   if (node) pushPath(`/${node.id}`);
+  updateDocumentTitle();
 }
 
 // Position the timeline marker on a specific node — independent of
@@ -271,7 +279,7 @@ function renderSearchResults() {
   if (!searchResultsEl || !searchInputEl) return;
   const q = searchInputEl.value.trim();
   searchResultsEl.innerHTML = "";
-  if (q.length < SEARCH_MIN_CHARS) return;
+  if (q.length < minSearchChars(q, SEARCH_MIN_CHARS)) return;
 
   const matches = [];
   for (const n of state.nodes) {
@@ -283,7 +291,7 @@ function renderSearchResults() {
   if (matches.length === 0) {
     const empty = document.createElement("div");
     empty.className = "mobile-result empty";
-    empty.textContent = "No matches.";
+    empty.textContent = t("searchNoMatches");
     searchResultsEl.appendChild(empty);
     return;
   }
@@ -295,7 +303,7 @@ function renderSearchResults() {
     title.textContent = n.title;
     const meta = document.createElement("div");
     meta.className = "meta";
-    const fieldLabel = formatField(n.field);
+    const fieldLabel = tField(n.field);
     meta.textContent = `${formatYear(n.year)} · ${fieldLabel}`;
     row.appendChild(title);
     row.appendChild(meta);
@@ -837,7 +845,12 @@ function attachKeyboard() {
 }
 
 async function init() {
-  const { nodes } = await loadGraph("/static/asimov.tsv");
+  const [, { nodes }] = await Promise.all([
+    initI18n(),
+    loadGraph("/static/asimov.tsv"),
+  ]);
+  initLocaleSwitcher();
+  applyLocaleToNodes(nodes);
   state.nodes = nodes;
 
   const fromHash = parseHash();
@@ -897,6 +910,20 @@ async function init() {
   rebuildDeck();
   writeHash();
   pushCurrentPath();
+
+  onLocaleChange(() => {
+    applyLocaleToNodes(state.nodes);
+    const tickLabels = document.querySelectorAll("#mobile-timeline .tick-label");
+    state.eraStops.forEach((stop, i) => {
+      stop.label = formatYearShort(stop.year);
+      if (tickLabels[i]) tickLabels[i].textContent = stop.label;
+    });
+    rebuildDeck();
+    if (document.body.classList.contains("mobile-searching")) {
+      renderSearchResults();
+    }
+    updateDocumentTitle();
+  });
 
   // Browser back/forward navigates between visited cards. No pushPath here —
   // popstate already moved us to that URL.

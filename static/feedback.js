@@ -2,51 +2,50 @@
 // Timed bottom nudge (once per browser) and header "Say hi" popover.
 
 import { parseLocation } from "./routing.js";
+import { getLocale, onLocaleChange, t } from "./i18n.js";
 
 const FORMSPREE_URL = "https://formspree.io/f/mbdbdlby";
 const FEEDBACK_NUDGE_DELAY_MS = 3 * 60 * 1000;
 const FEEDBACK_LS_KEY = "invention.feedback.promptSeen";
 
-const COPY_NUDGE = {
-  lede: "This is a passion project",
-  body:
-    "I built this because I love the history of technology — and I'd love to know if any of it lands for you. A one-tap reaction is plenty; a note is gold.",
-  footer: "— Boris (I read everything)",
-};
+function copyNudge() {
+  return {
+    lede: t("feedbackNudgeLede"),
+    body: t("feedbackNudgeBody"),
+    footer: t("feedbackNudgeFooter"),
+  };
+}
 
-const COPY_POPOVER = {
-  lede: "Hey — thanks for stopping by",
-  body:
-    "Invention Cards is a labor of love. I'm passionate about the history of science and technology, and thought it would be fun to visualize. I promise I'll read what you write — a one-tap reaction is plenty, and any note is gold.",
-  footer: "— Boris",
-};
+function copyPopover() {
+  return {
+    lede: t("feedbackPopoverLede"),
+    body: t("feedbackPopoverBody"),
+    footer: t("feedbackPopoverFooter"),
+  };
+}
 
-const COPY_STEP2 = {
-  title: "Want to say more?",
-  placeholder: "Totally optional — even a few words help.",
-  emailPlaceholder: "Email (optional, if you'd like a reply)",
-  skip: "No thanks",
-  send: "Send",
-};
+function copyStep2(reaction) {
+  const base = {
+    title: t("feedbackStep2Title"),
+    placeholder: t("feedbackStep2Placeholder"),
+    emailPlaceholder: t("feedbackEmailPlaceholder"),
+    skip: t("feedbackSkip"),
+    send: t("feedbackSend"),
+  };
+  if (reaction === "enjoying") {
+    base.title = t("feedbackStep2EnjoyingTitle");
+    base.placeholder = t("feedbackStep2EnjoyingPlaceholder");
+  }
+  return base;
+}
 
-// "Enjoying this" gets its own note prompt; the reaction is sent either way.
-const COPY_STEP2_BY_REACTION = {
-  enjoying: {
-    title: "Glad you're enjoying it! Anything in particular?",
-    placeholder: "A favorite card, something that surprised you… totally optional.",
-  },
-};
-
-const CHIPS = [
-  { label: "Enjoying this", reaction: "enjoying" },
-  { label: "Spotted something off", reaction: "issue" },
-  { label: "Have an idea", reaction: "idea" },
-];
-
-const TOAST = {
-  enjoying: "Thanks — glad you're here.",
-  default: "Got it — thank you.",
-};
+function feedbackChips() {
+  return [
+    { label: t("feedbackChipEnjoying"), reaction: "enjoying" },
+    { label: t("feedbackChipIssue"), reaction: "issue" },
+    { label: t("feedbackChipIdea"), reaction: "idea" },
+  ];
+}
 
 let panelEl = null;
 let backdropEl = null;
@@ -138,6 +137,7 @@ async function postFeedback({ reaction, message = "", email = "" }) {
   fd.append("page", location.pathname);
   fd.append("url", location.href);
   fd.append("viewport", viewportLabel());
+  fd.append("locale", getLocale());
   fd.append("source", source || "unknown");
   fd.append("mode", ctx.mode);
   if (ctx.cardId) fd.append("card_id", ctx.cardId);
@@ -164,7 +164,7 @@ function applyIntroCopy(copy) {
 function renderChips() {
   const container = panelEl.querySelector(".feedback-chips");
   container.innerHTML = "";
-  for (const chip of CHIPS) {
+  for (const chip of feedbackChips()) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "feedback-chip";
@@ -207,7 +207,8 @@ function positionPopover() {
 function showPanel({ source: src, asNudge }) {
   source = src;
   mode = asNudge ? "nudge" : "popover";
-  applyIntroCopy(asNudge ? COPY_NUDGE : COPY_POPOVER);
+  applyIntroCopy(asNudge ? copyNudge() : copyPopover());
+  renderChips();
   panelEl.classList.toggle("feedback-panel--nudge", asNudge);
   panelEl.classList.toggle("feedback-panel--popover", !asNudge);
   backdropEl.hidden = asNudge;
@@ -244,12 +245,14 @@ async function onChipClick(reaction) {
   panelEl.querySelector('.feedback-step[data-step="1"]').hidden = true;
   const step2 = panelEl.querySelector('.feedback-step[data-step="2"]');
   step2.hidden = false;
-  const copy = { ...COPY_STEP2, ...(COPY_STEP2_BY_REACTION[reaction] || {}) };
+  const copy = copyStep2(reaction);
   step2.querySelector(".feedback-lede").textContent = copy.title;
   const note = step2.querySelector(".feedback-note");
   note.placeholder = copy.placeholder;
   const email = step2.querySelector(".feedback-email");
-  if (email) email.placeholder = COPY_STEP2.emailPlaceholder;
+  if (email) email.placeholder = copy.emailPlaceholder;
+  step2.querySelector(".feedback-skip").textContent = copy.skip;
+  step2.querySelector(".feedback-send").textContent = copy.send;
   note.focus();
   gtagEvent("feedback_note_open", { reaction });
 }
@@ -264,11 +267,15 @@ async function completeStep2(includeNote) {
     await postFeedback({ reaction: pendingReaction, message, email });
     if (message) gtagEvent("feedback_note", { reaction: pendingReaction });
     markPromptSeen();
-    showToast(pendingReaction === "enjoying" ? TOAST.enjoying : TOAST.default);
+    showToast(
+      pendingReaction === "enjoying"
+        ? t("feedbackToastEnjoying")
+        : t("feedbackToastDefault")
+    );
     pendingReaction = null;
     closePanel();
   } catch {
-    showToast("Couldn't send — try again later.");
+    showToast(t("feedbackToastError"));
   }
 }
 
@@ -324,8 +331,23 @@ export function initFeedback() {
   renderChips();
 
   const step2 = panelEl.querySelector('.feedback-step[data-step="2"]');
-  step2.querySelector(".feedback-skip").textContent = COPY_STEP2.skip;
-  step2.querySelector(".feedback-send").textContent = COPY_STEP2.send;
+  const syncCopy = () => {
+    renderChips();
+    const c = copyStep2(pendingReaction);
+    step2.querySelector(".feedback-skip").textContent = c.skip;
+    step2.querySelector(".feedback-send").textContent = c.send;
+    if (isPanelOpen()) {
+      applyIntroCopy(mode === "nudge" ? copyNudge() : copyPopover());
+      if (!step2.hidden) {
+        step2.querySelector(".feedback-lede").textContent = c.title;
+        step2.querySelector(".feedback-note").placeholder = c.placeholder;
+        const email = step2.querySelector(".feedback-email");
+        if (email) email.placeholder = c.emailPlaceholder;
+      }
+    }
+  };
+  syncCopy();
+  onLocaleChange(syncCopy);
 
   btnEl?.addEventListener("click", () => {
     if (isPanelOpen() && mode === "popover") {

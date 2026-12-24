@@ -131,7 +131,7 @@ g.card.story-thumb {
   padding: 8px 10px;
   text-align: left;
   border-radius: 6px;
-  font: 14px "DM Serif Display", serif;
+  font: 14px var(--font-display, "DM Serif Display", serif);
   color: #111;
   cursor: pointer;
 }
@@ -181,7 +181,7 @@ body.has-story #story-banner { display: flex; }
 #story-banner .story-title {
   flex: 1;
   margin: 0;
-  font: 18px/1.2 "DM Serif Display", serif;
+  font: 18px/1.2 var(--font-display, "DM Serif Display", serif);
   color: #111;
 }
 #story-banner .story-close {
@@ -387,7 +387,7 @@ body.has-story.story-nav-hidden .story-nav-btn { display: none; }
 }
 #app-confirm .confirm-title {
   margin: 0;
-  font: 15px/1.35 "DM Serif Display", serif;
+  font: 15px/1.35 var(--font-display, "DM Serif Display", serif);
   color: #111;
 }
 #app-confirm .confirm-actions {

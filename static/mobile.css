@@ -84,8 +84,12 @@ body {
 
 /* Tap-friendly but compact — five 40px buttons were eating the title row. */
 .site-action {
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
+}
+
+#action-lang {
+  font-size: 11px;
 }
 
 #site-help {

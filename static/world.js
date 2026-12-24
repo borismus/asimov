@@ -3,6 +3,7 @@
 // once at boot via initWorld().
 
 import { formatField, formatYear, isSpeculative } from "./utils.js";
+import { getLocale, t } from "./i18n.js";
 import { cardWidth, cardHeight } from "./card.js";
 
 const KNOWN_FIELDS = new Set([
@@ -293,19 +294,22 @@ function boundaryX(year) {
 }
 let eraCache = null;
 function eraLines() {
-  if (eraCache && eraCache.nodes === state.nodes) return eraCache.lines;
+  const locale = getLocale();
+  if (eraCache && eraCache.nodes === state.nodes && eraCache.locale === locale) {
+    return eraCache.lines;
+  }
   const thisYear = new Date().getFullYear();
   // Only worth drawing where the timeline goes past Asimov's chronology (the assembly board);
   // on Asimov's own timeline nothing comes after 1993, so the lines would just mark its end.
   if (!state.nodes.some((n) => n.year > ASIMOV_END)) {
-    eraCache = { nodes: state.nodes, lines: [] };
+    eraCache = { nodes: state.nodes, locale, lines: [] };
     return [];
   }
   const lines = [
-    { id: "asimov", label: `${ASIMOV_END} · end of Asimov's chronology`, x: boundaryX(ASIMOV_END) },
-    { id: "today", label: `Today · ${thisYear}`, x: boundaryX(thisYear) },
+    { id: "asimov", label: t("eraAsimovEnd", { year: ASIMOV_END }), x: boundaryX(ASIMOV_END) },
+    { id: "today", label: t("eraToday", { year: thisYear }), x: boundaryX(thisYear) },
   ].filter((l) => l.x != null);
-  eraCache = { nodes: state.nodes, lines };
+  eraCache = { nodes: state.nodes, locale, lines };
   return lines;
 }
 function renderEraLines(lineTopY, k) {

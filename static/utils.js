@@ -1,13 +1,50 @@
-export function formatYear(yearNumber) {
-  if (yearNumber < 0) {
-    return `${formatWithCommas(-yearNumber)} BCE`;
-  } else {
-    return yearNumber;
+import { getLocale } from "./i18n.js";
+
+export function formatYear(yearNumber, locale = getLocale()) {
+  if (locale === "id") {
+    if (yearNumber < 0) {
+      return `${formatWithSep(-yearNumber, ".")} SM`;
+    }
+    return String(yearNumber);
   }
+  if (locale === "zh-Hans") {
+    if (yearNumber < 0) {
+      const abs = -yearNumber;
+      if (abs >= 10000 && abs % 10000 === 0) {
+        return `公元前${abs / 10000}万年`;
+      }
+      return `公元前${abs}年`;
+    }
+    return `${yearNumber}年`;
+  }
+  if (yearNumber < 0) {
+    return `${formatWithSep(-yearNumber, ",")} BCE`;
+  }
+  return String(yearNumber);
 }
 
-function formatWithCommas(num) {
-  return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+// Compact year label for mobile timeline ticks and scrubber pill.
+export function formatYearShort(yearNumber, locale = getLocale()) {
+  if (locale === "id") {
+    if (yearNumber <= -1000000) return `${Math.round(-yearNumber / 1000000)} jt SM`;
+    if (yearNumber <= -1000) return `${Math.round(-yearNumber / 1000)} rb SM`;
+    if (yearNumber < 0) return `${-yearNumber} SM`;
+    return String(yearNumber);
+  }
+  if (locale === "zh-Hans") {
+    if (yearNumber <= -10000) return `前${Math.round(-yearNumber / 10000)}万`;
+    if (yearNumber <= -1000) return `前${Math.round(-yearNumber / 1000)}千`;
+    if (yearNumber < 0) return `前${-yearNumber}`;
+    return String(yearNumber);
+  }
+  if (yearNumber <= -1000000) return Math.round(yearNumber / 1000000) + "M";
+  if (yearNumber <= -1000) return Math.round(yearNumber / 1000) + "K";
+  if (yearNumber < 0) return Math.abs(yearNumber) + " BCE";
+  return String(yearNumber);
+}
+
+function formatWithSep(num, sep) {
+  return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, sep);
 }
 
 export function parseYear(date) {

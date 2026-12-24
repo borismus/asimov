@@ -47,10 +47,19 @@ import {
   panToNode,
   escapeHtml,
 } from "./overlays.js";
-import { searchHelper } from "./search.js";
-import { initMinimap, updateMinimap } from "./minimap.js";
+import { searchHelper, minSearchChars } from "./search.js";
+import { initMinimap, updateMinimap, rebuildMinimap } from "./minimap.js";
 import { isConfirmOpen } from "./confirm.js";
 import { parseLocation, pushPath, isLocalhost } from "./routing.js";
+import {
+  initI18n,
+  initLocaleSwitcher,
+  applyLocaleToNodes,
+  applyLocaleToStories,
+  onLocaleChange,
+  getTitleMeasureFont,
+  t,
+} from "./i18n.js";
 import {
   initStories,
   loadStories,
@@ -196,7 +205,8 @@ const state = {
 };
 
 function isActiveQuery() {
-  return state.searchQuery.trim().length >= MIN_SEARCH_CHARS;
+  const q = state.searchQuery.trim();
+  return q.length >= minSearchChars(q, MIN_SEARCH_CHARS);
 }
 
 // Suppresses the default card fade-in on the renderCards() right after a
@@ -357,16 +367,29 @@ function persistView() {
     saveViewTimeout = null;
     const hash = serializeViewHash();
     try {
-      const target = window.location.pathname + (hash ? `#${hash}` : "");
+      const search = window.location.search || "";
+      const target = window.location.pathname + search + (hash ? `#${hash}` : "");
       history.replaceState(null, "", target);
     } catch (e) {}
   }, 200);
+}
+
+function updateDocumentTitle() {
+  const siteName = t("siteTitleFull");
+  if (state.story && state.storiesById[state.story.id]) {
+    document.title = `${state.storiesById[state.story.id].title} | ${siteName}`;
+  } else if (state.pinnedId && state.nodesById[state.pinnedId]) {
+    document.title = `${state.nodesById[state.pinnedId].title} | ${siteName}`;
+  } else {
+    document.title = siteName;
+  }
 }
 
 // pushState (not replaceState) so back/forward navigates between pinned inventions.
 // While a story is active the URL is /story/<slug>/ — pinning a card for
 // inspection inside a story should not change that, so we no-op.
 function persistPin() {
+  updateDocumentTitle();
   if (state.story) return;
   pushPath(state.pinnedId ? `/${state.pinnedId}` : "/");
 }
@@ -607,7 +630,12 @@ async function init() {
     window.addEventListener("hashchange", syncFromLocation);
   }
 
-  const { nodes, links } = await loadGraph("/static/asimov.tsv");
+  const [, { nodes, links }] = await Promise.all([
+    initI18n(),
+    loadGraph("/static/asimov.tsv"),
+  ]);
+  initLocaleSwitcher();
+  applyLocaleToNodes(nodes);
   state.nodes = nodes;
   state.links = links;
   for (const n of nodes) state.nodesById[n.id] = n;
@@ -641,24 +669,55 @@ async function init() {
         keepCamera: deferredStoryKeepCamera,
         step: deferredStoryStep,
       });
+      updateDocumentTitle();
     }
     deferredStorySlug = null;
     deferredStoryKeepCamera = false;
     deferredStoryStep = null;
   });
 
-  // Measure each title's screen-space width once. Labels render rect + text;
-  // the rect's CSS-pixel width comes from this, divided by --zoom.
-  if (document.fonts && document.fonts.ready) {
-    try {
-      await document.fonts.ready;
-    } catch (e) {}
-  }
-  const measureCtx = document.createElement("canvas").getContext("2d");
-  measureCtx.font = '13px "DM Serif Display", serif';
-  for (const n of nodes) {
-    n.titleWidthCss = Math.ceil(measureCtx.measureText(n.title).width);
-  }
+  const measureNodeTitles = async () => {
+    if (document.fonts && document.fonts.ready) {
+      try {
+        await document.fonts.ready;
+      } catch (e) {}
+    }
+    const measureCtx = document.createElement("canvas").getContext("2d");
+    measureCtx.font = getTitleMeasureFont();
+    for (const n of state.nodes) {
+      n.titleWidthCss = Math.ceil(measureCtx.measureText(n.title).width);
+    }
+  };
+
+  await measureNodeTitles();
+
+  onLocaleChange(async () => {
+    applyLocaleToNodes(state.nodes);
+    applyLocaleToStories(state.stories);
+    await measureNodeTitles();
+    // Clear rendered SVG card/label/sticky nodes so D3 re-enters with fresh
+    // localized text, fitted font sizes, and updated year formatting.
+    gCards.selectAll("*").remove();
+    gLabels.selectAll("*").remove();
+    gStickyLabels.selectAll("*").remove();
+    gSearchLabels.selectAll("*").remove();
+    gHoverCards.selectAll("*").remove();
+    gPinnedCards.selectAll("*").remove();
+    gStoryCards.selectAll("*").remove();
+    gStoryCurrentCard.selectAll("*").remove();
+    gStoryStickies.selectAll("*").remove();
+    gStoryStickiesFocused.selectAll("*").remove();
+    if (state.stickyLabels.length) {
+      appendLabels(gStickyLabels, state.stickyLabels, true);
+    }
+    renderStoriesMenu();
+    renderStoryBanner();
+    renderStoryCardChip();
+    rebuildMinimap();
+    measureHeader();
+    updateDocumentTitle();
+    scheduleRedraw();
+  });
 
   layout();
   measureHeader();
@@ -707,6 +766,7 @@ async function init() {
   renderDots();
   initMinimap({ svg, zoom, state, isActiveQuery, searchHelper });
   initialCenter();
+  updateDocumentTitle();
   scheduleRedraw();
 }
 
@@ -922,7 +982,7 @@ function renderSearchOffscreenIndicators() {
   if (offscreen.length > MAX_SEARCH_PILLS) {
     const more = document.createElement("span");
     more.className = "more";
-    more.textContent = `+${offscreen.length - MAX_SEARCH_PILLS} more`;
+    more.textContent = t("searchMore", { count: offscreen.length - MAX_SEARCH_PILLS });
     searchResultsContainer.appendChild(more);
   }
 }

@@ -4,6 +4,56 @@ Owner: Boris. Repo: invention.cards — a visual chronology of Isaac Asimov's ~1
 discoveries (`static/asimov.tsv`), plus the **assembly board** prototype (`prototypes/assembly-cards/`,
 live at invention.cards/assembly) that links each invention to its parts and the effects it works by.
 
+**Moved out (2026-12-22):** the Brian Arthur–style deck of physical assemblies and phenomena is now a
+separate project at `~/Projects/arthur-cards` (working name), with its own scope in `SCOPE.md`. The
+assembly board here stays as it is, as the older experiment.
+
+## Resume here (2026-12-24)
+
+**Main site (`invention.cards` at `14444934`, `asimov` at `a665a6a`+):** Indonesian localization is shipped
+live (Phase 1 client-side overlay + Phase 2 static `/id/` SEO pages with reciprocal `hreflang` and
+multilingual `sitemap.xml` resubmitted to GSC). All 1,486 cards, 3 stories, 96 locations, and UI strings
+live in `static/i18n/id.json` (`static/asimov.tsv` and `static/stories.json` remain untouched canon);
+auto-detects `id*`/`in*`/`ms*` browsers, with a header `EN`/`ID` switcher and `zh-Hans`/CJK hooks ready
+in `static/i18n.js`. Mobile (`<=720px`) now has Stories mode, Built-on/Led-to jump chips, and 1-tap Share.
+Property-scoped GA4 access (`properties/441093404`, `G-02307ST8RC`) is set up via gitignored
+`service-account.json` (`gsc-indexer@hyperlocal-498319.iam.gserviceaccount.com`) and `scripts/ga4.py`,
+with the `site_locale` user-scoped custom dimension registered. Follow up in 1–2 weeks on `/id/` indexing,
+`site_locale` engagement, and `share_card` events before deciding on `zh-Hans`.
+
+**Earlier assembly-board snapshot (2026-12-06):** The November 29 release in the sibling `invention.cards`
+checkout is `65743983` (910 cards, Steam and Knights). The local source checkout was at `029847a`. Its
+911-card board adds Iron, the reviewed direct-parts rules and the local notes backlog. The local review
+desk also shows a sourced significance assessment on every outstanding decade proposal.
+
+**State 2026-12-09 (Claude, uncommitted):** two rounds of Boris's batch-3 votes are applied in
+`review/newcards.json`. The local board has 924 cards. 80 cards are `proposed` and await his vote: 15 left
+from batch 3 (six Revise votes with unanswered notes, AI medical scribe, eight with no vote) and 65 in batch 4.
+He overruled about half of the Keep advice, so don't settle the Keep-advised cards for him.
+
+Full-board decade counts (`review_cards.decade_coverage()`):
+
+| Period | On board | Target | Gap |
+|---|---:|---:|---:|
+| 1980–89 | 44 | 44 | 0 |
+| 1990–99 | 47 | 47 | 0 |
+| 2000–09 | 31 | 51 | 20 |
+| 2010–19 | 21 | 55 | 34 |
+| 2020–25 | 7 | 36 | 29 |
+
+**Batch 4:** 44 shortlisted from the 101 in `review/batch4_candidates.json` (the other 57 are not in the desk),
+plus 21 that had been dropped only because their decade was full (`origin: "quota"`). The quota drops from the
+1980s and 1990s stay out because those decades are still full. All have text and parts, and none has art: draw it
+once a card is kept. Ignore `dupCheck` in the candidates file. Some sites blocked automated reading, so about
+a dozen figures come from search results only.
+
+Each proposed row carries a `case` object, which the desk shows as "Why include it": `lean` (keep/unsure/drop), `rule` it
+meets, `use` (evidence), `source`, `new`, `nearest` card ids, `doubt` and `doubtRule`. Give new proposals one too.
+For new proposals, give a primary source showing the scale of use or a concrete outcome and
+explain why the change earns a separate card. Under rule 29 the build rejects unexplained
+part shortcuts. The direct-use decisions are in `prototypes/assembly-cards/direct_uses.json`;
+run `python3 prototypes/assembly-cards/test_graph_rules.py` when changing graph rules.
+
 ## Standing rules from Boris (follow these)
 - **Asimov's cards are canon.** Never change the title, year, text, inventor or place of a card in
   `static/asimov.tsv`. New cards, supporting cards and links on the board layer are fine; adding a part
@@ -21,8 +71,9 @@ live at invention.cards/assembly) that links each invention to its parts and the
 - Board, local: `python3 prototypes/invention-machine/export_graph.py && python3 prototypes/assembly-cards/build.py`
   then serve `prototypes/assembly-cards/site/` (Boris uses port 8000, no-cache server).
 - Manual card review: `python3 prototypes/invention-machine/review_cards.py` → http://127.0.0.1:8002/
-  (opens on the decade judgment calls while any remain, then remaining invention selections). Each explicit card decision, rule answer, link vote and note is saved in
-  `prototypes/invention-machine/review/manual.json`. Use these votes for the next board revision.
+  It opens on the undecided proposals. Each shows its description, parts, phenomena and case, with Keep, Drop and
+  a note that saves itself. A note on an undecided card saves as `revise`. Votes go to `prototypes/invention-machine/review/manual.json`.
+  The desk reloads itself when the card data, page or server code changes, so it doesn't need restarting.
 - Inline assembly notes: run `python3 prototypes/assembly-cards/serve_notes.py` after the board build. Open http://localhost:8003/ or use the existing board at http://localhost:8000/ while the notes server is running. Flip a card and choose **Leave a note**. The pencil opens the backlog. Boris and agents triage `prototypes/invention-machine/review/board_notes.json` by note ID and open/resolved status. The local build includes these controls.
 - Art picker: `python3 prototypes/assembly-cards/art_review.py` → http://localhost:8001 (accept by
   default; Redo + note writes `prototypes/assembly-cards/art_candidates/redo.json`).
@@ -30,6 +81,8 @@ live at invention.cards/assembly) that links each invention to its parts and the
   Default provider is **codex** (ChatGPT subscription, $0). Era style by year; after 1993 →
   `scripts/prompts/contemporary.md` (flat vector). Card JSON may carry `draw`. Copy accepted pictures
   to `static/images/entries-v2/<id>.jpg`.
+- Localization validator: `python3 scripts/validate-i18n.py id` (checks 100% card/story/location/UI coverage and card-box length guardrails on `static/i18n/<lang>.json`).
+- GA4 analytics & admin: `uv run scripts/ga4.py report --days 14 --by locale` (also `--by language|page|country|events`, `properties`, `dimensions`, `ensure-dimension`; uses gitignored `service-account.json`).
 - Deploy (only when asked): main site `uv run scripts/generate-site.py -o ~/Projects/invention.cards/`;
   board `uv run prototypes/assembly-cards/build.py --deploy`; then commit + push in ~/Projects/invention.cards.
   **SSH to GitHub is blocked on Boris's network**: push over HTTPS with
@@ -60,7 +113,7 @@ law" was wrong); rule 28 (no general laws, no material properties); rule 5 (need
   `claude-memory-notes.md` (Claude's running project notes — read this for history and reasoning).
 - Agent briefs reusable for batch work: `CARDTEXT.md`, `PARTS.md` (incl. lessons), `ROUND4.md`.
 
-## Where we left off (2026-11-24)
+## November release and review history
 The November 29 assembly release has 910 cards, including 214 kept inventions
 (126 from the first round, 62 from batch 2 and 26 from batch 3). The exporter holds unapproved cards
 out of both board views, including when another invention names one as a part or later alternative.
@@ -87,7 +140,7 @@ From the 879-card local board the full-view counts are 38, 36, 15, 17 and 5 for 
 build gave 44, 49, 42, 36 and 15, including the newly visible Cryptographic hash in the 1990s.
 The two canonical link judgments have since been applied.
 
-On November 28 the first pass settled 12 cards and the second pass settled 17 more. Boris then kept Robotic milking and dropped Dual-clutch transmission. Batch 3 now has 26 kept, 5 dropped and 43 without a selection vote. Of those 43, the desk flags 21 judgment calls and suggests 22 keeps. Report impact with a denominator, date and geography or a concrete field outcome. Conveyor belt earned a supporting card through sorting, tunnelling and double-belt freezing.
+On November 28 the first pass settled 12 cards and the second pass settled 17 more. Boris then kept Robotic milking and dropped Dual-clutch transmission. At the time, batch 3 had 26 kept, 5 dropped and 43 awaiting votes. Of those 43, the desk initially flagged 21 judgment calls and suggested 22 keeps. Conveyor belt earned a supporting card through sorting, tunnelling and double-belt freezing.
 
 Applied locally:
 - A completeness pass checked the 876-card board and revised 38 existing assembly lists. The new
